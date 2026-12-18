@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0E241F">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="주식회사 에이블케이 디자인(ABLE:K DESIGN) — 철거부터 완공까지 법인이 책임 시공하는 김해·창원·부산·거제 인테리어 스튜디오. 3D 사전 설계, 상가·프랜차이즈·주거 시공 사례.">
 <title>ABLE:K DESIGN — 주식회사 에이블케이 디자인</title>
 <script>document.documentElement.classList.add('js');</script>
@@ -60,12 +61,15 @@ body{
   text-rendering:optimizeLegibility;
   overflow-x:hidden;
   min-height:100svh;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;
 }
 html.lock, body.lock{overflow:hidden;}
 img{max-width:100%;display:block;}
 a{color:inherit;text-decoration:none;}
 button{font:inherit;color:inherit;}
 ::selection{background:var(--gold);color:#0A100E;}
+/* page copy/drag is disabled; the consultation form fields stay selectable and editable */
+input,textarea,select{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default;}
 :focus-visible{outline:1px solid var(--gold-2);outline-offset:4px;}
 section{scroll-margin-top:78px;}
 
@@ -160,10 +164,6 @@ body::after{
 .header-right{display:flex;align-items:center;gap:16px;}
 .header-tel{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:rgba(244,241,234,.72);transition:color .3s;display:none;}
 .header-tel:hover{color:var(--gold-2);}
-.header-social{display:flex;align-items:center;gap:7px;}
-.header-social a{display:block;width:28px;height:28px;border-radius:7px;transition:transform .3s var(--ease),box-shadow .3s var(--ease);-webkit-tap-highlight-color:transparent;}
-.header-social a .ch-svg{width:28px;height:28px;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.38));}
-.header-social a:hover{transform:translateY(-2px) scale(1.07);box-shadow:0 8px 18px rgba(0,0,0,.4);}
 .header-cta{min-height:44px;padding:0 20px;font-size:13px;letter-spacing:.22em;}
 .menu-btn{
   display:none;width:46px;height:46px;border:1px solid rgba(197,160,89,.4);border-radius:50%;
@@ -270,8 +270,12 @@ body::after{
 .scroll-track{position:relative;width:1px;height:34px;background:rgba(244,241,234,.2);overflow:hidden;}
 .scroll-track i{position:absolute;left:0;top:0;width:1px;height:12px;background:var(--gold);animation:scrollDrop 2.2s var(--ease) infinite;}
 @keyframes scrollDrop{0%{transform:translateY(-14px);}70%{transform:translateY(36px);}100%{transform:translateY(36px);}}
-/* channel row directly under the hero CTA — desktop and mobile alike */
-.hero-channels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;width:100%;max-width:360px;}
+.hero-social{display:flex;align-items:center;gap:9px;}
+.hero-social a{display:block;width:30px;height:30px;border-radius:8px;transition:transform .3s var(--ease),box-shadow .3s var(--ease);-webkit-tap-highlight-color:transparent;}
+.hero-social a .ch-svg{width:30px;height:30px;display:block;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4));}
+.hero-social a:hover{transform:translateY(-2px) scale(1.07);box-shadow:0 8px 20px rgba(0,0,0,.42);}
+/* mobile / tablet channel row directly under the hero CTA */
+.hero-channels{display:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;max-width:560px;}
 .hero-channel{
   display:inline-flex;align-items:center;justify-content:center;gap:6px;
   height:44px;padding:0 5px;min-width:0;
@@ -624,8 +628,19 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 .preview{border:1px solid var(--line);background:rgba(10,16,14,.6);padding:16px 18px;margin-top:6px;}
 .preview-label{display:block;font-family:var(--f-label);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
 .preview pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--f-kr);font-weight:300;font-size:13.5px;line-height:1.75;color:rgba(244,241,234,.88);}
-.consult-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px;}
-.consult-actions .btn{padding:0 8px;font-size:12px;letter-spacing:.16em;min-height:48px;}
+.consult-submit{margin-top:18px;}
+.consult-submit .btn{width:100%;min-height:52px;padding:0 16px;font-size:13.5px;letter-spacing:.14em;}
+.consult-submit .btn[disabled]{opacity:.62;cursor:progress;}
+.consult-result{margin-top:14px;padding:14px 16px;border:1px solid rgba(197,160,89,.5);background:rgba(197,160,89,.10);border-radius:2px;}
+.consult-result[hidden]{display:none;}
+.consult-result.is-ok{border-color:rgba(197,160,89,.8);background:rgba(197,160,89,.18);}
+.consult-result.is-error{border-color:rgba(255,138,120,.62);background:rgba(140,40,30,.22);}
+.consult-result-msg{margin:0;font-size:13.5px;line-height:1.7;color:var(--cream);word-break:keep-all;font-weight:400;}
+.consult-result-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.consult-result-actions[hidden]{display:none;}
+.consult-result-actions .btn{flex:1 1 140px;min-height:48px;padding:0 10px;font-size:12px;letter-spacing:.14em;}
+.consult-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px;}
+.consult-actions .btn{padding:0 8px;font-size:12px;letter-spacing:.14em;min-height:48px;}
 .consult-note{margin:14px 0 0;min-height:20px;font-size:12.5px;line-height:1.6;color:var(--gold-2);word-break:keep-all;font-weight:300;}
 .consult-direct{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line-2);font-family:var(--f-mono);font-size:12.5px;color:var(--muted);}
 .consult-direct a{color:var(--cream);}
@@ -638,9 +653,10 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .header-tel{display:none;}
 }
 @media (max-width:1000px){
-  .site-nav,.header-cta,.header-social{display:none;}
+  .site-nav,.header-cta{display:none;}
   .menu-btn{display:inline-flex;}
-  .hero-channels{max-width:560px;}
+  .hero-social{display:none;}
+  .hero-channels{display:grid;}
   .phil-top{grid-template-columns:1fr;align-items:start;}
   .pillars{grid-template-columns:1fr;border-top:1px solid var(--line);}
   .pillar{padding:26px 0 24px;border-bottom:1px solid var(--line-2);}
@@ -677,6 +693,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .hero-kicker .sep{display:none;}
   .hero-bottom{font-size:9.5px;letter-spacing:.1em;gap:10px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px) * .5);}
   .hero-coord span:nth-child(2){display:none;}
+  .hero-social{display:none;}
   .bgm{right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);}
   .bgm.is-top{bottom:calc(env(safe-area-inset-bottom,0px) + 100px);}
   .bgm-toggle{height:42px;padding:0 14px 0 6px;gap:9px;}
@@ -731,7 +748,8 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .consult-head{padding:22px 20px 18px;}
   .consult-body{padding:20px 20px calc(env(safe-area-inset-bottom,0px) + 30px);}
   .consult-actions{grid-template-columns:1fr 1fr;}
-  .consult-actions .btn:last-child{grid-column:1 / -1;}
+  .c-actions .btn-gold{flex:1 1 100%;}
+  .c-actions .btn-line{flex:1 1 calc(50% - 7px);}
 }
 @media (max-width:380px){
   .ht-a{font-size:3.35rem;}
@@ -757,20 +775,14 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .hero-desc{display:none;}
 }
 
-/* desktop: keep the hero, channel chips and bottom bar inside the first viewport */
-@media (min-width:1001px) and (max-height:920px){
+/* desktop: keep the hero and bottom bar inside the first viewport */
+@media (min-width:1001px) and (max-height:980px){
   .hero{padding-top:calc(env(safe-area-inset-top,0px) + 92px);}
   .hero-inner{padding-bottom:20px;}
   .hero-kicker{margin-bottom:20px;}
   .hero-lede{margin-top:22px;}
   .hero-cta{margin-top:24px;}
   .hero-desc{margin-top:12px;}
-  .hero-channels{margin-top:12px;}
-}
-@media (min-width:1001px) and (max-height:820px){
-  .ht-a{font-size:clamp(4rem,min(15.2vw,21.5vh),13.2rem);}
-  .ht-b{font-size:clamp(2.5rem,min(9.2vw,12.8vh),8.3rem);}
-  .hero-en{margin-top:8px;}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -804,13 +816,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     <a href="#contact">문의 안내</a>
   </nav>
   <div class="header-right">
-    <a class="header-tel" href="tel:010-9344-6448">010-9344-6448</a>
-    <div class="header-social" role="group" aria-label="공식 채널">
-      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#03C75A"/><path d="M9 24V8h4.1l5.8 9.3V8H23v16h-4.1l-5.8-9.3V24z" fill="#fff"/></svg></a>
-      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FF5A4A"/><path d="M7.5 8h17v3.6h-6.4V24h-4.2V11.6H7.5z" fill="#fff"/><circle cx="21.6" cy="21.8" r="2.3" fill="#fff"/></svg></a>
-      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#FF0000"/><path d="M13.2 10.8L22.6 16l-9.4 5.2z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></a>
-      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="hdr-instagram" x1="5" y1="5" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F58529"/><stop offset=".36" stop-color="#DD2A7B"/><stop offset=".68" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#hdr-instagram)"/><rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.2" cy="10.8" r="1.25" fill="#fff"/></svg></a>
-    </div>
+    <a class="header-tel" href="tel:01093446448">010-9344-6448</a>
     <button class="btn btn-ghost header-cta" type="button" data-open-consult>상담 신청</button>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOverlay">
       <i></i><i></i>
@@ -837,7 +843,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   <div class="menu-foot">
     <button class="btn btn-gold" type="button" data-open-consult>상담 신청</button>
     <div class="mf-contact">
-      <a href="tel:010-9344-6448">010-9344-6448</a>
+      <a href="tel:01093446448">010-9344-6448</a>
       <a href="mailto:able___k@naver.com">able___k@naver.com</a>
       <span>경남 김해시 팔판로 32 · 김해 본사</span>
     </div>
@@ -877,6 +883,12 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     </div>
     <div class="hero-bottom">
       <a class="scroll-hint" href="#philosophy"><span class="scroll-track" aria-hidden="true"><i></i></span>Scroll to explore</a>
+      <div class="hero-social" role="group" aria-label="공식 채널">
+      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#03C75A"/><path d="M9 24V8h4.1l5.8 9.3V8H23v16h-4.1l-5.8-9.3V24z" fill="#fff"/></svg></a>
+      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FF5A4A"/><path d="M7.5 8h17v3.6h-6.4V24h-4.2V11.6H7.5z" fill="#fff"/><circle cx="21.6" cy="21.8" r="2.3" fill="#fff"/></svg></a>
+      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#FF0000"/><path d="M13.2 10.8L22.6 16l-9.4 5.2z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="hero-instagram" x1="5" y1="5" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F58529"/><stop offset=".36" stop-color="#DD2A7B"/><stop offset=".68" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#hero-instagram)"/><rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.2" cy="10.8" r="1.25" fill="#fff"/></svg></a>
+      </div>
       <div class="hero-coord">
         <span>Gimhae HQ · Changwon · Busan · Geoje</span>
         <span>35.23°N 128.89°E</span>
@@ -1047,7 +1059,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
       <div class="contact-grid">
         <div class="reveal">
           <p class="c-label">Phone — 상담 전화</p>
-          <a class="c-phone" href="tel:010-9344-6448">010-9344-6448</a>
+          <a class="c-phone" href="tel:01093446448">010-9344-6448</a>
           <br>
           <a class="c-email" href="mailto:able___k@naver.com">able___k@naver.com</a>
           <p class="c-addr">
@@ -1060,9 +1072,10 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
               <span>상담 신청하기</span>
               <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </button>
-            <a class="btn btn-line" href="tel:010-9344-6448">전화 걸기</a>
+            <a class="btn btn-line" id="contactSms" href="sms:01093446448?&amp;body=[에이블케이 디자인 시공 상담 문의]%0A성함:%0A연락처:%0A지역/평수:%0A문의내용:">문자 상담 보내기</a>
+            <a class="btn btn-line" id="contactTel" href="tel:01093446448">전화 걸기</a>
           </div>
-          <p class="c-hours">상담 신청서를 채우면 문의 글이 자동으로 정리됩니다. 복사해서 문자·메일로 보내시거나, 전화로 바로 말씀하셔도 됩니다.</p>
+          <p class="c-hours">상담 신청서를 작성해 접수하시면 담당자가 확인 후 연락드립니다. 문자·전화로 바로 문의하셔도 됩니다.</p>
         </div>
 
       </div>
@@ -1155,7 +1168,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     </button>
   </div>
   <div class="consult-body">
-    <p class="consult-lead">아래 내용을 적으면 문의 글이 자동으로 정리됩니다. 복사해서 문자·메일로 보내시거나, 전화로 바로 말씀하셔도 됩니다.</p>
+    <p class="consult-lead">아래 내용을 적고 <strong>상담 신청 접수</strong>를 누르면 바로 접수됩니다. 담당자가 확인 후 연락드리며, 급한 문의는 문자·전화로 바로 연결하실 수 있습니다.</p>
     <div class="field">
       <label class="field-label" for="cPlace">현장 위치</label>
       <input id="cPlace" type="text" placeholder="예: 김해 구산동, 부산 개금" autocomplete="off">
@@ -1181,14 +1194,28 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
       <span class="preview-label">문의 내용 미리보기</span>
       <pre id="consultPreview">현장 위치·공간 유형·문의 내용을 적으면 여기에 문의 글이 정리됩니다.</pre>
     </div>
+    <div class="consult-submit">
+      <button class="btn btn-gold" type="button" id="consultSubmit" aria-busy="false">
+        <span id="consultSubmitLabel">상담 신청 접수</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="consult-result" id="consultResult" role="status" aria-live="polite" hidden>
+      <p class="consult-result-msg" id="consultResultMsg"></p>
+      <div class="consult-result-actions" id="consultResultActions" hidden>
+        <a class="btn btn-gold" id="fallbackSms" href="sms:01093446448?&amp;body=[에이블케이 디자인 시공 상담 문의]%0A성함:%0A연락처:%0A지역/평수:%0A문의내용:">문자로 보내기</a>
+        <a class="btn btn-line" id="fallbackTel" href="tel:01093446448">전화하기</a>
+      </div>
+    </div>
     <div class="consult-actions">
-      <a class="btn btn-gold" href="tel:010-9344-6448">전화 상담</a>
-      <a class="btn btn-line" href="mailto:able___k@naver.com">메일 보내기</a>
+      <a class="btn btn-line" id="consultSms" href="sms:01093446448?&amp;body=[에이블케이 디자인 시공 상담 문의]%0A성함:%0A연락처:%0A지역/평수:%0A문의내용:">문자 상담</a>
+      <a class="btn btn-line" id="consultTel" href="tel:01093446448">전화 상담</a>
+      <a class="btn btn-line" id="consultMail" href="mailto:able___k@naver.com">메일 보내기</a>
       <button class="btn btn-line" type="button" id="copyBtn">문의 내용 복사</button>
     </div>
-    <p class="consult-note" id="copyState" role="status" aria-live="polite">메일·문자 앱이 열리면 복사한 내용을 붙여넣어 보내 주세요.</p>
+    <p class="consult-note" id="copyState" role="status" aria-live="polite">문의 내용을 복사해 두면 문자·메일로 보내기 편합니다.</p>
     <div class="consult-direct">
-      <a href="tel:010-9344-6448">010-9344-6448</a><span>·</span><a href="mailto:able___k@naver.com">able___k@naver.com</a>
+      <a href="tel:01093446448">010-9344-6448</a><span>·</span><a href="mailto:able___k@naver.com">able___k@naver.com</a>
     </div>
   </div>
 </aside>
@@ -1202,6 +1229,34 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   var $ = function(s, ctx){ return (ctx||document).querySelector(s); };
   var $$ = function(s, ctx){ return Array.prototype.slice.call((ctx||document).querySelectorAll(s)); };
   var ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  /* ---------------- COPY / DRAG / CONTEXT MENU GUARD ---------------- */
+  (function(){
+    var allowTags = { INPUT: 1, TEXTAREA: 1, SELECT: 1 };
+    ['copy', 'cut', 'selectstart', 'dragstart', 'contextmenu'].forEach(function(type){
+      document.addEventListener(type, function(e){
+        var t = e.target;
+        if (t && allowTags[String(t.tagName || '').toUpperCase()]) return;
+        if (t && t.isContentEditable) return;
+        e.preventDefault();
+      }, true);
+    });
+    /* devtools / view-source shortcuts are blocked outside form fields */
+    document.addEventListener('keydown', function(e){
+      var t = e.target;
+      var tag = String((t && t.tagName) || '').toUpperCase();
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+      var k = String(e.key || '').toLowerCase();
+      var code = String(e.code || '');
+      var mod = e.ctrlKey || e.metaKey;
+      var blocked = false;
+      if (e.key === 'F12' || e.keyCode === 123) blocked = true;
+      else if (mod && e.shiftKey && (code === 'KeyI' || code === 'KeyJ' || code === 'KeyC' || k === 'i' || k === 'j' || k === 'c')) blocked = true;
+      else if (e.metaKey && e.altKey && (code === 'KeyI' || code === 'KeyJ' || code === 'KeyC' || k === 'i' || k === 'j' || k === 'c')) blocked = true;
+      else if (mod && !e.shiftKey && !e.altKey && (code === 'KeyU' || k === 'u')) blocked = true;
+      if (blocked) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+  })();
 
   /* ---------------- DATA ---------------- */
   var CAT_LABEL = { COMMERCIAL:'상가 · 사무실', FRANCHISE:'프랜차이즈', RESIDENTIAL:'주거 · 리모델링' };
@@ -1689,6 +1744,15 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   var preview = $('#consultPreview'), copyState = $('#copyState');
   var drawerFocus = null;
 
+  /* Representative contact — every inquiry path (form, SMS, phone, mail) lands on the owner. */
+  var CONSULT_EMAIL = 'able___k@naver.com';
+  var CONSULT_TEL = '01093446448';
+  var CONSULT_TEL_DISPLAY = '010-9344-6448';
+  var consultSubmitBtn = $('#consultSubmit'), consultSubmitLabel = $('#consultSubmitLabel');
+  var consultResult = $('#consultResult'), consultResultMsg = $('#consultResultMsg'), consultResultActions = $('#consultResultActions');
+  var fallbackSms = $('#fallbackSms'), consultSms = $('#consultSms'), consultMail = $('#consultMail');
+  var consultSubmitting = false;
+
   function composeInquiry(){
     var place = cPlace.value.trim(), msg = cMsg.value.trim(), who = cName.value.trim();
     var lines = ['안녕하세요, 에이블케이 디자인에 시공 상담을 문의드립니다.'];
@@ -1698,10 +1762,110 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     if(who) lines.push('· 성함/연락처: ' + who);
     return { text: lines.length > 1 ? lines.join('\n') : '현장 위치·공간 유형·문의 내용을 적으면 여기에 문의 글이 정리됩니다.', empty: lines.length === 1 };
   }
+  function composeSubject(){
+    var place = cPlace.value.trim(), who = cName.value.trim();
+    return '[에이블케이 홈페이지 시공 문의] ' + (place || consultState.type || '시공 상담') + (who ? ' — ' + who : '');
+  }
+  function composeSmsText(){
+    var place = cPlace.value.trim(), msg = cMsg.value.trim(), who = cName.value.trim();
+    var lines = ['[에이블케이 디자인 시공 상담 문의]'];
+    lines.push('성함/연락처: ' + who);
+    lines.push('지역/평수: ' + place);
+    if(consultState.type) lines.push('공간 유형: ' + consultState.type);
+    lines.push('문의내용: ' + msg);
+    return lines.join('\n');
+  }
+  function syncContactLinks(){
+    var smsHref = 'sms:' + CONSULT_TEL + '?&body=' + encodeURIComponent(composeSmsText());
+    if(consultSms) consultSms.setAttribute('href', smsHref);
+    if(fallbackSms) fallbackSms.setAttribute('href', smsHref);
+    if(consultMail) consultMail.setAttribute('href', 'mailto:' + CONSULT_EMAIL + '?subject=' + encodeURIComponent(composeSubject()) + '&body=' + encodeURIComponent(composeInquiry().text));
+  }
+  function showConsultResult(kind, msg, showFallback){
+    if(!consultResult) return;
+    consultResult.hidden = false;
+    consultResult.classList.remove('is-ok', 'is-error');
+    if(kind) consultResult.classList.add(kind);
+    consultResultMsg.textContent = msg;
+    consultResultActions.hidden = !showFallback;
+    if(showFallback) syncContactLinks();
+    if(consultResult.scrollIntoView){
+      setTimeout(function(){ consultResult.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, 30);
+    }
+  }
+  function setConsultSubmitting(on){
+    consultSubmitting = on;
+    if(!consultSubmitBtn) return;
+    consultSubmitBtn.disabled = on;
+    consultSubmitBtn.setAttribute('aria-busy', on ? 'true' : 'false');
+    if(consultSubmitLabel) consultSubmitLabel.textContent = on ? '접수 중…' : '상담 신청 접수';
+  }
+  function cleanText(v){
+    return String(v == null ? '' : v)
+      .replace(/<\s*(script|style|iframe|object|embed|svg)\b[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, ' ')
+      .replace(/<\s*\/?\s*(script|iframe|object|embed|style|svg|img|link|meta)[^>]*>/gi, ' ')
+      .replace(/<[^>]*>/g, '')
+      .replace(/[<>]/g, '')
+      .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
+      .replace(/[ \t]+/g, ' ')
+      .replace(/\s*\n\s*/g, ' ')
+      .trim();
+  }
+  function submitConsult(){
+    if(consultSubmitting) return;
+    var c = composeInquiry();
+    if(c.empty){
+      showConsultResult('is-error', '현장 위치·공간 유형·문의 내용을 먼저 적어 주세요.', false);
+      if(cPlace) cPlace.focus();
+      return;
+    }
+    /* strip any HTML / control characters from the visitor input before it leaves the page */
+    var place = cleanText(cPlace.value), msg = cleanText(cMsg.value), who = cleanText(cName.value), safeType = cleanText(consultState.type);
+    var safeLines = ['안녕하세요, 에이블케이 디자인에 시공 상담을 문의드립니다.'];
+    if(place) safeLines.push('· 현장 위치: ' + place);
+    if(safeType) safeLines.push('· 공간 유형: ' + safeType);
+    if(msg) safeLines.push('· 문의 내용: ' + msg);
+    if(who) safeLines.push('· 성함/연락처: ' + who);
+    var safeSubject = '[에이블케이 홈페이지 시공 문의] ' + (place || safeType || '시공 상담') + (who ? ' — ' + who : '');
+    var payload = {
+      '_subject': safeSubject,
+      '_captcha': 'false',
+      '_template': 'table',
+      'name': who || '홈페이지 방문자',
+      '현장 위치': place || '-',
+      '공간 유형': safeType || '-',
+      '문의 내용': msg || '-',
+      '성함·연락처': who || '-',
+      'message': safeLines.join('\n')
+    };
+    var okMsg = '접수되었습니다. 담당자가 확인 후 ' + CONSULT_TEL_DISPLAY + '로 연락드리겠습니다.';
+    var failMsg = '온라인 접수 연결 중 오류가 있어 문자 또는 전화로 바로 연결해 드립니다.';
+    var fail = function(){ setConsultSubmitting(false); showConsultResult('is-error', failMsg, true); };
+    var done = function(){
+      setConsultSubmitting(false);
+      showConsultResult('is-ok', okMsg, false);
+      copyState.textContent = '접수가 완료되었습니다. 담당자가 확인 후 연락드립니다.';
+    };
+    if(!window.fetch){ fail(); return; }
+    setConsultSubmitting(true);
+    fetch('https://formsubmit.co/ajax/' + CONSULT_EMAIL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function(res){
+      return res.json().catch(function(){ return null; }).then(function(data){
+        var ok = res.ok && data && (data.success === true || data.success === 'true');
+        if(!ok) throw new Error((data && data.message) || ('HTTP ' + res.status));
+        return data;
+      });
+    }).then(done).catch(fail);
+  }
   function updatePreview(){
     var c = composeInquiry();
     preview.textContent = c.text;
-    copyState.textContent = '메일·문자 앱이 열리면 복사한 내용을 붙여넣어 보내 주세요.';
+    copyState.textContent = '문의 내용을 복사해 두면 문자·메일로 보내기 편합니다.';
+    syncContactLinks();
+    if(consultResult && !consultResult.hidden && !consultSubmitting) consultResult.hidden = true;
   }
   function openConsult(){
     if(modal.classList.contains('open')) closeModal();
@@ -1740,12 +1904,14 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     });
   });
   [cPlace, cMsg, cName].forEach(function(el){ el.addEventListener('input', updatePreview); });
+  [cPlace, cName].forEach(function(el){ el.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); submitConsult(); } }); });
+  if(consultSubmitBtn) consultSubmitBtn.addEventListener('click', submitConsult);
 
   $('#copyBtn').addEventListener('click', function(){
     var c = composeInquiry();
     if(c.empty){ copyState.textContent = '현장 위치·공간 유형·문의 내용을 먼저 적어 주세요.'; return; }
     var done = function(){ copyState.textContent = '복사됐습니다. 문자나 메일로 붙여넣어 보내 주세요.'; };
-    var fail = function(){ copyState.textContent = '복사가 막혀 있습니다. 미리보기 글을 길게 눌러 직접 복사해 주세요.'; };
+    var fail = function(){ copyState.textContent = '복사가 막혀 있습니다. 문자 상담이나 전화 상담을 이용해 주세요.'; };
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(c.text).then(done).catch(function(){ if(legacyCopy(c.text)) done(); else fail(); });
     } else {
