@@ -160,10 +160,10 @@ body::after{
 .header-right{display:flex;align-items:center;gap:16px;}
 .header-tel{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:rgba(244,241,234,.72);transition:color .3s;display:none;}
 .header-tel:hover{color:var(--gold-2);}
-.header-social{display:flex;align-items:center;gap:2px;}
-.header-social a{display:grid;place-items:center;width:32px;height:32px;border:1px solid transparent;border-radius:50%;color:rgba(244,241,234,.62);transition:color .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease);}
-.header-social a svg{width:17px;height:17px;display:block;}
-.header-social a:hover{color:var(--gold-2);border-color:rgba(197,160,89,.44);background:rgba(197,160,89,.09);}
+.header-social{display:flex;align-items:center;gap:7px;}
+.header-social a{display:block;width:28px;height:28px;border-radius:7px;transition:transform .3s var(--ease),box-shadow .3s var(--ease);-webkit-tap-highlight-color:transparent;}
+.header-social a .ch-svg{width:28px;height:28px;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.38));}
+.header-social a:hover{transform:translateY(-2px) scale(1.07);box-shadow:0 8px 18px rgba(0,0,0,.4);}
 .header-cta{min-height:44px;padding:0 20px;font-size:13px;letter-spacing:.22em;}
 .menu-btn{
   display:none;width:46px;height:46px;border:1px solid rgba(197,160,89,.4);border-radius:50%;
@@ -200,10 +200,10 @@ body::after{
 .menu-foot .mf-contact{display:flex;flex-direction:column;gap:6px;font-family:var(--f-mono);font-size:13px;letter-spacing:.04em;color:var(--muted);}
 .menu-foot .mf-contact a{color:var(--gold-2);}
 .menu-top{display:flex;flex-direction:column;}
-.menu-social{display:flex;align-items:center;gap:10px;margin-bottom:28px;}
-.menu-social a{display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(197,160,89,.28);border-radius:50%;color:var(--gold-2);transition:color .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease);-webkit-tap-highlight-color:transparent;}
-.menu-social a svg{width:18px;height:18px;display:block;}
-.menu-social a:hover,.menu-social a:active{border-color:var(--gold);color:var(--cream);background:rgba(197,160,89,.1);}
+.menu-social{display:flex;align-items:center;gap:12px;margin-bottom:28px;}
+.menu-social a{display:block;width:40px;height:40px;border-radius:10px;transition:transform .3s var(--ease),box-shadow .3s var(--ease);-webkit-tap-highlight-color:transparent;}
+.menu-social a .ch-svg{width:40px;height:40px;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.36));}
+.menu-social a:hover,.menu-social a:active{transform:translateY(-2px) scale(1.05);box-shadow:0 10px 22px rgba(0,0,0,.4);}
 
 /* ============ hero ============ */
 .hero{
@@ -270,10 +270,26 @@ body::after{
 .scroll-track{position:relative;width:1px;height:34px;background:rgba(244,241,234,.2);overflow:hidden;}
 .scroll-track i{position:absolute;left:0;top:0;width:1px;height:12px;background:var(--gold);animation:scrollDrop 2.2s var(--ease) infinite;}
 @keyframes scrollDrop{0%{transform:translateY(-14px);}70%{transform:translateY(36px);}100%{transform:translateY(36px);}}
-.hero-social{display:flex;align-items:center;gap:12px;}
-.hero-social a{display:grid;place-items:center;width:26px;height:26px;color:rgba(244,241,234,.56);transition:color .3s var(--ease),transform .3s var(--ease);}
-.hero-social a svg{width:16px;height:16px;display:block;}
-.hero-social a:hover{color:var(--gold-2);transform:translateY(-1px);}
+.hero-social{display:flex;align-items:center;gap:9px;}
+.hero-social a{display:block;width:30px;height:30px;border-radius:8px;transition:transform .3s var(--ease),box-shadow .3s var(--ease);-webkit-tap-highlight-color:transparent;}
+.hero-social a .ch-svg{width:30px;height:30px;display:block;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4));}
+.hero-social a:hover{transform:translateY(-2px) scale(1.07);box-shadow:0 8px 20px rgba(0,0,0,.42);}
+/* mobile / tablet channel row directly under the hero CTA */
+.hero-channels{display:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;max-width:560px;}
+.hero-channel{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:44px;padding:0 5px;min-width:0;
+  border:1px solid rgba(197,160,89,.32);border-radius:2px;
+  background:rgba(10,16,14,.48);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  color:rgba(244,241,234,.94);
+  font-family:var(--f-kr);font-weight:500;font-size:11.5px;letter-spacing:-.02em;line-height:1;
+  white-space:nowrap;
+  transition:border-color .3s var(--ease),background .3s var(--ease),transform .3s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.hero-channel .ch-svg{width:22px;height:22px;flex:none;display:block;filter:drop-shadow(0 2px 5px rgba(0,0,0,.36));}
+.hero-channel:hover,.hero-channel:active{border-color:var(--gold);background:rgba(197,160,89,.16);transform:translateY(-1px);}
 .hero-coord{display:flex;gap:26px;flex-wrap:wrap;}
 .hero-coord span{white-space:nowrap;}
 
@@ -448,7 +464,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 /* ============ contact ============ */
 .contact{background:radial-gradient(90% 70% at 85% 108%,rgba(197,160,89,.16),transparent 60%),linear-gradient(180deg,#0A100E 0%,#0B1310 100%);overflow:hidden;}
 .contact-head{max-width:1000px;margin-bottom:clamp(42px,6vw,84px);}
-.contact-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,104px);align-items:start;}
+.contact-grid{display:grid;grid-template-columns:minmax(0,680px);gap:clamp(36px,6vw,104px);align-items:start;}
 .c-label{font-family:var(--f-label);font-weight:500;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 12px;}
 .c-phone{display:inline-block;font-family:var(--f-display);font-weight:500;font-size:clamp(38px,5.2vw,72px);line-height:1;letter-spacing:-.01em;color:var(--cream);transition:color .3s;font-variant-numeric:tabular-nums;}
 .c-phone:hover{color:var(--gold-2);}
@@ -458,21 +474,6 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 .c-addr strong{display:block;color:var(--cream);font-weight:500;font-size:16px;margin-bottom:2px;}
 .c-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;}
 .c-hours{margin:26px 0 0;font-size:13px;color:var(--muted-2);line-height:1.7;word-break:keep-all;}
-
-.channels{border-top:1px solid var(--line);padding-top:22px;}
-.channels .c-label{margin:0 0 18px;}
-.channel-icons{display:flex;flex-wrap:wrap;gap:10px 12px;}
-.channel-icon{
-  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;
-  min-width:72px;padding:12px 10px 10px;border:1px solid rgba(197,160,89,.24);
-  color:var(--gold-2);text-align:center;
-  transition:color .35s var(--ease),border-color .35s var(--ease),background .35s var(--ease),transform .35s var(--ease);
-  -webkit-tap-highlight-color:transparent;
-}
-.channel-icon svg{width:19px;height:19px;display:block;}
-.channel-icon em{font-style:normal;font-family:var(--f-label);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);transition:color .35s var(--ease);}
-.channel-icon:hover{border-color:var(--gold);background:rgba(197,160,89,.09);color:var(--cream);transform:translateY(-2px);}
-.channel-icon:hover em{color:var(--gold-2);}
 
 /* ============ footer ============ */
 .site-footer{border-top:1px solid var(--line-2);padding:34px var(--gutter) calc(34px + env(safe-area-inset-bottom,0px));background:#080D0B;}
@@ -635,6 +636,8 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 @media (max-width:1000px){
   .site-nav,.header-cta,.header-social{display:none;}
   .menu-btn{display:inline-flex;}
+  .hero-social{display:none;}
+  .hero-channels{display:grid;}
   .phil-top{grid-template-columns:1fr;align-items:start;}
   .pillars{grid-template-columns:1fr;border-top:1px solid var(--line);}
   .pillar{padding:26px 0 24px;border-bottom:1px solid var(--line-2);}
@@ -673,7 +676,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .hero-coord span:nth-child(2){display:none;}
   .hero-social{display:none;}
   .bgm{right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);}
-  .bgm.is-top{bottom:calc(env(safe-area-inset-bottom,0px) + 106px);}
+  .bgm.is-top{bottom:calc(env(safe-area-inset-bottom,0px) + 100px);}
   .bgm-toggle{height:42px;padding:0 14px 0 6px;gap:9px;}
   .bgm-icon{width:28px;height:28px;}
   .bgm-text{font-size:11.5px;}
@@ -731,6 +734,25 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 @media (max-width:380px){
   .ht-a{font-size:3.35rem;}
   .hero-coord{display:none;}
+  .hero-channels{gap:6px;margin-top:12px;}
+  .hero-channel{gap:4px;padding:0 3px;font-size:10.5px;}
+  .hero-channel .ch-svg{width:20px;height:20px;}
+}
+
+@media (max-width:720px) and (max-height:800px){
+  .hero{padding-top:calc(env(safe-area-inset-top,0px) + 84px);}
+  .hero-kicker{margin-bottom:14px;}
+  .hero-lede{margin-top:16px;}
+  .hero-cta{margin-top:18px;}
+  .bgm.is-top{bottom:calc(env(safe-area-inset-bottom,0px) + 88px);}
+}
+@media (max-width:720px) and (max-height:700px){
+  .hero{padding-top:calc(env(safe-area-inset-top,0px) + 72px);}
+  .hero-kicker{margin-bottom:9px;}
+  .hero-lede{margin-top:9px;}
+  .hero-en{margin-top:6px;}
+  .hero-cta{margin-top:12px;gap:10px;}
+  .hero-desc{display:none;}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -766,10 +788,10 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   <div class="header-right">
     <a class="header-tel" href="tel:010-9344-6448">010-9344-6448</a>
     <div class="header-social" role="group" aria-label="공식 채널">
-      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h4.3l6.4 8.7V4.5h4.3v15h-4.3l-6.4-8.7v8.7H4.5z" fill="currentColor"/></svg></a>
-      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h13v3.2h-4.6v11.8H8.1V7.7H3.5z" fill="currentColor"/><circle cx="17.6" cy="17.3" r="2.2" fill="currentColor"/></svg></a>
-      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.6 7.9c-.2-1-.9-1.7-1.9-1.9C18 5.6 12 5.6 12 5.6s-6 0-7.7.4c-1 .2-1.7.9-1.9 1.9C2 9.6 2 12 2 12s0 2.4.4 4.1c.2 1 .9 1.7 1.9 1.9 1.7.4 7.7.4 7.7.4s6 0 7.7-.4c1-.2 1.7-.9 1.9-1.9.4-1.7.4-4.1.4-4.1s0-2.4-.4-4.1zM10.2 15V9l5.2 3-5.2 3z" fill="currentColor"/></svg></a>
-      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#03C75A"/><path d="M9 24V8h4.1l5.8 9.3V8H23v16h-4.1l-5.8-9.3V24z" fill="#fff"/></svg></a>
+      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FF5A4A"/><path d="M7.5 8h17v3.6h-6.4V24h-4.2V11.6H7.5z" fill="#fff"/><circle cx="21.6" cy="21.8" r="2.3" fill="#fff"/></svg></a>
+      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#FF0000"/><path d="M13.2 10.8L22.6 16l-9.4 5.2z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="hdr-instagram" x1="5" y1="5" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F58529"/><stop offset=".36" stop-color="#DD2A7B"/><stop offset=".68" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#hdr-instagram)"/><rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.2" cy="10.8" r="1.25" fill="#fff"/></svg></a>
     </div>
     <button class="btn btn-ghost header-cta" type="button" data-open-consult>상담 신청</button>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOverlay">
@@ -782,10 +804,10 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
   <div class="menu-top">
     <div class="menu-social" role="group" aria-label="공식 채널">
-      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h4.3l6.4 8.7V4.5h4.3v15h-4.3l-6.4-8.7v8.7H4.5z" fill="currentColor"/></svg></a>
-      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h13v3.2h-4.6v11.8H8.1V7.7H3.5z" fill="currentColor"/><circle cx="17.6" cy="17.3" r="2.2" fill="currentColor"/></svg></a>
-      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.6 7.9c-.2-1-.9-1.7-1.9-1.9C18 5.6 12 5.6 12 5.6s-6 0-7.7.4c-1 .2-1.7.9-1.9 1.9C2 9.6 2 12 2 12s0 2.4.4 4.1c.2 1 .9 1.7 1.9 1.9 1.7.4 7.7.4 7.7.4s6 0 7.7-.4c1-.2 1.7-.9 1.9-1.9.4-1.7.4-4.1.4-4.1s0-2.4-.4-4.1zM10.2 15V9l5.2 3-5.2 3z" fill="currentColor"/></svg></a>
-      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#03C75A"/><path d="M9 24V8h4.1l5.8 9.3V8H23v16h-4.1l-5.8-9.3V24z" fill="#fff"/></svg></a>
+      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FF5A4A"/><path d="M7.5 8h17v3.6h-6.4V24h-4.2V11.6H7.5z" fill="#fff"/><circle cx="21.6" cy="21.8" r="2.3" fill="#fff"/></svg></a>
+      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#FF0000"/><path d="M13.2 10.8L22.6 16l-9.4 5.2z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="menu-instagram" x1="5" y1="5" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F58529"/><stop offset=".36" stop-color="#DD2A7B"/><stop offset=".68" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#menu-instagram)"/><rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.2" cy="10.8" r="1.25" fill="#fff"/></svg></a>
     </div>
     <nav class="menu-links" aria-label="모바일 메뉴">
       <a href="#philosophy" data-menu-link><span class="mi">01</span><span class="ml">회사 소개</span><span class="mk">Philosophy</span></a>
@@ -828,14 +850,20 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
         </a>
         <button class="btn btn-ghost" type="button" data-open-consult>시공 상담 신청</button>
       </div>
+      <div class="hero-channels" role="group" aria-label="공식 채널">
+      <a class="hero-channel" href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#03C75A"/><path d="M9 24V8h4.1l5.8 9.3V8H23v16h-4.1l-5.8-9.3V24z" fill="#fff"/></svg><span>네이버</span></a>
+      <a class="hero-channel" href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FF5A4A"/><path d="M7.5 8h17v3.6h-6.4V24h-4.2V11.6H7.5z" fill="#fff"/><circle cx="21.6" cy="21.8" r="2.3" fill="#fff"/></svg><span>티스토리</span></a>
+      <a class="hero-channel" href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#FF0000"/><path d="M13.2 10.8L22.6 16l-9.4 5.2z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg><span>유튜브</span></a>
+      <a class="hero-channel" href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="mob-instagram" x1="5" y1="5" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F58529"/><stop offset=".36" stop-color="#DD2A7B"/><stop offset=".68" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#mob-instagram)"/><rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.2" cy="10.8" r="1.25" fill="#fff"/></svg><span>인스타</span></a>
+      </div>
     </div>
     <div class="hero-bottom">
       <a class="scroll-hint" href="#philosophy"><span class="scroll-track" aria-hidden="true"><i></i></span>Scroll to explore</a>
       <div class="hero-social" role="group" aria-label="공식 채널">
-        <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h4.3l6.4 8.7V4.5h4.3v15h-4.3l-6.4-8.7v8.7H4.5z" fill="currentColor"/></svg></a>
-        <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h13v3.2h-4.6v11.8H8.1V7.7H3.5z" fill="currentColor"/><circle cx="17.6" cy="17.3" r="2.2" fill="currentColor"/></svg></a>
-        <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.6 7.9c-.2-1-.9-1.7-1.9-1.9C18 5.6 12 5.6 12 5.6s-6 0-7.7.4c-1 .2-1.7.9-1.9 1.9C2 9.6 2 12 2 12s0 2.4.4 4.1c.2 1 .9 1.7 1.9 1.9 1.7.4 7.7.4 7.7.4s6 0 7.7-.4c1-.2 1.7-.9 1.9-1.9.4-1.7.4-4.1.4-4.1s0-2.4-.4-4.1zM10.2 15V9l5.2 3-5.2 3z" fill="currentColor"/></svg></a>
-        <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg></a>
+      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그" title="네이버 블로그"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#03C75A"/><path d="M9 24V8h4.1l5.8 9.3V8H23v16h-4.1l-5.8-9.3V24z" fill="#fff"/></svg></a>
+      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리" title="티스토리"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#FF5A4A"/><path d="M7.5 8h17v3.6h-6.4V24h-4.2V11.6H7.5z" fill="#fff"/><circle cx="21.6" cy="21.8" r="2.3" fill="#fff"/></svg></a>
+      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브" title="유튜브"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7.5" fill="#FF0000"/><path d="M13.2 10.8L22.6 16l-9.4 5.2z" fill="#fff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램" title="인스타그램"><svg class="ch-svg" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="hero-instagram" x1="5" y1="5" x2="27" y2="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F58529"/><stop offset=".36" stop-color="#DD2A7B"/><stop offset=".68" stop-color="#8134AF"/><stop offset="1" stop-color="#515BD4"/></linearGradient></defs><rect width="32" height="32" rx="7.5" fill="url(#hero-instagram)"/><rect x="8.4" y="8.4" width="15.2" height="15.2" rx="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16" cy="16" r="3.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="21.2" cy="10.8" r="1.25" fill="#fff"/></svg></a>
       </div>
       <div class="hero-coord">
         <span>Gimhae HQ · Changwon · Busan · Geoje</span>
@@ -1025,27 +1053,6 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="c-hours">상담 신청서를 채우면 문의 글이 자동으로 정리됩니다. 복사해서 문자·메일로 보내시거나, 전화로 바로 말씀하셔도 됩니다.</p>
         </div>
 
-        <div class="channels reveal" style="--d:120ms" aria-label="공식 채널">
-          <p class="c-label">Online — 채널</p>
-          <div class="channel-icons">
-            <a class="channel-icon" href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer" aria-label="네이버 블로그">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h4.3l6.4 8.7V4.5h4.3v15h-4.3l-6.4-8.7v8.7H4.5z" fill="currentColor"/></svg>
-              <em>Naver</em>
-            </a>
-            <a class="channel-icon" href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer" aria-label="티스토리">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h13v3.2h-4.6v11.8H8.1V7.7H3.5z" fill="currentColor"/><circle cx="17.6" cy="17.3" r="2.2" fill="currentColor"/></svg>
-              <em>Tistory</em>
-            </a>
-            <a class="channel-icon" href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer" aria-label="유튜브">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" clip-rule="evenodd" d="M21.6 7.9c-.2-1-.9-1.7-1.9-1.9C18 5.6 12 5.6 12 5.6s-6 0-7.7.4c-1 .2-1.7.9-1.9 1.9C2 9.6 2 12 2 12s0 2.4.4 4.1c.2 1 .9 1.7 1.9 1.9 1.7.4 7.7.4 7.7.4s6 0 7.7-.4c1-.2 1.7-.9 1.9-1.9.4-1.7.4-4.1.4-4.1s0-2.4-.4-4.1zM10.2 15V9l5.2 3-5.2 3z" fill="currentColor"/></svg>
-              <em>YouTube</em>
-            </a>
-            <a class="channel-icon" href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer" aria-label="인스타그램">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
-              <em>Instagram</em>
-            </a>
-          </div>
-        </div>
       </div>
     </div>
   </section>
