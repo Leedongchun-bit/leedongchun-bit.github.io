@@ -273,7 +273,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 }
 .j-title em{font-style:italic;font-weight:400;color:var(--gold);}
 .j-hero-kr{
-  margin:28px 0 0;max-width:680px;font-size:clamp(16px,1.42vw,20px);line-height:1.8;
+  margin:28px 0 0;max-width:780px;font-size:clamp(16px,1.42vw,20px);line-height:1.8;
   color:var(--muted);word-break:keep-all;letter-spacing:-.01em;
 }
 .j-hero-kr strong{color:var(--cream);font-weight:500;}
@@ -317,7 +317,54 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 .j-count{margin:0;padding-bottom:8px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);white-space:nowrap;}
 .j-count b{color:var(--gold-2);font-weight:400;}
 
+/* ============ category filter tabs ============ */
+.j-filter{
+  display:flex;align-items:center;justify-content:space-between;gap:10px 28px;flex-wrap:wrap;
+  margin:calc(-1 * clamp(8px,1.1vw,16px)) 0 clamp(30px,3.8vw,54px);padding:15px 0 13px;
+  border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);
+}
+.j-filter-title{display:flex;align-items:center;gap:10px;margin:0;font-family:var(--f-label);font-weight:500;font-size:11.5px;line-height:1;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+.j-filter-title::before{content:"";width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex:none;opacity:.9;}
+.j-filter-title em{font-family:var(--f-kr);font-style:normal;font-weight:400;font-size:11.5px;letter-spacing:.16em;color:var(--muted-2);text-transform:none;}
+.j-tabs{display:flex;align-items:center;gap:clamp(16px,2.1vw,32px);flex-wrap:wrap;}
+.j-tab{
+  position:relative;display:inline-flex;align-items:baseline;gap:6px;min-height:40px;padding:8px 0;
+  border:0;background:none;cursor:pointer;white-space:nowrap;
+  font-family:var(--f-kr);font-weight:500;font-size:13.5px;letter-spacing:.05em;color:rgba(244,241,234,.58);
+  transition:color .3s var(--ease);-webkit-tap-highlight-color:transparent;
+}
+.j-tab sup{font-family:var(--f-mono);font-size:9.5px;font-weight:400;letter-spacing:.04em;color:var(--gold);opacity:.8;transition:opacity .3s;}
+.j-tab:hover{color:var(--cream);}
+.j-tab:hover sup{opacity:1;}
+.j-tab::after{content:"";position:absolute;left:0;right:0;bottom:-13px;height:1px;background:linear-gradient(90deg,var(--gold),var(--gold-2));transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease);}
+.j-tab.is-active{color:var(--gold-2);}
+.j-tab.is-active sup{color:var(--gold-2);opacity:1;}
+.j-tab.is-active::after{transform:scaleX(1);}
+.j-tab.is-zero{color:rgba(244,241,234,.3);}
+.j-tab.is-zero sup{opacity:.4;}
+.j-tab.is-zero:hover{color:var(--muted);}
+.j-tab.is-zero.is-active{color:var(--gold-2);}
+
+/* ============ empty category state ============ */
+.j-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;
+  min-height:clamp(240px,26vw,320px);padding:clamp(44px,6vw,72px) clamp(20px,4vw,48px);
+  border:1px solid var(--line);
+  background:
+    radial-gradient(62% 92% at 50% 0%,rgba(197,160,89,.11),transparent 70%),
+    linear-gradient(180deg,rgba(23,52,47,.42),rgba(10,16,14,.28));
+}
+.j-empty[hidden]{display:none;}
+.j-empty-mark{
+  width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(197,160,89,.45);border-radius:50%;
+  color:var(--gold);font-family:var(--f-display);font-style:italic;font-size:21px;line-height:1;background:rgba(197,160,89,.06);
+}
+.j-empty-label{margin:4px 0 0;font-family:var(--f-label);font-weight:500;font-size:11px;line-height:1;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);}
+.j-empty-msg{margin:0;max-width:480px;font-family:var(--f-display);font-weight:400;font-size:clamp(19px,2vw,26px);line-height:1.55;letter-spacing:-.012em;color:var(--cream);word-break:keep-all;text-wrap:balance;}
+
 .j-card{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(26px,4.4vw,72px);align-items:center;}
+.j-card[hidden]{display:none;}
+.j-card:not([hidden]) ~ .j-card:not([hidden]){margin-top:clamp(54px,6.4vw,104px);padding-top:clamp(54px,6.4vw,104px);border-top:1px solid var(--line-2);}
 .j-card-media{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#0A100E;}
 .j-card-media img{
   width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform:scale(1.012);
@@ -439,6 +486,12 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .strip{padding:13px 0;}
   .strip-group span{font-size:12px;letter-spacing:.24em;gap:16px;padding-right:16px;}
   .j-issues-head .sec-title{margin-top:18px;}
+  .j-filter{gap:6px 14px;padding:12px 0 11px;margin-bottom:26px;}
+  .j-tabs{width:100%;flex-wrap:wrap;gap:0 17px;}
+  .j-tab{font-size:13px;min-height:36px;padding:6px 0;}
+  .j-tab::after{bottom:2px;}
+  .j-empty{min-height:220px;padding:36px 18px;}
+  .j-card:not([hidden]) ~ .j-card:not([hidden]){margin-top:44px;padding-top:44px;}
   .j-card-media{aspect-ratio:4/3;}
   .j-badge{top:12px;padding:6px 8px;font-size:10px;}
   .j-badge.no{left:12px;}
@@ -538,10 +591,12 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
         <label class="field-label" for="wCategory">분류</label>
         <div class="w-select">
           <select id="wCategory" name="category" aria-label="글 분류">
-            <option value="인테리어·시공">인테리어·시공</option>
-            <option value="경제·창업">경제·창업</option>
-            <option value="일상·생각">일상·생각</option>
-            <option value="고객 후기·문의">고객 후기·문의</option>
+            <option value="인테리어">인테리어</option>
+            <option value="일상">일상</option>
+            <option value="여행">여행</option>
+            <option value="맛집">맛집</option>
+            <option value="경제">경제</option>
+            <option value="고객 후기">고객 후기</option>
           </select>
           <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </div>
@@ -589,7 +644,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     <div class="wrap j-hero-inner">
       <p class="eyebrow reveal">Able:K Magazine — 2026</p>
       <h1 class="j-title reveal" id="journalTitle">The Able:K <em>Magazine.</em></h1>
-      <p class="j-hero-kr reveal"><strong>에이블케이 인테리어 매거진.</strong><br>현장에서 확인한 기준과 선택을, 계약 전에 짚어야 할 순서대로 차분히 기록합니다.</p>
+      <p class="j-hero-kr reveal"><strong>에이블케이 라운지.</strong><br>공간을 넘어 삶과 취향, 경제의 이야기를 자유롭게 나누고 기록하는 곳입니다.</p>
       <div class="j-hero-foot reveal">
         <div class="j-meta" aria-label="발행 정보">
           <span class="j-meta-vol">Vol. 01</span>
@@ -612,8 +667,8 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   <!-- ================= MARQUEE STRIP ================= -->
   <div class="strip" aria-hidden="true">
     <div class="strip-track">
-      <div class="strip-group"><span>Field Notes</span><span>Contract Checklist</span><span>Site Standards</span><span>Material &amp; Finish</span><span>3D Pre-Design</span><span>김해 · 창원 · 부산 · 거제 · 양산 · 포항</span></div>
-      <div class="strip-group"><span>Field Notes</span><span>Contract Checklist</span><span>Site Standards</span><span>Material &amp; Finish</span><span>3D Pre-Design</span><span>김해 · 창원 · 부산 · 거제 · 양산 · 포항</span></div>
+      <div class="strip-group"><span>Interior</span><span>Economy</span><span>Daily Notes</span><span>Travel</span><span>Dining</span><span>Community</span><span>Gimhae · Changwon · Busan · Geoje</span></div>
+      <div class="strip-group"><span>Interior</span><span>Economy</span><span>Daily Notes</span><span>Travel</span><span>Dining</span><span>Community</span><span>Gimhae · Changwon · Busan · Geoje</span></div>
     </div>
   </div>
 
@@ -625,14 +680,33 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b>01</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">01</b> Issue</p>
       </div>
 
-      <article class="j-card reveal" aria-labelledby="issue01Title">
+      <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
+      <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
+        <p class="j-filter-title">Browse <em>카테고리</em></p>
+        <div class="j-tabs" id="journalTabs">
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">01</sup></button>
+          <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
+          <button class="j-tab is-zero" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">00</sup></button>
+          <button class="j-tab is-zero" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">00</sup></button>
+          <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
+          <button class="j-tab is-zero" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">00</sup></button>
+          <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
+        </div>
+      </div>
+
+      <div class="j-items" id="journalItems">
+      <!-- 새 글 카드는 JOURNAL_ITEMS_START 주석 바로 아래에 추가합니다 (최신 글이 맨 위).
+           카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
+           인테리어 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
+      <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="인테리어" aria-labelledby="issue01Title">
         <a class="j-card-media" href="sang-ga-interior-checklist/" tabindex="-1" aria-label="김해·창원 상가 인테리어, 견적 받기 전 꼭 확인해야 할 5가지 기준 — 글 읽기">
           <img src="../assets/img/lovemeat-1.jpg" alt="거제 정육점 인테리어 LOVE MEAT 외관" width="950" height="986" loading="eager" decoding="async">
           <span class="j-badge no">No. 01</span>
-          <span class="j-badge cat">상가 인테리어 · 견적 가이드</span>
+          <span class="j-badge cat">인테리어</span>
         </a>
         <div class="j-card-body">
           <p class="j-card-meta"><span>2026. 12. 19</span><i aria-hidden="true"></i><span>약 7분</span><i aria-hidden="true"></i><span>Field Note</span></p>
@@ -651,6 +725,15 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           </a>
         </div>
       </article>
+      <!-- JOURNAL_ITEMS_END -->
+      </div>
+
+      <!-- 카테고리에 글이 0개일 때 필터 JS가 표시 (기본 숨김) -->
+      <div class="j-empty" id="journalEmpty" role="status" aria-live="polite" hidden>
+        <span class="j-empty-mark" aria-hidden="true">A</span>
+        <p class="j-empty-label">Coming Soon</p>
+        <p class="j-empty-msg">아직 등록된 글이 없습니다. 곧 새로운 이야기가 올라옵니다.</p>
+      </div>
 
       <p class="j-next reveal"><b>Next Issue</b> 새로운 현장 기록과 시공 기준을 정리해, 이곳에 순서대로 올립니다.</p>
     </div>
@@ -778,7 +861,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 
   /* ---------------- MAGAZINE WRITE-REQUEST DRAWER ---------------- */
   var WRITE_ENDPOINT = 'https://formsubmit.co/ajax/chun77772164@gmail.com';
-  var WRITE_CATEGORIES = ['인테리어·시공', '경제·창업', '일상·생각', '고객 후기·문의'];
+  var WRITE_CATEGORIES = ['인테리어', '일상', '여행', '맛집', '경제', '고객 후기'];
   var writeDrawer = $('#writeDrawer'), writeScrim = $('#writeScrim');
   var writeForm = $('#writeForm'), writeDone = $('#writeDone');
   var wCategory = $('#wCategory'), wAuthor = $('#wAuthor'), wContact = $('#wContact'), wTitle = $('#wTitle'), wContent = $('#wContent');
@@ -927,6 +1010,57 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   }
   if(writeForm) writeForm.addEventListener('submit', submitWrite);
   window.__ABLEK_WRITE__ = { endpoint: WRITE_ENDPOINT, categories: WRITE_CATEGORIES };
+
+  /* ---------------- MAGAZINE CATEGORY FILTER TABS ---------------- */
+  (function(){
+    var tabWrap = $('#journalTabs');
+    var itemWrap = $('#journalItems');
+    var emptyBox = $('#journalEmpty');
+    var totalEl = $('#journalTotal');
+    if(!tabWrap || !itemWrap) return;
+    var tabs = $$('.j-tab', tabWrap);
+    var cards = $$('.j-card[data-category]', itemWrap);
+    function pad2(n){ return (n < 10 ? '0' : '') + n; }
+    function countFor(filter){
+      if(filter === '전체') return cards.length;
+      var n = 0;
+      cards.forEach(function(c){ if((c.getAttribute('data-category') || '') === filter) n++; });
+      return n;
+    }
+    $$('sup[data-count]', tabWrap).forEach(function(el){
+      var key = el.getAttribute('data-count');
+      el.textContent = pad2(countFor(key));
+    });
+    tabs.forEach(function(t){
+      var key = t.getAttribute('data-filter') || '전체';
+      t.classList.toggle('is-zero', countFor(key) === 0);
+    });
+    if(totalEl) totalEl.textContent = pad2(cards.length);
+    function applyFilter(filter, isInit){
+      var shown = 0;
+      cards.forEach(function(c){
+        var match = filter === '전체' || (c.getAttribute('data-category') || '') === filter;
+        c.hidden = !match;
+        if(match){
+          shown++;
+          c.classList.add('in');
+        }
+      });
+      tabs.forEach(function(t){
+        var on = (t.getAttribute('data-filter') || '전체') === filter;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if(emptyBox) emptyBox.hidden = shown > 0;
+      return shown;
+    }
+    tabWrap.addEventListener('click', function(e){
+      var btn = e.target && e.target.closest ? e.target.closest('.j-tab') : null;
+      if(!btn || !tabWrap.contains(btn)) return;
+      applyFilter(btn.getAttribute('data-filter') || '전체', false);
+    });
+    if(emptyBox) emptyBox.hidden = true;
+  })();
 
 
   window.__ABLEK_READY__ = true;
