@@ -1,0 +1,1655 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A100E">
+<meta name="description" content="주식회사 에이블케이 디자인(ABLE:K DESIGN) — 철거부터 완공까지 법인이 책임 시공하는 김해·창원·부산·거제 인테리어 스튜디오. 3D 사전 설계, 상가·프랜차이즈·주거 시공 사례.">
+<title>ABLE:K DESIGN — 주식회사 에이블케이 디자인</title>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* =========================================================
+   ABLE:K DESIGN — Dark Emerald & Brushed Gold Editorial
+   ========================================================= */
+@font-face{font-family:'Pretendard';src:url('assets/fonts/PretendardVariable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;}
+@font-face{font-family:'Bodoni Moda';src:url('assets/fonts/bodoni-roman.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap;}
+@font-face{font-family:'Bodoni Moda';src:url('assets/fonts/bodoni-italic.woff2') format('woff2');font-weight:400 900;font-style:italic;font-display:swap;}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/barlow-condensed-300.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap;}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/barlow-condensed-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/barlow-condensed-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap;}
+@font-face{font-family:'Barlow Condensed';src:url('assets/fonts/barlow-condensed-600.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap;}
+@font-face{font-family:'JetBrains Mono';src:url('assets/fonts/jetbrains-mono-400.woff2') format('woff2');font-weight:100 800;font-style:normal;font-display:swap;}
+
+:root{
+  --ink:#0A100E;
+  --ink-2:#0C1411;
+  --ink-3:#0E1613;
+  --ink-4:#131E1A;
+  --cream:#F4F1EA;
+  --cream-2:#E8E2D5;
+  --gold:#C5A059;
+  --gold-2:#D8BC82;
+  --gold-deep:#8C6A2A;
+  --muted:rgba(244,241,234,.64);
+  --muted-2:rgba(244,241,234,.42);
+  --line:rgba(197,160,89,.26);
+  --line-2:rgba(244,241,234,.11);
+  --f-display:'Bodoni Moda','Bodoni 72','Didot','Playfair Display',Georgia,'Times New Roman',serif;
+  --f-kr:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  --f-serif:'Hahmlet','Nanum Myeongjo','Batang','AppleMyungjo',Georgia,serif;
+  --f-label:'Barlow Condensed','Pretendard',sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+  --gutter:clamp(20px,5.2vw,76px);
+  --maxw:1480px;
+  --ease:cubic-bezier(.2,.75,.2,1);
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--ink);
+  color:var(--cream);
+  font-family:var(--f-kr);
+  font-weight:300;
+  font-size:16px;
+  line-height:1.7;
+  letter-spacing:-.005em;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+  min-height:100svh;
+}
+html.lock, body.lock{overflow:hidden;}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;color:inherit;}
+::selection{background:var(--gold);color:#0A100E;}
+:focus-visible{outline:1px solid var(--gold-2);outline-offset:4px;}
+section{scroll-margin-top:78px;}
+
+/* film grain */
+body::after{
+  content:"";position:fixed;inset:0;z-index:55;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  mix-blend-mode:overlay;
+}
+
+/* scroll progress */
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:95;background:transparent;pointer-events:none;}
+.progress span{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--gold),var(--gold-2));transform-origin:0 50%;transform:scaleX(0);}
+
+/* ============ typography helpers ============ */
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;}
+.section{position:relative;padding:clamp(84px,10.5vw,168px) var(--gutter);}
+.eyebrow{
+  display:flex;align-items:center;gap:14px;margin:0;
+  font-family:var(--f-label);font-weight:500;font-size:13px;line-height:1;
+  letter-spacing:.32em;text-transform:uppercase;color:var(--gold);
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor;opacity:.75;flex:none;}
+.sec-title{
+  margin:0;font-family:var(--f-display);font-weight:500;
+  font-size:clamp(40px,5.8vw,88px);line-height:1;letter-spacing:-.02em;color:var(--cream);
+  text-wrap:balance;
+}
+.sec-title em{font-style:italic;font-weight:400;color:var(--gold);letter-spacing:-.01em;}
+.sec-kr{
+  margin:22px 0 0;font-family:var(--f-kr);font-weight:300;
+  font-size:clamp(16px,1.45vw,20px);line-height:1.7;color:var(--muted);
+  word-break:keep-all;letter-spacing:-.01em;
+}
+.sec-kr strong{color:var(--cream);font-weight:500;}
+
+/* ============ buttons ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;
+  min-height:50px;padding:0 26px;border:1px solid transparent;background:none;
+  font-family:var(--f-label);font-weight:500;font-size:14px;line-height:1;
+  letter-spacing:.24em;text-transform:uppercase;cursor:pointer;white-space:nowrap;
+  transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease),transform .35s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.btn svg{flex:none;transition:transform .35s var(--ease);}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#0A100E;}
+.btn-gold:hover{background:var(--gold-2);border-color:var(--gold-2);}
+.btn-gold:hover svg{transform:translate(3px,-3px);}
+.btn-ghost{border-color:rgba(197,160,89,.55);color:var(--cream);}
+.btn-ghost:hover{background:rgba(197,160,89,.14);border-color:var(--gold);color:var(--gold-2);}
+.btn-line{border-color:rgba(197,160,89,.42);color:var(--cream);}
+.btn-line:hover{border-color:var(--gold);color:var(--gold-2);background:rgba(197,160,89,.08);}
+.btn:active{transform:translateY(1px);}
+
+.icon-btn{
+  width:46px;height:46px;flex:none;display:grid;place-items:center;
+  border:1px solid rgba(197,160,89,.4);border-radius:50%;background:rgba(10,16,14,.55);
+  color:var(--cream);cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  -webkit-tap-highlight-color:transparent;
+}
+.icon-btn:hover{background:var(--gold);color:#0A100E;border-color:var(--gold);}
+.icon-btn svg{pointer-events:none;}
+
+/* ============ header ============ */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:80;
+  display:flex;align-items:center;justify-content:space-between;gap:24px;
+  padding:calc(env(safe-area-inset-top,0px) + 20px) var(--gutter);
+  border-bottom:1px solid transparent;
+  transition:padding .45s var(--ease),background .45s var(--ease),border-color .45s var(--ease);
+}
+.site-header.scrolled{
+  padding-top:calc(env(safe-area-inset-top,0px) + 11px);padding-bottom:11px;
+  background:rgba(10,16,14,.82);border-bottom-color:rgba(197,160,89,.18);
+  -webkit-backdrop-filter:blur(16px) saturate(120%);backdrop-filter:blur(16px) saturate(120%);
+}
+.brand{display:inline-flex;align-items:center;gap:13px;color:var(--cream);}
+.brand-glyph{width:34px;height:34px;color:var(--gold);flex:none;}
+.brand-text{display:flex;flex-direction:column;line-height:1;}
+.brand-text strong{font-family:var(--f-display);font-weight:600;font-size:21px;letter-spacing:.01em;}
+.brand-text em{font-family:var(--f-label);font-style:normal;font-weight:400;font-size:10.5px;letter-spacing:.42em;color:var(--gold);margin-top:5px;}
+.site-nav{display:flex;align-items:center;gap:clamp(22px,2.8vw,44px);}
+.site-nav a{
+  position:relative;font-family:var(--f-label);font-weight:400;font-size:14px;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(244,241,234,.8);padding:8px 0;transition:color .3s;
+}
+.site-nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:100% 50%;transition:transform .45s var(--ease);}
+.site-nav a:hover{color:var(--gold-2);}
+.site-nav a:hover::after{transform:scaleX(1);transform-origin:0 50%;}
+.header-right{display:flex;align-items:center;gap:16px;}
+.header-tel{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:rgba(244,241,234,.72);transition:color .3s;display:none;}
+.header-tel:hover{color:var(--gold-2);}
+.header-cta{min-height:44px;padding:0 20px;font-size:13px;letter-spacing:.22em;}
+.menu-btn{
+  display:none;width:46px;height:46px;border:1px solid rgba(197,160,89,.4);border-radius:50%;
+  background:rgba(10,16,14,.4);cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  -webkit-tap-highlight-color:transparent;
+}
+.menu-btn i{display:block;width:17px;height:1px;background:var(--cream);transition:transform .35s var(--ease),opacity .3s;}
+.menu-btn[aria-expanded="true"] i:nth-child(1){transform:translateY(3px) rotate(45deg);}
+.menu-btn[aria-expanded="true"] i:nth-child(2){transform:translateY(-3px) rotate(-45deg);}
+
+/* ============ mobile menu ============ */
+.menu-overlay{
+  position:fixed;inset:0;z-index:78;background:radial-gradient(80% 60% at 100% 0%,rgba(197,160,89,.09),transparent 60%),#080D0B;
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:calc(env(safe-area-inset-top,0px) + 104px) var(--gutter) calc(env(safe-area-inset-bottom,0px) + 34px);
+  opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s;
+  overflow-y:auto;
+}
+.menu-overlay.open{opacity:1;visibility:visible;}
+.menu-links{display:flex;flex-direction:column;}
+.menu-links a{
+  display:flex;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-2);
+  transform:translateY(16px);opacity:0;transition:transform .6s var(--ease),opacity .6s var(--ease);
+}
+.menu-overlay.open .menu-links a{transform:none;opacity:1;}
+.menu-overlay.open .menu-links a:nth-child(1){transition-delay:.06s;}
+.menu-overlay.open .menu-links a:nth-child(2){transition-delay:.12s;}
+.menu-overlay.open .menu-links a:nth-child(3){transition-delay:.18s;}
+.menu-overlay.open .menu-links a:nth-child(4){transition-delay:.24s;}
+.menu-links .mi{font-family:var(--f-mono);font-size:11px;color:var(--gold);letter-spacing:.1em;width:24px;flex:none;}
+.menu-links .ml{font-family:var(--f-display);font-style:italic;font-weight:400;font-size:clamp(34px,9vw,46px);line-height:1.05;color:var(--cream);}
+.menu-links .mk{margin-left:auto;font-family:var(--f-kr);font-size:13px;font-weight:300;color:var(--muted);letter-spacing:.04em;}
+.menu-foot{display:flex;flex-direction:column;gap:18px;padding-top:30px;}
+.menu-foot .mf-contact{display:flex;flex-direction:column;gap:6px;font-family:var(--f-mono);font-size:13px;letter-spacing:.04em;color:var(--muted);}
+.menu-foot .mf-contact a{color:var(--gold-2);}
+.menu-foot .mf-channels{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--f-label);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
+.menu-foot .mf-channels a:hover{color:var(--gold-2);}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;min-height:100svh;display:flex;flex-direction:column;
+  padding:calc(env(safe-area-inset-top,0px) + 112px) var(--gutter) 0;overflow:hidden;isolation:isolate;
+  background:var(--ink);
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:-3;
+  background:url('assets/img/hero.jpg') center 42%/cover no-repeat;
+  filter:saturate(.9) brightness(.8) contrast(1.06);
+  transform:scale(1.07);transform-origin:60% 50%;
+  animation:heroZoom 16s var(--ease) both;
+}
+@keyframes heroZoom{from{transform:scale(1.12);}to{transform:scale(1.03);}}
+.hero-shade{
+  position:absolute;inset:0;z-index:-2;
+  background:
+    linear-gradient(90deg,rgba(10,16,14,.97) 0%,rgba(10,16,14,.9) 26%,rgba(10,16,14,.56) 52%,rgba(10,16,14,.24) 76%,rgba(10,16,14,.46) 100%),
+    linear-gradient(180deg,rgba(10,16,14,.66) 0%,rgba(10,16,14,.04) 26%,rgba(10,16,14,.42) 68%,#0A100E 100%);
+}
+.hero-shade::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(105% 82% at 74% 46%,transparent 32%,rgba(10,16,14,.48) 100%);
+}
+.hero-inner{width:100%;max-width:var(--maxw);margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:clamp(28px,5vh,64px);}
+.hero-kicker{
+  display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 clamp(22px,3.4vh,38px);
+  font-family:var(--f-label);font-weight:400;font-size:13px;line-height:1.4;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-2);
+}
+.hero-kicker .rule{width:38px;height:1px;background:var(--gold);flex:none;}
+.hero-kicker .sep{opacity:.5;}
+.hero-title{margin:0;font-family:var(--f-display);font-weight:500;color:var(--cream);}
+.ht-line{display:block;}
+.ht-a{font-size:clamp(4rem,15.2vw,13.2rem);line-height:.82;letter-spacing:-.035em;text-shadow:0 24px 80px rgba(0,0,0,.45);}
+.ht-colon{font-style:italic;color:var(--gold);font-weight:400;padding:0 .01em;}
+.ht-b{margin-left:clamp(2.4rem,18vw,17.5rem);margin-top:-.045em;font-size:clamp(2.5rem,9.2vw,8.3rem);line-height:.86;letter-spacing:-.015em;}
+.ht-b em{font-style:italic;font-weight:400;color:var(--gold);}
+.hero-lede{margin-top:clamp(22px,3.6vh,42px);max-width:620px;}
+.hero-claim{
+  margin:0;font-family:var(--f-kr);font-weight:300;font-size:clamp(19px,1.95vw,28px);line-height:1.5;
+  letter-spacing:-.015em;color:rgba(244,241,234,.88);word-break:keep-all;
+}
+.hero-claim strong{font-weight:600;color:var(--cream);}
+.hero-en{
+  margin:10px 0 0;font-family:var(--f-display);font-style:italic;font-weight:400;
+  font-size:clamp(16px,1.4vw,21px);line-height:1.45;color:var(--gold-2);letter-spacing:.005em;
+}
+.hero-desc{margin:16px 0 0;max-width:470px;font-size:14.5px;line-height:1.8;color:var(--muted);font-weight:300;word-break:keep-all;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(26px,4vh,46px);}
+.hero-bottom{
+  width:100%;max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  padding:18px 0 calc(18px + env(safe-area-inset-bottom,0px) * .5);
+  border-top:1px solid var(--line-2);
+  font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+}
+.scroll-hint{display:inline-flex;align-items:center;gap:12px;color:var(--muted);transition:color .3s;}
+.scroll-hint:hover{color:var(--gold-2);}
+.scroll-track{position:relative;width:1px;height:34px;background:rgba(244,241,234,.2);overflow:hidden;}
+.scroll-track i{position:absolute;left:0;top:0;width:1px;height:12px;background:var(--gold);animation:scrollDrop 2.2s var(--ease) infinite;}
+@keyframes scrollDrop{0%{transform:translateY(-14px);}70%{transform:translateY(36px);}100%{transform:translateY(36px);}}
+.hero-coord{display:flex;gap:26px;flex-wrap:wrap;}
+.hero-coord span{white-space:nowrap;}
+
+/* ============ marquee strip ============ */
+.strip{
+  position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:var(--ink-2);padding:17px 0;
+}
+.strip-track{display:flex;width:max-content;animation:marquee 42s linear infinite;}
+.strip-group{display:flex;align-items:center;flex:none;}
+.strip-group span{
+  display:inline-flex;align-items:center;gap:22px;padding-right:22px;
+  font-family:var(--f-label);font-weight:400;font-size:13.5px;letter-spacing:.3em;text-transform:uppercase;color:rgba(244,241,234,.55);white-space:nowrap;
+}
+.strip-group span::after{content:"";width:5px;height:5px;background:var(--gold);transform:rotate(45deg);flex:none;opacity:.85;}
+@keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* ============ philosophy ============ */
+.philosophy{background:linear-gradient(180deg,#0A100E 0%,#0C1411 52%,#0D1512 100%);overflow:hidden;}
+.phil-watermark{
+  position:absolute;right:clamp(-30px,-1vw,0px);top:clamp(30px,5vw,80px);pointer-events:none;user-select:none;
+  font-family:var(--f-display);font-style:italic;font-weight:400;font-size:clamp(120px,21vw,340px);line-height:1;
+  color:transparent;-webkit-text-stroke:1px rgba(197,160,89,.085);white-space:nowrap;letter-spacing:-.02em;
+}
+.phil-top{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,6vw,96px);align-items:end;}
+.phil-lead{padding-bottom:6px;}
+.phil-quote{
+  margin:0 0 26px;font-family:var(--f-display);font-style:italic;font-weight:400;
+  font-size:clamp(21px,1.85vw,28px);line-height:1.42;color:var(--cream);letter-spacing:.002em;
+}
+.phil-lead p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.85;word-break:keep-all;font-weight:300;}
+.phil-lead p + p{margin-top:14px;}
+.phil-lead p strong{color:var(--cream);font-weight:500;}
+.pillars{
+  position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  margin-top:clamp(48px,7vw,96px);border-top:1px solid var(--line);
+}
+.pillar{padding:34px clamp(20px,2.6vw,44px) 6px 0;position:relative;}
+.pillar + .pillar{padding-left:clamp(20px,2.6vw,44px);border-left:1px solid var(--line-2);}
+.pillar .num{font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;color:var(--gold);}
+.pillar h3{margin:20px 0 0;font-family:var(--f-display);font-weight:500;font-size:clamp(26px,2.5vw,38px);line-height:1.08;letter-spacing:-.01em;color:var(--cream);}
+.pillar h3 em{font-style:italic;font-weight:400;color:var(--gold);}
+.pillar .kr{margin:12px 0 0;font-size:15px;font-weight:500;color:var(--gold-2);letter-spacing:.01em;}
+.pillar p{margin:14px 0 0;color:var(--muted);font-size:14.5px;line-height:1.85;font-weight:300;word-break:keep-all;}
+
+.metrics{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  margin-top:clamp(52px,7vw,96px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.metric{padding:30px clamp(16px,2.2vw,36px) 28px 0;}
+.metric + .metric{padding-left:clamp(16px,2.2vw,36px);border-left:1px solid var(--line-2);}
+.metric-num{
+  display:block;font-family:var(--f-display);font-weight:500;font-size:clamp(46px,5.4vw,86px);line-height:1;
+  color:var(--gold);letter-spacing:-.02em;font-variant-numeric:tabular-nums;
+}
+.metric-num sup{font-size:.4em;font-style:italic;font-weight:400;letter-spacing:0;vertical-align:super;margin-left:2px;}
+.metric-label{margin-top:16px;font-family:var(--f-label);font-weight:500;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,241,234,.86);line-height:1.4;}
+.metric-sub{margin-top:6px;font-size:13.5px;color:var(--muted);font-weight:300;word-break:keep-all;}
+
+/* ============ works ============ */
+.works{background:var(--ink-3);border-top:1px solid var(--line-2);}
+.works-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px 40px;flex-wrap:wrap;margin-bottom:clamp(34px,4.6vw,62px);}
+.works-title{max-width:760px;}
+.filters{
+  display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);flex-wrap:wrap;
+  border-bottom:1px solid var(--line-2);padding-bottom:14px;
+}
+.filter{
+  position:relative;background:none;border:0;padding:8px 0;cursor:pointer;
+  font-family:var(--f-label);font-weight:400;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);
+  transition:color .3s;display:inline-flex;align-items:baseline;gap:6px;min-height:40px;
+  -webkit-tap-highlight-color:transparent;
+}
+.filter sup{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.04em;color:var(--gold);opacity:.85;}
+.filter:hover{color:var(--cream);}
+.filter.active{color:var(--gold-2);}
+.filter::after{content:"";position:absolute;left:0;right:0;bottom:-15px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease);}
+.filter.active::after{transform:scaleX(1);}
+
+.works-grid{
+  display:grid;grid-template-columns:repeat(12,minmax(0,1fr));
+  column-gap:clamp(16px,2.4vw,34px);row-gap:clamp(46px,5.6vw,88px);
+}
+.work-card{
+  --ar:4/3;
+  grid-column:span 4;display:flex;flex-direction:column;text-align:left;
+  background:none;border:0;padding:0;margin:0;cursor:pointer;color:inherit;min-width:0;
+  -webkit-tap-highlight-color:transparent;
+}
+.work-card.c7{grid-column:span 7;}
+.work-card.c5{grid-column:span 5;}
+.work-card.c4{grid-column:span 4;}
+.work-card.offset{margin-top:clamp(44px,6.4vw,104px);}
+.work-card.is-hidden{display:none;}
+.work-media{position:relative;aspect-ratio:var(--ar);overflow:hidden;background:#0A100E;}
+/* board images: cinematic dark emerald & gold grade at rest, full colour on hover (modal gallery always stays untouched) */
+.work-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.012);filter:brightness(.82) contrast(1.08) saturate(.76);transition:transform 1.8s var(--ease),filter .8s var(--ease);}
+.work-media::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:1;background:linear-gradient(155deg,rgba(12,32,26,.3) 0%,rgba(197,160,89,.04) 48%,rgba(6,12,10,.38) 100%),radial-gradient(120% 95% at 50% 42%,rgba(8,14,12,0) 36%,rgba(8,14,12,.58) 100%),linear-gradient(180deg,rgba(10,16,14,.4) 0%,rgba(10,16,14,.06) 26%,rgba(10,16,14,.1) 68%,rgba(8,13,11,.62) 100%);transition:opacity .8s var(--ease);}
+.work-media::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(197,160,89,.18);transition:box-shadow .5s var(--ease);}
+.work-card:hover .work-media img,.work-card:focus-visible .work-media img{transform:scale(1.065);filter:brightness(1) contrast(1.02) saturate(1.06);}
+.work-card:hover .work-media::before,.work-card:focus-visible .work-media::before{opacity:0;}
+.work-card:hover .work-media::after,.work-card:focus-visible .work-media::after{box-shadow:inset 0 0 0 1px rgba(197,160,89,.62);}
+.work-idx,.work-cat{
+  position:absolute;top:14px;z-index:2;padding:6px 9px;line-height:1;
+  background:rgba(10,16,14,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.work-idx{left:14px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.14em;color:var(--cream);border:1px solid rgba(244,241,234,.16);}
+.work-cat{right:14px;font-family:var(--f-label);font-weight:500;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);border:1px solid rgba(197,160,89,.34);}
+.work-info{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-top:16px;margin-top:16px;border-top:1px solid var(--line-2);transition:border-color .45s var(--ease);}
+.work-card:hover .work-info,.work-card:focus-visible .work-info{border-color:var(--gold);}
+.work-text{min-width:0;}
+.work-en{margin:0;font-family:var(--f-display);font-weight:500;font-size:clamp(21px,2.05vw,31px);line-height:1.1;letter-spacing:-.01em;color:var(--cream);}
+.work-en em{font-style:italic;font-weight:400;color:var(--gold);}
+.work-kr{margin:7px 0 0;font-size:14px;font-weight:300;color:rgba(244,241,234,.86);line-height:1.5;word-break:keep-all;}
+.work-meta{margin:8px 0 0;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);line-height:1.5;}
+.work-arrow{
+  flex:none;width:46px;height:46px;border:1px solid rgba(197,160,89,.4);border-radius:50%;
+  display:grid;place-items:center;color:var(--gold);transition:background .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease);
+}
+.work-arrow svg{transition:transform .45s var(--ease);}
+.work-card:hover .work-arrow,.work-card:focus-visible .work-arrow{background:var(--gold);border-color:var(--gold);color:#0A100E;}
+.work-card:hover .work-arrow svg,.work-card:focus-visible .work-arrow svg{transform:translate(2px,-2px);}
+.works-grid.is-filtered .work-card{grid-column:span 6;margin-top:0;}
+.works-grid.is-filtered .work-media{aspect-ratio:4/3 !important;}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(28px);}
+html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) var(--d,0ms),transform 1s var(--ease) var(--d,0ms);}
+
+/* ============ process (light stone) ============ */
+.process{background:var(--cream);color:#0A100E;overflow:hidden;}
+.process::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:radial-gradient(70% 55% at 100% 0%,rgba(197,160,89,.16),transparent 62%),radial-gradient(50% 40% at 0% 100%,rgba(10,16,14,.05),transparent 70%);
+}
+.process .wrap{position:relative;}
+.process .eyebrow{color:var(--gold-deep);}
+.process .sec-title{color:#0A100E;}
+.process .sec-title em{color:var(--gold-deep);}
+.process .sec-kr{color:rgba(10,16,14,.68);}
+.process .sec-kr strong{color:#0A100E;}
+.proc-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(44px,6vw,84px);}
+.proc-lead{margin:0;font-size:15.5px;line-height:1.85;color:rgba(10,16,14,.7);font-weight:300;word-break:keep-all;}
+.proc-lead strong{color:#0A100E;font-weight:600;}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(18px,2.4vw,40px);}
+.steps::before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:rgba(10,16,14,.18);}
+.step{position:relative;padding-top:36px;}
+.step::before{content:"";position:absolute;left:0;top:3px;width:9px;height:9px;background:var(--cream);border:1px solid var(--gold-deep);transform:rotate(45deg);}
+.step-no{font-family:var(--f-display);font-style:italic;font-weight:500;font-size:clamp(40px,4.2vw,62px);line-height:1;color:var(--gold-deep);letter-spacing:-.02em;}
+.step-en{margin:18px 0 0;font-family:var(--f-display);font-weight:500;font-size:clamp(23px,2.1vw,31px);line-height:1.12;letter-spacing:-.01em;color:#0A100E;}
+.step-kr{margin:8px 0 0;font-family:var(--f-kr);font-weight:600;font-size:14.5px;letter-spacing:.01em;color:#3E4A44;}
+.step-body{margin:16px 0 0;font-size:14px;line-height:1.85;color:rgba(10,16,14,.72);font-weight:400;word-break:keep-all;}
+.step-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;}
+.step-list li{position:relative;padding-left:16px;font-size:13px;line-height:1.5;color:#1A231F;font-weight:500;}
+.step-list li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:1px;background:var(--gold-deep);}
+.proc-quote{
+  display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,5vw,80px);align-items:end;
+  margin-top:clamp(56px,7.5vw,108px);padding-top:clamp(34px,4vw,56px);border-top:1px solid rgba(10,16,14,.16);
+}
+.proc-quote blockquote{position:relative;margin:0;padding-left:clamp(30px,4vw,64px);}
+.proc-quote blockquote::before{
+  content:"\201C";position:absolute;left:-4px;top:-.28em;font-family:var(--f-display);font-style:italic;font-size:clamp(70px,8vw,120px);line-height:1;color:var(--gold-deep);opacity:.55;
+}
+.proc-quote blockquote p{
+  margin:0;font-family:var(--f-serif);font-weight:500;font-size:clamp(25px,3.3vw,46px);line-height:1.42;
+  letter-spacing:-.02em;color:#0A100E;word-break:keep-all;
+}
+.proc-quote blockquote footer{margin-top:16px;font-family:var(--f-label);font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-deep);font-weight:500;}
+.proc-quote .pq-side p{margin:0;font-size:14.5px;line-height:1.85;color:rgba(10,16,14,.68);font-weight:300;word-break:keep-all;}
+.proc-quote .pq-side em{display:block;margin-top:12px;font-family:var(--f-display);font-style:italic;font-size:18px;color:#0A100E;}
+
+/* ============ contact ============ */
+.contact{background:radial-gradient(90% 70% at 85% 108%,rgba(197,160,89,.16),transparent 60%),linear-gradient(180deg,#0A100E 0%,#0B1310 100%);overflow:hidden;}
+.contact-head{max-width:1000px;margin-bottom:clamp(42px,6vw,84px);}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,104px);align-items:start;}
+.c-label{font-family:var(--f-label);font-weight:500;font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 12px;}
+.c-phone{display:inline-block;font-family:var(--f-display);font-weight:500;font-size:clamp(38px,5.2vw,72px);line-height:1;letter-spacing:-.01em;color:var(--cream);transition:color .3s;font-variant-numeric:tabular-nums;}
+.c-phone:hover{color:var(--gold-2);}
+.c-email{display:inline-block;margin-top:22px;font-family:var(--f-mono);font-size:clamp(15px,1.5vw,19px);letter-spacing:.02em;color:var(--cream);border-bottom:1px solid var(--line);padding-bottom:5px;transition:color .3s,border-color .3s;word-break:break-all;}
+.c-email:hover{color:var(--gold-2);border-color:var(--gold);}
+.c-addr{margin:30px 0 0;font-size:15px;line-height:1.8;color:var(--muted);word-break:keep-all;font-weight:300;}
+.c-addr strong{display:block;color:var(--cream);font-weight:500;font-size:16px;margin-bottom:2px;}
+.c-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;}
+.c-hours{margin:26px 0 0;font-size:13px;color:var(--muted-2);line-height:1.7;word-break:keep-all;}
+
+.channels{border-top:1px solid var(--line);}
+.channel{
+  display:flex;align-items:center;gap:18px;padding:22px 4px;border-bottom:1px solid var(--line-2);
+  transition:padding .4s var(--ease),border-color .4s var(--ease),background .4s var(--ease);
+}
+.channel:hover{padding-left:14px;border-color:var(--gold);}
+.channel-no{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;color:var(--gold);flex:none;width:26px;}
+.channel-body{min-width:0;flex:1;}
+.channel-name{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;}
+.channel-name strong{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,1.9vw,26px);color:var(--cream);letter-spacing:-.005em;}
+.channel-name span{font-family:var(--f-kr);font-size:12.5px;color:var(--gold-2);font-weight:400;letter-spacing:.04em;}
+.channel-handle{margin-top:4px;font-family:var(--f-mono);font-size:12px;letter-spacing:.02em;color:var(--muted);word-break:break-all;}
+.channel-arrow{flex:none;color:var(--gold);opacity:.85;transition:transform .4s var(--ease),opacity .3s;}
+.channel:hover .channel-arrow{transform:translate(3px,-3px);opacity:1;}
+
+/* ============ footer ============ */
+.site-footer{border-top:1px solid var(--line-2);padding:34px var(--gutter) calc(34px + env(safe-area-inset-bottom,0px));background:#080D0B;}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px 40px;flex-wrap:wrap;}
+.footer-brand{display:flex;align-items:center;gap:14px;}
+.footer-brand .brand-glyph{width:28px;height:28px;}
+.footer-brand-text{display:flex;flex-direction:column;line-height:1.3;}
+.footer-brand-text strong{font-family:var(--f-display);font-weight:600;font-size:17px;color:var(--cream);}
+.footer-brand-text span{font-family:var(--f-kr);font-size:11.5px;color:var(--muted-2);font-weight:300;letter-spacing:.02em;}
+.footer-mid{font-size:12.5px;color:var(--muted-2);text-align:center;flex:1;min-width:200px;line-height:1.6;word-break:keep-all;}
+.footer-mid strong{color:var(--muted);font-weight:400;}
+.to-top{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-label);font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);transition:color .3s;}
+.to-top:hover{color:var(--gold-2);}
+
+/* ============ project modal ============ */
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:clamp(12px,2.6vw,36px);opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s;}
+.modal.open{opacity:1;visibility:visible;}
+.modal-backdrop{position:absolute;inset:0;background:rgba(4,8,7,.84);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);}
+.modal-panel{
+  position:relative;width:min(1320px,100%);height:min(88svh,880px);
+  display:grid;grid-template-columns:minmax(0,1.52fr) minmax(320px,.82fr);
+  background:var(--ink-3);border:1px solid rgba(197,160,89,.3);overflow:hidden;
+  transform:translateY(26px) scale(.985);opacity:.6;transition:transform .55s var(--ease),opacity .45s var(--ease);
+  box-shadow:0 40px 120px rgba(0,0,0,.55);
+}
+.modal.open .modal-panel{transform:none;opacity:1;}
+.modal-close{position:absolute;top:14px;right:14px;z-index:6;}
+.m-gallery{display:flex;flex-direction:column;min-width:0;min-height:0;background:#070B0A;border-right:1px solid rgba(197,160,89,.18);}
+.m-stage{position:relative;flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.m-stage img{width:100%;height:100%;object-fit:contain;display:block;transition:opacity .35s var(--ease);}
+.m-stage img.fading{opacity:0;}
+.m-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,11,10,.55) 0%,transparent 18%,transparent 70%,rgba(7,11,10,.86) 100%);}
+.m-count{
+  position:absolute;top:18px;left:20px;z-index:2;display:inline-flex;align-items:baseline;gap:6px;
+  font-family:var(--f-mono);font-size:11.5px;letter-spacing:.14em;color:var(--cream);
+}
+.m-count i{font-style:normal;color:var(--gold);opacity:.8;}
+.m-count #mTotal{color:var(--muted);}
+.m-nav{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;
+  display:grid;place-items:center;border:1px solid rgba(197,160,89,.42);background:rgba(10,16,14,.5);
+  color:var(--cream);cursor:pointer;transition:background .3s,color .3s,border-color .3s;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);-webkit-tap-highlight-color:transparent;
+}
+.m-nav:hover{background:var(--gold);color:#0A100E;border-color:var(--gold);}
+.m-nav.prev{left:16px;}
+.m-nav.next{right:16px;}
+.m-cap{
+  position:absolute;left:20px;right:20px;bottom:16px;z-index:2;margin:0;
+  font-size:13px;line-height:1.55;color:rgba(244,241,234,.86);font-weight:300;
+  text-shadow:0 1px 12px rgba(0,0,0,.6);word-break:keep-all;pointer-events:none;
+}
+.m-thumbs{flex:none;display:flex;gap:8px;padding:12px 16px;overflow-x:auto;background:#0A100E;border-top:1px solid rgba(197,160,89,.18);scrollbar-width:thin;scrollbar-color:rgba(197,160,89,.4) transparent;}
+.m-thumb{
+  flex:none;width:78px;height:54px;padding:0;border:1px solid rgba(244,241,234,.14);background:#070B0A;
+  cursor:pointer;overflow:hidden;opacity:.5;transition:opacity .3s,border-color .3s;position:relative;
+  -webkit-tap-highlight-color:transparent;
+}
+.m-thumb img{width:100%;height:100%;object-fit:cover;}
+.m-thumb:hover{opacity:.85;}
+.m-thumb.active{opacity:1;border-color:var(--gold);box-shadow:0 0 0 1px var(--gold);}
+.m-info{padding:clamp(24px,2.3vw,36px);overflow-y:auto;min-width:0;scrollbar-width:thin;scrollbar-color:rgba(197,160,89,.4) transparent;}
+.m-info::-webkit-scrollbar{width:6px;}
+.m-info::-webkit-scrollbar-thumb{background:rgba(197,160,89,.35);}
+.m-title{margin:14px 0 0;font-family:var(--f-display);font-weight:500;font-size:clamp(29px,2.75vw,42px);line-height:1.04;letter-spacing:-.015em;color:var(--cream);padding-right:40px;}
+.m-title em{font-style:italic;font-weight:400;color:var(--gold);}
+.m-kr{margin:10px 0 0;font-family:var(--f-kr);font-size:16px;font-weight:500;color:var(--gold-2);letter-spacing:.01em;}
+.m-story{margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+.m-story p{margin:0;font-size:14px;line-height:1.82;color:rgba(244,241,234,.76);font-weight:300;word-break:keep-all;}
+.m-rows{margin:20px 0 0;border-top:1px solid var(--line);}
+.m-row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line-2);align-items:baseline;}
+.m-row dt{font-family:var(--f-label);font-weight:500;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);}
+.m-row dd{margin:0;font-size:13.5px;line-height:1.65;color:rgba(244,241,234,.9);font-weight:300;word-break:keep-all;}
+.m-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+.m-tag{font-family:var(--f-label);font-size:12px;font-weight:400;letter-spacing:.12em;color:var(--gold-2);border:1px solid rgba(197,160,89,.3);padding:5px 10px;line-height:1.2;}
+.m-cta{margin-top:22px;width:100%;}
+
+/* ============ consultation drawer ============ */
+.drawer-scrim{position:fixed;inset:0;z-index:110;background:rgba(4,8,7,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s;}
+.drawer-scrim.open{opacity:1;visibility:visible;}
+.consult{
+  position:fixed;top:0;right:0;bottom:0;z-index:120;width:min(500px,100%);
+  display:flex;flex-direction:column;background:#0C1411;border-left:1px solid rgba(197,160,89,.32);
+  transform:translateX(102%);visibility:hidden;transition:transform .6s var(--ease),visibility .6s;
+  box-shadow:-30px 0 90px rgba(0,0,0,.5);
+}
+.consult.open{transform:none;visibility:visible;}
+.consult-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:calc(env(safe-area-inset-top,0px) + 30px) clamp(22px,3vw,36px) 22px;border-bottom:1px solid var(--line);}
+.consult-head h2{margin:14px 0 0;font-family:var(--f-display);font-weight:500;font-size:clamp(30px,3vw,40px);line-height:1;color:var(--cream);letter-spacing:-.01em;}
+.consult-head h2 em{font-style:italic;font-weight:400;color:var(--gold);}
+.consult-body{flex:1;overflow-y:auto;padding:24px clamp(22px,3vw,36px) calc(env(safe-area-inset-bottom,0px) + 36px);scrollbar-width:thin;scrollbar-color:rgba(197,160,89,.4) transparent;}
+.consult-lead{margin:0 0 24px;font-size:14px;line-height:1.8;color:var(--muted);word-break:keep-all;font-weight:300;}
+.field{margin-bottom:20px;}
+.field-label{display:flex;align-items:baseline;gap:8px;margin-bottom:9px;font-family:var(--f-label);font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);}
+.field-label .opt{font-family:var(--f-kr);font-size:11px;letter-spacing:.02em;color:var(--muted-2);text-transform:none;font-weight:300;}
+.field input[type="text"],.field textarea{
+  width:100%;background:rgba(244,241,234,.035);border:1px solid rgba(244,241,234,.16);border-radius:0;
+  color:var(--cream);font-family:var(--f-kr);font-weight:300;font-size:15px;line-height:1.6;padding:13px 14px;
+  transition:border-color .3s,background .3s;outline:none;-webkit-appearance:none;appearance:none;
+}
+.field textarea{resize:vertical;min-height:92px;}
+.field input::placeholder,.field textarea::placeholder{color:rgba(244,241,234,.32);}
+.field input[type="text"]:focus,.field textarea:focus{border-color:var(--gold);background:rgba(244,241,234,.055);}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{
+  min-height:44px;padding:0 15px;border:1px solid rgba(244,241,234,.18);background:none;cursor:pointer;
+  font-family:var(--f-kr);font-size:13.5px;font-weight:400;color:rgba(244,241,234,.8);transition:all .3s var(--ease);
+  -webkit-tap-highlight-color:transparent;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold-2);}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#0A100E;font-weight:600;}
+.preview{border:1px solid var(--line);background:rgba(10,16,14,.6);padding:16px 18px;margin-top:6px;}
+.preview-label{display:block;font-family:var(--f-label);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.preview pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:var(--f-kr);font-weight:300;font-size:13.5px;line-height:1.75;color:rgba(244,241,234,.88);}
+.consult-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px;}
+.consult-actions .btn{padding:0 8px;font-size:12px;letter-spacing:.16em;min-height:48px;}
+.consult-note{margin:14px 0 0;min-height:20px;font-size:12.5px;line-height:1.6;color:var(--gold-2);word-break:keep-all;font-weight:300;}
+.consult-direct{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line-2);font-family:var(--f-mono);font-size:12.5px;color:var(--muted);}
+.consult-direct a{color:var(--cream);}
+.consult-direct a:hover{color:var(--gold-2);}
+.consult-direct span{color:var(--gold);opacity:.7;}
+
+/* ============ responsive ============ */
+@media (max-width:1180px){
+  .site-nav{gap:22px;}
+  .header-tel{display:none;}
+}
+@media (max-width:1000px){
+  .site-nav,.header-cta{display:none;}
+  .menu-btn{display:inline-flex;}
+  .phil-top{grid-template-columns:1fr;align-items:start;}
+  .pillars{grid-template-columns:1fr;border-top:1px solid var(--line);}
+  .pillar{padding:26px 0 24px;border-bottom:1px solid var(--line-2);}
+  .pillar + .pillar{padding-left:0;border-left:0;}
+  .pillar:last-child{border-bottom:0;}
+  .metrics{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .metric:nth-child(3){border-left:0;padding-left:0;}
+  .metric:nth-child(3),.metric:nth-child(4){border-top:1px solid var(--line-2);}
+  .metric:nth-child(even){padding-left:clamp(16px,2.2vw,36px);}
+  .proc-top{grid-template-columns:1fr;align-items:start;}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px;}
+  .steps::before{display:none;}
+  .step::before{display:none;}
+  .step{padding-top:22px;border-top:1px solid rgba(10,16,14,.18);}
+  .step::after{content:"";position:absolute;left:0;top:-5px;width:9px;height:9px;background:var(--cream);border:1px solid var(--gold-deep);transform:rotate(45deg);}
+  .proc-quote{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .works-grid{grid-template-columns:repeat(6,minmax(0,1fr));}
+  .work-card,.work-card.c7,.work-card.c5,.work-card.c4{grid-column:span 3;}
+  .work-card.offset{margin-top:0;}
+  .work-card:first-child{grid-column:span 6;}
+  .works-grid.is-filtered .work-card{grid-column:span 3;}
+  .works-grid.is-filtered .work-card:first-child{grid-column:span 6;}
+  .modal-panel{grid-template-columns:1fr;grid-template-rows:minmax(0,46svh) minmax(0,1fr);height:min(92svh,900px);}
+  .m-gallery{border-right:0;border-bottom:1px solid rgba(197,160,89,.18);}
+  .m-info{padding-top:22px;}
+  .m-title{padding-right:0;}
+}
+@media (max-width:720px){
+  body{font-size:15px;}
+  .hero{padding-top:calc(env(safe-area-inset-top,0px) + 96px);}
+  .hero-kicker{font-size:11.5px;letter-spacing:.22em;gap:9px;}
+  .hero-kicker .rule{width:24px;}
+  .hero-kicker .sep{display:none;}
+  .hero-bottom{font-size:9.5px;letter-spacing:.1em;gap:10px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px) * .5);}
+  .hero-coord span:nth-child(2){display:none;}
+  .hero-bg{background-position:62% 42%;filter:saturate(.9) brightness(.7) contrast(1.06);}
+  .hero-shade{background:linear-gradient(90deg,rgba(10,16,14,.5) 0%,rgba(10,16,14,.14) 58%,rgba(10,16,14,.3) 100%),linear-gradient(180deg,rgba(10,16,14,.8) 0%,rgba(10,16,14,.5) 26%,rgba(10,16,14,.6) 60%,#0A100E 100%);}
+  .hero-shade::after{background:radial-gradient(120% 70% at 82% 40%,transparent 26%,rgba(10,16,14,.46) 100%);}
+  .ht-a{font-size:clamp(3.6rem,17.4vw,7rem);}
+  .ht-b{margin-left:clamp(1.6rem,14vw,8rem);font-size:clamp(2.2rem,10.4vw,4.4rem);}
+  .hero-claim{font-size:19px;}
+  .hero-desc{font-size:13.5px;}
+  .hero-cta .btn{flex:1 1 auto;min-height:52px;}
+  .strip{padding:13px 0;}
+  .strip-group span{font-size:12px;letter-spacing:.24em;gap:16px;padding-right:16px;}
+  .metric{padding:22px 12px 20px 0;}
+  .metric-num{font-size:44px;}
+  .metric-label{font-size:11px;letter-spacing:.16em;}
+  .metric-sub{font-size:12.5px;}
+  .works-head{gap:22px;align-items:flex-start;flex-direction:column;}
+  .filters{gap:16px;width:100%;flex-wrap:nowrap;overflow-x:auto;padding-bottom:12px;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  .filters::-webkit-scrollbar{display:none;}
+  .filter{font-size:12px;letter-spacing:.16em;flex:none;}
+  .filter sup{font-size:9px;}
+  .filter::after{bottom:-13px;}
+  .works-grid{grid-template-columns:1fr;row-gap:38px;}
+  .work-card,.work-card.c7,.work-card.c5,.work-card.c4,.work-card:first-child{grid-column:1 / -1;}
+  .work-media{aspect-ratio:4/3 !important;}
+  .works-grid.is-filtered .work-card,.works-grid.is-filtered .work-card:first-child{grid-column:1 / -1;}
+  .work-arrow{width:42px;height:42px;}
+  .steps{grid-template-columns:1fr;row-gap:34px;}
+  .proc-quote blockquote{padding-left:26px;}
+  .proc-quote blockquote::before{font-size:62px;left:-3px;top:-.22em;}
+  .contact-grid{gap:44px;}
+  .c-phone{font-size:clamp(34px,10.4vw,52px);}
+  .c-actions .btn{flex:1 1 auto;}
+  .footer-inner{flex-direction:column;align-items:flex-start;gap:20px;}
+  .footer-mid{text-align:left;}
+  .modal{padding:0;}
+  .modal-panel{width:100%;height:100dvh;max-height:none;border:0;grid-template-rows:minmax(0,44svh) minmax(0,1fr);}
+  .modal-close{top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;width:42px;height:42px;}
+  .m-nav{width:42px;height:42px;}
+  .m-nav.prev{left:10px;}
+  .m-nav.next{right:10px;}
+  .m-count{top:calc(env(safe-area-inset-top,0px) + 18px);left:14px;}
+  .m-thumbs{padding:10px 12px;}
+  .m-thumb{width:64px;height:46px;}
+  .m-info{padding:20px 20px calc(env(safe-area-inset-bottom,0px) + 30px);}
+  .m-row{grid-template-columns:78px minmax(0,1fr);gap:10px;}
+  .consult{top:auto;left:0;right:0;width:100%;height:min(90svh,820px);border-left:0;border-top:1px solid rgba(197,160,89,.32);transform:translateY(102%);}
+  .consult.open{transform:none;}
+  .consult-head{padding:22px 20px 18px;}
+  .consult-body{padding:20px 20px calc(env(safe-area-inset-bottom,0px) + 30px);}
+  .consult-actions{grid-template-columns:1fr 1fr;}
+  .consult-actions .btn:last-child{grid-column:1 / -1;}
+}
+@media (max-width:380px){
+  .ht-a{font-size:3.35rem;}
+  .hero-coord{display:none;}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
+  html.js .reveal{opacity:1;transform:none;}
+  .hero-bg{transform:scale(1.03);}
+  .strip-track{animation:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top" aria-label="ABLE:K DESIGN — 맨 위로">
+    <svg class="brand-glyph" viewBox="0 0 40 40" aria-hidden="true" fill="none">
+      <rect x=".7" y=".7" width="38.6" height="38.6" stroke="currentColor" stroke-opacity=".55"/>
+      <path d="M10 30V16a10 10 0 0 1 20 0v14" stroke="currentColor" stroke-width="1.15"/>
+      <path d="M20 30V19" stroke="currentColor" stroke-width="1.15"/>
+      <circle cx="20" cy="14.6" r="1.7" fill="currentColor"/>
+    </svg>
+    <span class="brand-text"><strong>ABLE:K</strong><em>DESIGN</em></span>
+  </a>
+  <nav class="site-nav" aria-label="주요 섹션">
+    <a href="#philosophy">Philosophy</a>
+    <a href="#works">Works</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="header-right">
+    <a class="header-tel" href="tel:010-9344-6448">010-9344-6448</a>
+    <button class="btn btn-ghost header-cta" type="button" data-open-consult>Consultation</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOverlay">
+      <i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+  <nav class="menu-links" aria-label="모바일 메뉴">
+    <a href="#philosophy" data-menu-link><span class="mi">01</span><span class="ml">Philosophy</span><span class="mk">철학</span></a>
+    <a href="#works" data-menu-link><span class="mi">02</span><span class="ml">Works</span><span class="mk">시공 사례</span></a>
+    <a href="#process" data-menu-link><span class="mi">03</span><span class="ml">Process</span><span class="mk">공정</span></a>
+    <a href="#contact" data-menu-link><span class="mi">04</span><span class="ml">Contact</span><span class="mk">연락처</span></a>
+  </nav>
+  <div class="menu-foot">
+    <button class="btn btn-gold" type="button" data-open-consult>Consultation — 상담 신청</button>
+    <div class="mf-contact">
+      <a href="tel:010-9344-6448">010-9344-6448</a>
+      <a href="mailto:able___k@naver.com">able___k@naver.com</a>
+      <span>경남 김해시 팔판로 32 · 김해 본사</span>
+    </div>
+    <div class="mf-channels">
+      <a href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer">Naver Blog</a>
+      <a href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer">Tistory</a>
+      <a href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-label="ABLE:K DESIGN">
+    <div class="hero-bg" role="img" aria-label="딥 에메랄드 대리석과 월넛 우드 루버, 은은한 골드 간접조명이 어우러진 라운지 공간"></div>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="hero-kicker"><span class="rule"></span>주식회사 에이블케이 디자인<span class="sep">—</span>Architecture &amp; Interior, Gyeongnam</p>
+      <h1 class="hero-title">
+        <span class="ht-line ht-a">ABLE<span class="ht-colon">:</span>K</span>
+        <span class="ht-line ht-b"><em>Design</em></span>
+      </h1>
+      <div class="hero-lede">
+        <p class="hero-claim">철거부터 완공까지,<br><strong>법인이 책임 시공합니다.</strong></p>
+        <p class="hero-en"><em>One contract, one accountable corporation — from the first survey to the final handover.</em></p>
+        <p class="hero-desc">3D 설계로 먼저 확인하고, 철거·설비·목공·도장·마감을 한 팀이 끝냅니다. 김해 본사 · 창원 · 부산 · 거제.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#works">
+          <span>View Works</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="btn btn-ghost" type="button" data-open-consult>Consultation</button>
+      </div>
+    </div>
+    <div class="hero-bottom">
+      <a class="scroll-hint" href="#philosophy"><span class="scroll-track" aria-hidden="true"><i></i></span>Scroll to explore</a>
+      <div class="hero-coord">
+        <span>Gimhae HQ · Changwon · Busan · Geoje</span>
+        <span>35.23°N 128.89°E</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE STRIP ================= -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <div class="strip-group">
+        <span>Corporate Interior</span><span>Franchise &amp; F&amp;B</span><span>Residential Remodeling</span><span>3D Pre-Design</span><span>Demolition to Handover</span><span>김해 · 창원 · 부산 · 거제</span>
+      </div>
+      <div class="strip-group">
+        <span>Corporate Interior</span><span>Franchise &amp; F&amp;B</span><span>Residential Remodeling</span><span>3D Pre-Design</span><span>Demolition to Handover</span><span>김해 · 창원 · 부산 · 거제</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PHILOSOPHY ================= -->
+  <section class="section philosophy" id="philosophy">
+    <div class="phil-watermark" aria-hidden="true">Able:K</div>
+    <div class="wrap">
+      <div class="phil-top">
+        <div class="reveal">
+          <p class="eyebrow">01 — Philosophy</p>
+          <h2 class="sec-title" style="margin-top:22px">The architecture of <em>accountability.</em></h2>
+          <p class="sec-kr"><strong>책임지는 법인, 정확하게 마감하는 팀.</strong><br>개인 업자가 아닌 면허 보유 법인 회사가 계약부터 준공 이후까지 한 이름으로 책임집니다.</p>
+        </div>
+        <div class="phil-lead reveal" style="--d:120ms">
+          <p class="phil-quote">“Good finishes are not applied.<br>They are built in the right order.”</p>
+          <p>마감의 품질은 마지막 공정이 아니라, 그 전에 쌓인 순서에서 결정됩니다. 에이블케이 디자인은 <strong>실측·3D 설계·철거·설비·목공·도장·마감</strong>을 하나의 계약으로 묶어 시공합니다.</p>
+          <p>공정 사이에서 책임이 끊기지 않도록, 모든 현장을 법인이 직접 관리합니다.</p>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar reveal">
+          <span class="num">01 / CORPORATE</span>
+          <h3>Corporate <em>accountability</em></h3>
+          <p class="kr">법인 책임 시공</p>
+          <p>개인 업자가 아닌 면허 보유 법인 사업자가 계약·시공·하자를 끝까지 책임집니다. 계약과 세금계산서가 법인 명의로 나오고, 연락 창구가 하나로 유지됩니다.</p>
+        </article>
+        <article class="pillar reveal" style="--d:110ms">
+          <span class="num">02 / PRE-DESIGN</span>
+          <h3>3D <em>pre-design</em></h3>
+          <p class="kr">착공 전에 끝내는 설계</p>
+          <p>현장 실측을 바탕으로 도면과 3D 시안을 먼저 확정합니다. 동선, 수납, 조명 위치를 도면 위에서 정하고 착공하기 때문에 현장에서 뜯어고치는 일이 줄어듭니다.</p>
+        </article>
+        <article class="pillar reveal" style="--d:220ms">
+          <span class="num">03 / TURNKEY</span>
+          <h3>One-stop <em>delivery</em></h3>
+          <p class="kr">철거부터 완공까지</p>
+          <p>철거, 설비·전기, 목공, 도장, 타일·도배·필름, 마감까지 한 회사가 처리합니다. 원상복구와 새 인테리어를 한 계약으로 묶어 공정 사이의 책임 공백을 없앱니다.</p>
+        </article>
+      </div>
+
+      <div class="metrics" id="metrics">
+        <div class="metric reveal">
+          <span class="metric-num" data-count="9" data-pad="2">09</span>
+          <p class="metric-label">Archived Sites</p>
+          <p class="metric-sub">이 페이지에 담은 대표 시공 현장</p>
+        </div>
+        <div class="metric reveal" style="--d:90ms">
+          <span class="metric-num" data-count="4" data-pad="2">04</span>
+          <p class="metric-label">Cities Served</p>
+          <p class="metric-sub">김해 · 창원 · 부산 · 거제</p>
+        </div>
+        <div class="metric reveal" style="--d:180ms">
+          <span class="metric-num" data-count="5" data-pad="2">05</span>
+          <p class="metric-label">Trades, One Contract</p>
+          <p class="metric-sub">철거 · 설비 · 목공 · 도장 · 마감</p>
+        </div>
+        <div class="metric reveal" style="--d:270ms">
+          <span class="metric-num">3D</span>
+          <p class="metric-label">Before Breaking Ground</p>
+          <p class="metric-sub">전 현장 착공 전 시안 검토</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SELECTED WORKS ================= -->
+  <section class="section works" id="works">
+    <div class="wrap">
+      <div class="works-head">
+        <div class="works-title reveal">
+          <p class="eyebrow">02 — Selected Works</p>
+          <h2 class="sec-title" style="margin-top:22px">Selected <em>works.</em></h2>
+          <p class="sec-kr">현장의 사진은 그대로, 과정은 정직하게. <strong>대표 시공 현장 아홉 곳</strong>을 카테고리별로 정리했습니다.</p>
+        </div>
+        <div class="filters reveal" role="tablist" aria-label="프로젝트 카테고리">
+          <button class="filter active" type="button" data-filter="ALL" role="tab" aria-selected="true">All<sup>9</sup></button>
+          <button class="filter" type="button" data-filter="COMMERCIAL" role="tab" aria-selected="false">Commercial<sup>5</sup></button>
+          <button class="filter" type="button" data-filter="FRANCHISE" role="tab" aria-selected="false">Franchise<sup>2</sup></button>
+          <button class="filter" type="button" data-filter="RESIDENTIAL" role="tab" aria-selected="false">Residential<sup>2</sup></button>
+        </div>
+      </div>
+      <div class="works-grid" id="worksGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="proc-top">
+        <div class="reveal">
+          <p class="eyebrow">03 — Process</p>
+          <h2 class="sec-title" style="margin-top:22px">The order of <em>good finishing.</em></h2>
+          <p class="sec-kr"><strong>공정의 순서가 마감의 품질을 만듭니다.</strong><br>네 단계로 나누고, 단계가 바뀔 때마다 현장을 한 바퀴 돌며 확인합니다.</p>
+        </div>
+        <p class="proc-lead reveal" style="--d:120ms">보이지 않는 곳을 먼저 정리하는 순서가 <strong>마감의 품질</strong>을 결정합니다. 철거가 끝난 날에는 벽·바닥·배관 상태를 직접 확인하고, 목공으로 벽을 막기 전에 전기와 급배수 경로를 먼저 옮깁니다.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step reveal">
+          <span class="step-no">01</span>
+          <h3 class="step-en">Site &amp; 3D</h3>
+          <p class="step-kr">현장 실측 · 도면 · 3D 시안</p>
+          <p class="step-body">현장을 직접 재고 구조·배관·전기 용량을 확인합니다. 그 위에 도면과 3D 시안을 올려 동선·수납·조명 위치를 착공 전에 확정합니다.</p>
+          <ul class="step-list"><li>무료 실측</li><li>도면 · 3D 시안</li><li>자재 · 필름 · 타일 선정</li></ul>
+        </article>
+        <article class="step reveal" style="--d:100ms">
+          <span class="step-no">02</span>
+          <h3 class="step-en">Demolition &amp; MEP</h3>
+          <p class="step-kr">철거 · 설비 · 전기</p>
+          <p class="step-body">철거는 끝이 아니라 시작입니다. 철거가 끝난 날 벽·바닥·배관 상태를 한 바퀴 돌며 확인하고, 숨어 있던 문제를 이때 찾습니다.</p>
+          <ul class="step-list"><li>철거 · 폐기물 반출</li><li>급수 · 배수 · 방수</li><li>전기 · 조명 배선</li></ul>
+        </article>
+        <article class="step reveal" style="--d:200ms">
+          <span class="step-no">03</span>
+          <h3 class="step-en">Carpentry &amp; Finishing</h3>
+          <p class="step-kr">목공 · 도장 · 마감</p>
+          <p class="step-body">천장과 벽의 뼈대를 세우고 붙박이·가구를 맞춥니다. 퍼티와 에어리스, 특수도장까지 직접 처리하고 타일·도배·필름으로 마감의 결을 맞춥니다.</p>
+          <ul class="step-list"><li>목작업 · 맞춤 가구</li><li>퍼티 · 에어리스 도장</li><li>타일 · 도배 · 필름</li></ul>
+        </article>
+        <article class="step reveal" style="--d:300ms">
+          <span class="step-no">04</span>
+          <h3 class="step-en">Handover &amp; Care</h3>
+          <p class="step-kr">준공 · 인도 · 사후 책임</p>
+          <p class="step-body">최종 조명·설비·마감 체크리스트로 점검하고, 준공 청소와 정리까지 마친 상태로 인도합니다. 완공 후 하자 접수와 보수도 같은 법인 창구에서 처리합니다.</p>
+          <ul class="step-list"><li>최종 점검 · 준공 청소</li><li>현장 정리 · 인도</li><li>하자 접수 · 보수</li></ul>
+        </article>
+      </div>
+
+      <div class="proc-quote">
+        <blockquote class="reveal">
+          <p>단 1밀리미터의 오차도<br>용납하지 않습니다.</p>
+          <footer>ABLE:K Design — The standard on site</footer>
+        </blockquote>
+        <div class="pq-side reveal" style="--d:140ms">
+          <p>현장에서 재고, 도면으로 확인하고, 마감으로 증명합니다. 에이블케이 디자인이 모든 현장에 적용하는 원칙입니다.</p>
+          <em>Measure twice. Finish once.</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="contact-head reveal">
+        <p class="eyebrow">04 — Contact</p>
+        <h2 class="sec-title" style="margin-top:22px">Let's begin with a <em>free survey.</em></h2>
+        <p class="sec-kr"><strong>새 공간의 첫 실측부터 편하게 연락 주세요.</strong><br>김해·창원·부산·거제 전역, 법인이 직접 나가 확인합니다.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="c-label">Phone — 상담 전화</p>
+          <a class="c-phone" href="tel:010-9344-6448">010-9344-6448</a>
+          <br>
+          <a class="c-email" href="mailto:able___k@naver.com">able___k@naver.com</a>
+          <p class="c-addr">
+            <strong>김해 본사</strong>
+            경남 김해시 팔판로 32<br>
+            영업 지역 — 김해 · 창원 · 부산 · 거제 및 경남 전역
+          </p>
+          <div class="c-actions">
+            <button class="btn btn-gold" type="button" data-open-consult>
+              <span>상담 신청하기</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <a class="btn btn-line" href="tel:010-9344-6448">전화 걸기</a>
+          </div>
+          <p class="c-hours">상담 신청서를 채우면 문의 글이 자동으로 정리됩니다. 복사해서 문자·메일로 보내시거나, 전화로 바로 말씀하셔도 됩니다.</p>
+        </div>
+
+        <div class="channels reveal" style="--d:120ms" aria-label="채널">
+          <a class="channel" href="https://blog.naver.com/cozy_log-" target="_blank" rel="noopener noreferrer">
+            <span class="channel-no">01</span>
+            <span class="channel-body">
+              <span class="channel-name"><strong>Naver Blog</strong><span>시공 스토리</span></span>
+              <span class="channel-handle" style="display:block">blog.naver.com/cozy_log-</span>
+            </span>
+            <svg class="channel-arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="channel" href="https://ldc1.tistory.com" target="_blank" rel="noopener noreferrer">
+            <span class="channel-no">02</span>
+            <span class="channel-body">
+              <span class="channel-name"><strong>Tistory</strong><span>현장 기록</span></span>
+              <span class="channel-handle" style="display:block">ldc1.tistory.com</span>
+            </span>
+            <svg class="channel-arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="channel" href="https://www.youtube.com/@ablek_design" target="_blank" rel="noopener noreferrer">
+            <span class="channel-no">03</span>
+            <span class="channel-body">
+              <span class="channel-name"><strong>YouTube</strong><span>현장 숏폼</span></span>
+              <span class="channel-handle" style="display:block">@ablek_design</span>
+            </span>
+            <svg class="channel-arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="channel" href="https://www.instagram.com/ablek_design/" target="_blank" rel="noopener noreferrer">
+            <span class="channel-no">04</span>
+            <span class="channel-body">
+              <span class="channel-name"><strong>Instagram</strong><span>릴스 · 소식</span></span>
+              <span class="channel-handle" style="display:block">@ablek_design</span>
+            </span>
+            <svg class="channel-arrow" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-glyph" viewBox="0 0 40 40" aria-hidden="true" fill="none">
+        <rect x=".7" y=".7" width="38.6" height="38.6" stroke="currentColor" stroke-opacity=".55"/>
+        <path d="M10 30V16a10 10 0 0 1 20 0v14" stroke="currentColor" stroke-width="1.15"/>
+        <path d="M20 30V19" stroke="currentColor" stroke-width="1.15"/>
+        <circle cx="20" cy="14.6" r="1.7" fill="currentColor"/>
+      </svg>
+      <div class="footer-brand-text">
+        <strong>ABLE:K DESIGN</strong>
+        <span>주식회사 에이블케이 디자인 · 경남 김해시 팔판로 32</span>
+      </div>
+    </div>
+    <p class="footer-mid"><strong>철거부터 완공까지, 법인이 책임 시공합니다.</strong><br>© 2026 ABLE:K DESIGN Co., Ltd. All rights reserved.</p>
+    <a class="to-top" href="#top">Back to top
+      <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</footer>
+
+<!-- ================= PROJECT MODAL ================= -->
+<div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="document">
+    <button class="icon-btn modal-close" type="button" data-close-modal aria-label="프로젝트 상세 닫기">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+    </button>
+    <div class="m-gallery">
+      <div class="m-stage" id="mStage">
+        <img id="mImg" src="assets/img/jejudaepae-1.jpg" alt="">
+        <div class="m-shade" aria-hidden="true"></div>
+        <div class="m-count"><span id="mCur">01</span><i>/</i><span id="mTotal">05</span></div>
+        <button class="m-nav prev" id="mPrev" type="button" aria-label="이전 사진">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="m-nav next" id="mNext" type="button" aria-label="다음 사진">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="m-cap" id="mCap"></p>
+      </div>
+      <div class="m-thumbs" id="mThumbs" aria-label="사진 목록"></div>
+    </div>
+    <div class="m-info" id="mInfo">
+      <p class="eyebrow" id="mEyebrow">Project</p>
+      <h2 class="m-title" id="mTitle"></h2>
+      <p class="m-kr" id="mKr"></p>
+      <div class="m-story" id="mStory"></div>
+      <dl class="m-rows" id="mRows"></dl>
+      <div class="m-tags" id="mTags"></div>
+      <button class="btn btn-gold m-cta" type="button" data-open-consult>
+        <span>이 현장처럼 상담하기</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONSULTATION DRAWER ================= -->
+<div class="drawer-scrim" id="drawerScrim" aria-hidden="true"></div>
+<aside class="consult" id="consultDrawer" role="dialog" aria-modal="true" aria-labelledby="consultTitle" aria-hidden="true">
+  <div class="consult-head">
+    <div>
+      <p class="eyebrow">Consultation</p>
+      <h2 id="consultTitle">상담 <em>신청</em></h2>
+    </div>
+    <button class="icon-btn" type="button" data-close-consult aria-label="상담 신청 닫기">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="consult-body">
+    <p class="consult-lead">아래 내용을 적으면 문의 글이 자동으로 정리됩니다. 복사해서 문자·메일로 보내시거나, 전화로 바로 말씀하셔도 됩니다.</p>
+    <div class="field">
+      <label class="field-label" for="cPlace">현장 위치</label>
+      <input id="cPlace" type="text" placeholder="예: 김해 구산동, 부산 개금" autocomplete="off">
+    </div>
+    <div class="field">
+      <span class="field-label">공간 유형</span>
+      <div class="chips" role="group" aria-label="공간 유형 선택">
+        <button type="button" class="chip" data-type="상가·사무실" aria-pressed="false">상가·사무실</button>
+        <button type="button" class="chip" data-type="프랜차이즈·식당" aria-pressed="false">프랜차이즈·식당</button>
+        <button type="button" class="chip" data-type="주거·리모델링" aria-pressed="false">주거·리모델링</button>
+        <button type="button" class="chip" data-type="기타" aria-pressed="false">기타</button>
+      </div>
+    </div>
+    <div class="field">
+      <label class="field-label" for="cMsg">문의 내용</label>
+      <textarea id="cMsg" rows="3" placeholder="예: 20평 상가, 다음 달 착공 희망합니다."></textarea>
+    </div>
+    <div class="field">
+      <label class="field-label" for="cName">성함 · 연락처 <span class="opt">선택</span></label>
+      <input id="cName" type="text" placeholder="예: 홍길동 / 010-0000-0000" autocomplete="off">
+    </div>
+    <div class="preview">
+      <span class="preview-label">문의 내용 미리보기</span>
+      <pre id="consultPreview">현장 위치·공간 유형·문의 내용을 적으면 여기에 문의 글이 정리됩니다.</pre>
+    </div>
+    <div class="consult-actions">
+      <a class="btn btn-gold" href="tel:010-9344-6448">전화 상담</a>
+      <a class="btn btn-line" href="mailto:able___k@naver.com">메일 보내기</a>
+      <button class="btn btn-line" type="button" id="copyBtn">문의 내용 복사</button>
+    </div>
+    <p class="consult-note" id="copyState" role="status" aria-live="polite">메일·문자 앱이 열리면 복사한 내용을 붙여넣어 보내 주세요.</p>
+    <div class="consult-direct">
+      <a href="tel:010-9344-6448">010-9344-6448</a><span>·</span><a href="mailto:able___k@naver.com">able___k@naver.com</a>
+    </div>
+  </div>
+</aside>
+
+<script>
+(function(){
+  'use strict';
+  window.__ABLEK_ERRORS__ = [];
+  window.addEventListener('error', function(e){ window.__ABLEK_ERRORS__.push(String(e.message || e.error || 'error')); });
+
+  var $ = function(s, ctx){ return (ctx||document).querySelector(s); };
+  var $$ = function(s, ctx){ return Array.prototype.slice.call((ctx||document).querySelectorAll(s)); };
+  var ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  /* ---------------- DATA ---------------- */
+  var CAT_LABEL = { COMMERCIAL:'Commercial', FRANCHISE:'Franchise', RESIDENTIAL:'Residential' };
+  var PROJECTS = [
+    {
+      id:'jejudaepae', no:'01', cat:'FRANCHISE', size:'c7', ar:'16/10', offset:false,
+      en:'Bon-Ga <em>Jeju Daepae</em>', kr:'본가 제주대패 창원 본점',
+      metaLine:'창원 · Franchise · 2026',
+      gallery:[
+        {src:'assets/img/jejudaepae-1.jpg', cap:'셀프바 상부 행잉 선반과 화단 부스 — 홀 전경'},
+        {src:'assets/img/jejudaepae-2.jpg', cap:'스톤 벽에 조명을 넣은 메인 로고 사인'},
+        {src:'assets/img/jejudaepae-3.jpg', cap:'천장 라인 조명과 식물이 올라간 행잉 선반'},
+        {src:'assets/img/jejudaepae-4.jpg', cap:'우드 루버와 간접 조명으로 마감한 룸 단체석'},
+        {src:'assets/img/jejudaepae-5.jpg', cap:'채소와 반찬을 담는 셀프바'}
+      ],
+      rows:[
+        ['위치','창원 (본가 제주대패 창원 본점)'],
+        ['공간 유형','대형 상가 · 프랜차이즈 대패삼겹 전문점'],
+        ['핵심 공정','철거 · 바닥 급배수 설비 · 목공 · 현무암 마감 · 조명'],
+        ['단계','준공 완료 · 2026']
+      ],
+      story:[
+        '렌즈 매장으로 쓰던 흰 바닥, 흰 벽의 대형 상가를 제주 대패삼겹 전문점으로 처음부터 다시 설계했습니다. 불판 배기와 주방 급배수, 셀프바 동선을 먼저 잡고, 진열장과 카운터를 걷어내 기둥만 남긴 뼈대에서 공사를 시작했습니다.',
+        '콘셉트는 벽에 적힌 그대로 “제주, 바람을 담다”. 제주 현무암을 하나하나 쌓아 올린 기둥과 카운터, 스톤 벽의 로고 사인, 우드 루버와 간접 조명으로 마감한 룸, 식물이 올라간 행잉 선반 셀프바까지 — 들어서는 순간 제주의 바람이 먼저 느껴지도록 마감했습니다.'
+      ],
+      tags:['현무암 마감','우드 루버','행잉 선반','스톤 사인']
+    },
+    {
+      id:'salon', no:'02', cat:'COMMERCIAL', size:'c5', ar:'4/5', offset:true,
+      en:'Gaegum <em>Salon</em>', kr:'부산 개금 미용실',
+      metaLine:'부산 개금 · Commercial · 9일',
+      gallery:[
+        {src:'assets/img/salon-1.jpg', cap:'테라조 바닥과 화이트 템바보드 인포데스크'},
+        {src:'assets/img/salon-2.jpg', cap:'간접 조명을 넣은 원형 경대'},
+        {src:'assets/img/salon-3.jpg', cap:'시술대와 원형 경대가 놓인 홀'},
+        {src:'assets/img/salon-4.jpg', cap:'테라조 바닥과 인포데스크 디테일'},
+        {src:'assets/img/salon-5.jpg', cap:'간판과 함께 정리한 외관'}
+      ],
+      rows:[
+        ['위치','부산 개금'],
+        ['공간 유형','상업 · 뷰티 / 미용실'],
+        ['핵심 공정','도면·3D · 목작업 · 설비·전기·조명 · 타일·도배·필름 · 준공마감'],
+        ['단계','준공 완료 · 9일 공정']
+      ],
+      story:[
+        '부산 개금에서 9일간 진행한 뷰티 공간입니다. 테라조 바닥 위에 화이트 템바보드 인포데스크를 앉히고, 벽마다 원형 경대를 배치해 간접조명이 얼굴을 부드럽게 비추도록 했습니다.',
+        '외부에는 비계가 필요할 만큼 노후된 외벽과 창호를 정리하고, 간판과 함께 매장의 첫인상을 새로 만들었습니다. 바닥·경대·인포데스크 세 가지 재료의 톤을 맞추는 데 가장 많은 시간을 들였습니다.'
+      ],
+      tags:['테라조','템바보드','원형 경대','간접조명']
+    },
+    {
+      id:'sk', no:'03', cat:'COMMERCIAL', size:'c5', ar:'4/3', offset:false,
+      en:'SK <em>Techno Park</em>', kr:'창원 SK테크노파크 지식산업센터 사무실',
+      metaLine:'창원 · Commercial · Office',
+      gallery:[
+        {src:'assets/img/sk-1.jpg', cap:'출입구와 에어샤워 — 클린룸 구역'},
+        {src:'assets/img/sk-2.jpg', cap:'준공 후 클린룸·업무 공간 전경'},
+        {src:'assets/img/sk-3.jpg', cap:'사무실 전경 — 천장 조명과 설비 정리'},
+        {src:'assets/img/sk-4.jpg', cap:'업무 장비와 작업대가 정리된 공간'},
+        {src:'assets/img/sk-5.jpg', cap:'실측을 바탕으로 만든 3D 시안'}
+      ],
+      rows:[
+        ['위치','창원 SK테크노파크 11층'],
+        ['공간 유형','지식산업센터 · 특수 사무실'],
+        ['핵심 공정','현장확인 · 도면/3D · 목작업 · 설비·전기·조명 · 타일·도배·필름 · 마감/준공'],
+        ['단계','준공 완료']
+      ],
+      story:[
+        '넓은 창가와 노출 천장, 텅 빈 바닥으로 남아 있던 11층 공실을 지식산업센터의 업무 환경에 맞게 다시 짰습니다. 실측으로 창호와 설비 인입 위치를 먼저 잡고, 도면과 3D 시안으로 파티션과 동선을 확정했습니다.',
+        '천장에 드러난 배관과 붉은 철골은 목작업과 설비·전기·조명 공정을 거쳐 깔끔한 사무실로 정리되었고, 유리 파티션과 출입문, 클린룸 구역까지 마감해 준공했습니다.'
+      ],
+      tags:['지식산업센터','클린룸','유리 파티션','3D 시안']
+    },
+    {
+      id:'yashijang', no:'04', cat:'FRANCHISE', size:'c7', ar:'16/10', offset:true,
+      en:'New York <em>Yashijang</em>', kr:'뉴욕야시장 부산 반여점',
+      metaLine:'부산 해운대구 반여동 · Franchise',
+      gallery:[
+        {src:'assets/img/yashijang-1.jpg', cap:'네온 간판과 레드 어닝 — 야간 외관'},
+        {src:'assets/img/yashijang-2.jpg', cap:'우드 카운터와 주류 수납장이 있는 바'},
+        {src:'assets/img/yashijang-3.jpg', cap:'파이프 구조물과 우드 마감으로 완성한 홀'},
+        {src:'assets/img/yashijang-4.jpg', cap:'인더스트리얼 파이프와 선반으로 꾸민 내부'}
+      ],
+      rows:[
+        ['위치','부산 해운대구 반여동'],
+        ['공간 유형','상업 · 주점 / 바'],
+        ['핵심 공정','현장확인 · 도면/3D · 목작업 · 설비·전기·조명 · 타일/방수 마감'],
+        ['단계','준공 완료 · 오픈']
+      ],
+      story:[
+        '이국적인 감성과 활기찬 분위기가 공존해야 하는 주점이었습니다. 출입구 주변 동선과 외부 상태를 먼저 실측하고, 홀 테이블 간격과 주방 작업 동선을 도면 위에서 계산했습니다.',
+        '인더스트리얼 파이프 구조물과 철제 메쉬·원목 카운터, 따뜻한 우드 마감으로 홀을 채웠습니다. 입구 방수와 몰탈 미장, 외관 투광기와 레드 어닝까지 — 밤이 되면 가장 빛나는 얼굴이 되도록 마감했습니다.'
+      ],
+      tags:['인더스트리얼 파이프','우드 카운터','레드 어닝','방수·미장']
+    },
+    {
+      id:'halla', no:'05', cat:'RESIDENTIAL', size:'c4', ar:'4/3', offset:false,
+      en:'Halla <em>Vivaldi</em>', kr:'김해 구산동 한라비발디',
+      metaLine:'김해 구산동 · Residential · 30일',
+      gallery:[
+        {src:'assets/img/halla-1.jpg', cap:'샹들리에와 화이트 마블 타일이 들어선 거실'},
+        {src:'assets/img/halla-2.jpg', cap:'짙은 우드 아트월과 다이닝 공간'},
+        {src:'assets/img/halla-3.jpg', cap:'패턴 타일과 라운드 거울로 마감한 욕실'},
+        {src:'assets/img/halla-4.jpg', cap:'수납장과 붉은 벽돌 아치가 이어지는 공간'},
+        {src:'assets/img/halla-5.jpg', cap:'벽돌 아치와 샹들리에가 있는 현관'}
+      ],
+      rows:[
+        ['위치','김해 구산동'],
+        ['공간 유형','주거 · 아파트 올리모델링'],
+        ['핵심 공정','철거 · 목작업 · 설비·전기·조명 · 타일·도배·필름 · 마감/준공'],
+        ['단계','준공 완료 · 2021 (약 30일)']
+      ],
+      story:[
+        '체리톤 컬러와 올드한 타일, 불필요한 단차로 가득했던 집을 30여 일간 올리모델링했습니다. 철거 후 드러난 구조를 확인하고 목작업·설비·조명을 새 동선에 맞춰 다시 잡았습니다.',
+        '아치형 문틀과 간접등 박스로 뼈대를 세우고, 대리석 패턴 타일과 샹들리에, 붉은 벽돌 아치의 현관, 우드 수납과 패턴 타일 욕실까지 — 클래식과 모던의 톤을 하나로 묶어 준공했습니다.'
+      ],
+      tags:['아치형 문틀','대리석 타일','벽돌 아치','간접조명']
+    },
+    {
+      id:'dodam', no:'06', cat:'COMMERCIAL', size:'c4', ar:'4/3', offset:false,
+      en:'Dodam <em>Dodam</em>', kr:'거제 도담도담 언어심리',
+      metaLine:'거제 · Commercial · Education',
+      gallery:[
+        {src:'assets/img/dodam-1.jpg', cap:'라운드 거울과 원목 수납이 있는 공간'},
+        {src:'assets/img/dodam-2.jpg', cap:'창가를 따라 놓은 곡선 원목 벤치'},
+        {src:'assets/img/dodam-3.jpg', cap:'화이트 수납장이 정리된 공간'},
+        {src:'assets/img/dodam-4.jpg', cap:'팬과 간접조명으로 마감한 천장'},
+        {src:'assets/img/dodam-5.jpg', cap:'공간 분할을 계획한 3D 시안'}
+      ],
+      rows:[
+        ['위치','경남 거제시'],
+        ['공간 유형','교육 · 언어심리 / 특수 학원'],
+        ['핵심 공정','현장확인 · 3D 시안 · 목작업 · 설비·전기·조명 · 타일·도배·필름 · 마감·준공'],
+        ['단계','준공 완료']
+      ],
+      story:[
+        '아이들과 방문객 모두가 편안함을 느낄 수 있도록 따스한 감성과 체계적인 동선을 담은 특수 교육·심리 공간입니다. 아늑한 곡선 디자인과 방음·단열을 고려한 공간 분할로 방마다 프라이버시를 확보했습니다.',
+        '나무와 크림 톤의 마감, 은은한 간접조명과 라운드 거울, 창가의 곡선 벤치로 아이들이 긴장을 풀 수 있는 분위기를 만들었습니다.'
+      ],
+      tags:['곡선 디자인','방음·단열','공간 분할','간접조명']
+    },
+    {
+      id:'lovemeat', no:'07', cat:'COMMERCIAL', size:'c4', ar:'1/1', offset:false,
+      en:'Love <em>Meat</em>, Geoje', kr:'거제 LOVE MEAT 정육점',
+      metaLine:'거제 · Commercial · 진행 중',
+      gallery:[
+        {src:'assets/img/lovemeat-1.jpg', cap:'통유리 외관 — 3D·AI 렌더링 시안'},
+        {src:'assets/img/lovemeat-2.jpg', cap:'판매 공간과 작업 공간을 나눈 내부 렌더링 시안'},
+        {src:'assets/img/lovemeat-3.jpg', cap:'매장 전체를 그린 3D 도면'},
+        {src:'assets/img/lovemeat-4.jpg', cap:'바닥 전체 방수 마감 — 설비 공정'},
+        {src:'assets/img/lovemeat-5.jpg', cap:'철거 전 매장 — 마루와 벽 마감'}
+      ],
+      rows:[
+        ['위치','경남 거제'],
+        ['공간 유형','상가 · 정육점 / 식당'],
+        ['핵심 공정','3D 도면 · 전기·설비 계획 · 철거 · 급수·배수 · 바닥 방수'],
+        ['단계','진행 중 · 2026.12 기준 (철거·설비 공정)']
+      ],
+      story:[
+        '거제에 새로 문을 여는 정육점 LOVE MEAT입니다. 외관 전면을 통유리로 열어 쇼케이스가 밖에서도 한눈에 보이도록 하고, 손님이 고기를 고르는 판매 공간과 사장님이 손질하는 작업 공간의 동선을 완전히 나눴습니다.',
+        '3D 도면으로 매장 전체를 먼저 그린 뒤 철거에 들어갔고, 물을 쓰는 자리가 많은 정육점답게 싱크대와 손 씻는 곳까지 급수·배수 배관을 새로 깔고 바닥 전체에 방수를 마쳤습니다. (1·2번 이미지는 착공 전 3D·AI 렌더링 시안입니다.)'
+      ],
+      tags:['통유리 외관','동선 분리','3D 도면','바닥 방수']
+    },
+    {
+      id:'doosan', no:'08', cat:'RESIDENTIAL', size:'c7', ar:'16/10', offset:false,
+      en:'Doosan <em>We\'ve</em>, Dogye', kr:'창원 도계동 두산위브',
+      metaLine:'창원 도계동 · Residential · 진행 중',
+      gallery:[
+        {src:'assets/img/doosan-1.jpg', cap:'전체 공간을 그린 3D 아이소메트릭'},
+        {src:'assets/img/doosan-2.jpg', cap:'거실·주방 배치를 확정한 3D 도면'},
+        {src:'assets/img/doosan-3.jpg', cap:'철거 후 트인 거실과 전망'},
+        {src:'assets/img/doosan-4.jpg', cap:'비운 거실 — 창호와 바닥 정리'},
+        {src:'assets/img/doosan-5.jpg', cap:'욕실 철거 — 20년 된 타일과 배관'}
+      ],
+      rows:[
+        ['위치','창원 도계동'],
+        ['공간 유형','주거 · 아파트 리모델링'],
+        ['핵심 공정','실측·3D 시안 · 자재 선정 · 철거 · 바닥 샌딩 · 전기공사'],
+        ['단계','진행 중 · 2026.12 기준 (전기공사 완료, 목작업 예정)']
+      ],
+      story:[
+        '고층에서 산과 도심이 한눈에 들어오는 뷰를 가진 집입니다. 입주 당시의 어둡고 무거운 마감을 걷어내기 위해 먼저 3D 도면으로 새 공간을 그리고, 문·문틀·샷시틀의 우드톤 필름부터 수납과 조명까지 자재를 하나씩 확정했습니다.',
+        '강마루는 본드로 붙어 있어 바닥 박리기로 걷어내고 샌딩했으며, 벽과 천장에 들어갈 전기 배선을 목작업 전에 먼저 옮겼습니다. 현재 전기공사까지 마쳤고 목작업을 앞두고 있습니다.'
+      ],
+      tags:['3D 시안','강마루 철거','바닥 샌딩','전기공사']
+    },
+    {
+      id:'gangil', no:'09', cat:'COMMERCIAL', size:'c5', ar:'4/5', offset:true,
+      en:'Gangil <em>Hospital</em>', kr:'강일병원 정형외과',
+      metaLine:'병원 · 의료 · Commercial · 2018',
+      gallery:[
+        {src:'assets/img/gangil-1.jpg', cap:'준공 후 정형외과 진료실'},
+        {src:'assets/img/gangil-2.jpg', cap:'목작업 전 골조 — 설비·전기 공정 준비'},
+        {src:'assets/img/gangil-3.jpg', cap:'장비 보양 후 전기·조명 공정'},
+        {src:'assets/img/gangil-4.jpg', cap:'시공 전 접수·진료 공간'}
+      ],
+      rows:[
+        ['현장명','강일병원 정형외과'],
+        ['공간 유형','병원 · 의료 / 특수'],
+        ['핵심 공정','현장확인 · 설비·전기·조명 · 마감·준공'],
+        ['단계','준공 완료 · 2018']
+      ],
+      story:[
+        '정형외과 진료 공간의 특수성을 고려해 기존 구조와 배관, 전기 용량을 먼저 점검했습니다. 시공 중에는 장비와 가구를 보양하고, 실사용 동선에 맞춰 스위치와 콘센트 위치를 다시 배치했습니다.',
+        '주광과 전구색의 조도 밸런스로 진료실의 분위기를 잡고, 최종 조명·설비·마감 하자 체크리스트를 거쳐 준공 청소까지 마친 상태로 인도했습니다.'
+      ],
+      tags:['병원·의료','설비·전기','조도 밸런스','준공 점검']
+    }
+  ];
+
+  /* ---------------- RENDER WORKS ---------------- */
+  var worksGrid = $('#worksGrid');
+  PROJECTS.forEach(function(p, i){
+    var card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'work-card reveal ' + p.size + (p.offset ? ' offset' : '');
+    card.setAttribute('data-id', p.id);
+    card.setAttribute('data-cat', p.cat);
+    card.setAttribute('aria-label', p.kr + ' — 프로젝트 상세 보기');
+    card.style.setProperty('--d', (i % 3) * 80 + 'ms');
+    card.innerHTML =
+      '<div class="work-media" style="aspect-ratio:' + p.ar + '">' +
+        '<img src="' + p.gallery[0].src + '" alt="' + p.kr + ' — ' + p.gallery[0].cap + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '" decoding="async">' +
+        '<span class="work-idx">' + p.no + '</span>' +
+        '<span class="work-cat">' + CAT_LABEL[p.cat] + '</span>' +
+      '</div>' +
+      '<div class="work-info">' +
+        '<div class="work-text">' +
+          '<h3 class="work-en">' + p.en + '</h3>' +
+          '<p class="work-kr">' + p.kr + '</p>' +
+          '<p class="work-meta">' + p.metaLine + '</p>' +
+        '</div>' +
+        '<span class="work-arrow" aria-hidden="true">' + ARROW + '</span>' +
+      '</div>';
+    card.addEventListener('click', function(){ openModal(p.id, card); });
+    worksGrid.appendChild(card);
+  });
+
+  /* ---------------- FILTERS ---------------- */
+  var filterBtns = $$('.filter');
+  var cards = $$('.work-card', worksGrid);
+  function applyFilter(f){
+    filterBtns.forEach(function(b){
+      var on = b.getAttribute('data-filter') === f;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    worksGrid.classList.toggle('is-filtered', f !== 'ALL');
+    cards.forEach(function(c){
+      var show = f === 'ALL' || c.getAttribute('data-cat') === f;
+      c.classList.toggle('is-hidden', !show);
+      if(show) c.classList.add('in');
+    });
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){ applyFilter(b.getAttribute('data-filter')); });
+  });
+
+  /* ---------------- HEADER / PROGRESS / REVEAL ---------------- */
+  var header = $('#siteHeader');
+  var bar = $('#progressBar');
+  var ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      ticking = false;
+      var y = window.scrollY || window.pageYOffset || 0;
+      header.classList.toggle('scrolled', y > 40);
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var r = h > 0 ? Math.min(1, Math.max(0, y / h)) : 0;
+      bar.style.transform = 'scaleX(' + r.toFixed(4) + ')';
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      en.target.classList.add('in');
+      if(en.target.id === 'metrics') runCounters(en.target);
+      io.unobserve(en.target);
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -6% 0px'}) : null;
+  if(io){
+    $$('.reveal').forEach(function(el){ io.observe(el); });
+    var m = $('#metrics'); if(m) io.observe(m);
+  } else {
+    $$('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  function runCounters(scope){
+    var nums = $$('[data-count]', scope);
+    if(reduceMotion){ nums.forEach(function(n){ n.textContent = pad(n.getAttribute('data-count'), n.getAttribute('data-pad')); }); return; }
+    nums.forEach(function(n){
+      var target = parseInt(n.getAttribute('data-count'), 10);
+      var pd = parseInt(n.getAttribute('data-pad'), 10) || 2;
+      var start = null, dur = 1400;
+      function step(ts){
+        if(start === null) start = ts;
+        var p = Math.min(1, (ts - start) / dur);
+        var e = 1 - Math.pow(1 - p, 3);
+        n.textContent = pad(Math.round(target * e), pd);
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  function pad(v, n){ var s = String(v); while(s.length < n) s = '0' + s; return s; }
+
+  /* ---------------- MOBILE MENU ---------------- */
+  var menuBtn = $('#menuBtn');
+  var menuOverlay = $('#menuOverlay');
+  function setMenu(open){
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    menuOverlay.classList.toggle('open', open);
+    menuOverlay.setAttribute('aria-hidden', open ? 'false' : 'true');
+    document.documentElement.classList.toggle('lock', open);
+    document.body.classList.toggle('lock', open);
+  }
+  menuBtn.addEventListener('click', function(){ setMenu(!menuOverlay.classList.contains('open')); });
+  $$('[data-menu-link]', menuOverlay).forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
+
+  /* ---------------- MODAL ---------------- */
+  var modal = $('#projectModal');
+  var mImg = $('#mImg'), mCur = $('#mCur'), mTotal = $('#mTotal'), mCap = $('#mCap');
+  var mThumbs = $('#mThumbs'), mEyebrow = $('#mEyebrow'), mTitle = $('#mTitle'), mKr = $('#mKr');
+  var mStory = $('#mStory'), mRows = $('#mRows'), mTags = $('#mTags'), mInfo = $('#mInfo');
+  var curProject = null, curIndex = 0, lastFocus = null;
+
+  function openModal(id, opener){
+    var p = PROJECTS.filter(function(x){ return x.id === id; })[0];
+    if(!p) return;
+    curProject = p; curIndex = 0; lastFocus = opener || document.activeElement;
+    mEyebrow.textContent = 'Project ' + p.no + ' — ' + CAT_LABEL[p.cat];
+    mTitle.innerHTML = p.en;
+    mKr.textContent = p.kr;
+    mStory.innerHTML = p.story.map(function(s){ return '<p>' + s + '</p>'; }).join('');
+    mRows.innerHTML = p.rows.map(function(r){ return '<div class="m-row"><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>'; }).join('');
+    mTags.innerHTML = p.tags.map(function(t){ return '<span class="m-tag">' + t + '</span>'; }).join('');
+    mThumbs.innerHTML = p.gallery.map(function(g, i){
+      return '<button type="button" class="m-thumb" data-i="' + i + '" aria-label="' + (i+1) + '번 사진 — ' + g.cap + '"><img src="' + g.src + '" alt=""></button>';
+    }).join('');
+    $$('.m-thumb', mThumbs).forEach(function(b){
+      b.addEventListener('click', function(){ showSlide(parseInt(b.getAttribute('data-i'), 10)); });
+    });
+    mTotal.textContent = pad(p.gallery.length, 2);
+    showSlide(0, true);
+    mInfo.scrollTop = 0;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    lockPage(true);
+    setTimeout(function(){ var btn = $('.modal-close', modal); if(btn) btn.focus(); }, 60);
+  }
+  function showSlide(i, instant){
+    if(!curProject) return;
+    var g = curProject.gallery;
+    curIndex = (i + g.length) % g.length;
+    var item = g[curIndex];
+    var apply = function(){
+      mImg.src = item.src;
+      mImg.alt = curProject.kr + ' — ' + item.cap;
+      mCur.textContent = pad(curIndex + 1, 2);
+      mCap.textContent = item.cap;
+      $$('.m-thumb', mThumbs).forEach(function(b, idx){
+        var on = idx === curIndex;
+        b.classList.toggle('active', on);
+        if(on) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
+      mImg.classList.remove('fading');
+    };
+    if(instant || reduceMotion){ apply(); return; }
+    mImg.classList.add('fading');
+    setTimeout(apply, 160);
+    // warm the neighbors
+    [curIndex + 1, curIndex - 1].forEach(function(k){
+      var nb = g[(k + g.length) % g.length];
+      var im = new Image(); im.src = nb.src;
+    });
+  }
+  function closeModal(){
+    if(!modal.classList.contains('open')) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    if(!consult.classList.contains('open')) lockPage(false);
+    if(lastFocus && lastFocus.focus) setTimeout(function(){ lastFocus.focus(); }, 30);
+  }
+  $('#mPrev').addEventListener('click', function(){ showSlide(curIndex - 1); });
+  $('#mNext').addEventListener('click', function(){ showSlide(curIndex + 1); });
+  $$('[data-close-modal]', modal).forEach(function(el){ el.addEventListener('click', closeModal); });
+
+  // swipe support on gallery stage
+  var stage = $('#mStage'), touchX = null, touchY = null;
+  stage.addEventListener('touchstart', function(e){ if(e.touches.length===1){ touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; } }, {passive:true});
+  stage.addEventListener('touchend', function(e){
+    if(touchX === null) return;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - touchX, dy = t.clientY - touchY;
+    if(Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.4){ showSlide(curIndex + (dx < 0 ? 1 : -1)); }
+    touchX = null; touchY = null;
+  }, {passive:true});
+
+  /* ---------------- CONSULT DRAWER ---------------- */
+  var consult = $('#consultDrawer');
+  var scrim = $('#drawerScrim');
+  var consultState = { type: '' };
+  var cPlace = $('#cPlace'), cMsg = $('#cMsg'), cName = $('#cName');
+  var preview = $('#consultPreview'), copyState = $('#copyState');
+  var drawerFocus = null;
+
+  function composeInquiry(){
+    var place = cPlace.value.trim(), msg = cMsg.value.trim(), who = cName.value.trim();
+    var lines = ['안녕하세요, 에이블케이 디자인에 시공 상담을 문의드립니다.'];
+    if(place) lines.push('· 현장 위치: ' + place);
+    if(consultState.type) lines.push('· 공간 유형: ' + consultState.type);
+    if(msg) lines.push('· 문의 내용: ' + msg);
+    if(who) lines.push('· 성함/연락처: ' + who);
+    return { text: lines.length > 1 ? lines.join('\n') : '현장 위치·공간 유형·문의 내용을 적으면 여기에 문의 글이 정리됩니다.', empty: lines.length === 1 };
+  }
+  function updatePreview(){
+    var c = composeInquiry();
+    preview.textContent = c.text;
+    copyState.textContent = '메일·문자 앱이 열리면 복사한 내용을 붙여넣어 보내 주세요.';
+  }
+  function openConsult(){
+    if(modal.classList.contains('open')) closeModal();
+    drawerFocus = document.activeElement;
+    consult.classList.add('open');
+    scrim.classList.add('open');
+    consult.setAttribute('aria-hidden', 'false');
+    lockPage(true);
+    setTimeout(function(){ cPlace.focus(); }, 260);
+  }
+  function closeConsult(){
+    if(!consult.classList.contains('open')) return;
+    consult.classList.remove('open');
+    scrim.classList.remove('open');
+    consult.setAttribute('aria-hidden', 'true');
+    if(!modal.classList.contains('open')) lockPage(false);
+    if(drawerFocus && drawerFocus.focus) setTimeout(function(){ drawerFocus.focus(); }, 30);
+  }
+  $$('[data-open-consult]').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(menuOverlay.classList.contains('open')) setMenu(false);
+      openConsult();
+    });
+  });
+  $$('[data-close-consult]').forEach(function(b){ b.addEventListener('click', closeConsult); });
+  scrim.addEventListener('click', closeConsult);
+
+  $$('.chip', consult).forEach(function(ch){
+    ch.addEventListener('click', function(){
+      var t = ch.getAttribute('data-type');
+      var on = consultState.type === t;
+      consultState.type = on ? '' : t;
+      $$('.chip', consult).forEach(function(c){ c.setAttribute('aria-pressed', 'false'); });
+      if(!on) ch.setAttribute('aria-pressed', 'true');
+      updatePreview();
+    });
+  });
+  [cPlace, cMsg, cName].forEach(function(el){ el.addEventListener('input', updatePreview); });
+
+  $('#copyBtn').addEventListener('click', function(){
+    var c = composeInquiry();
+    if(c.empty){ copyState.textContent = '현장 위치·공간 유형·문의 내용을 먼저 적어 주세요.'; return; }
+    var done = function(){ copyState.textContent = '복사됐습니다. 문자나 메일로 붙여넣어 보내 주세요.'; };
+    var fail = function(){ copyState.textContent = '복사가 막혀 있습니다. 미리보기 글을 길게 눌러 직접 복사해 주세요.'; };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(c.text).then(done).catch(function(){ if(legacyCopy(c.text)) done(); else fail(); });
+    } else {
+      if(legacyCopy(c.text)) done(); else fail();
+    }
+  });
+  function legacyCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+      document.body.appendChild(ta);
+      ta.select(); ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    }catch(err){ return false; }
+  }
+  updatePreview();
+
+  /* ---------------- LOCK / ESC / FOCUS TRAP ---------------- */
+  function lockPage(on){
+    document.documentElement.classList.toggle('lock', on);
+    document.body.classList.toggle('lock', on);
+  }
+  function trapFocus(e, container){
+    if(e.key !== 'Tab') return;
+    var f = $$('a[href],button:not([disabled]),input,textarea,select,[tabindex]:not([tabindex="-1"])', container)
+      .filter(function(el){ return el.offsetParent !== null || el === document.activeElement; });
+    if(!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
+  document.addEventListener('keydown', function(e){
+    var modalOpen = modal.classList.contains('open');
+    var consultOpen = consult.classList.contains('open');
+    var menuOpen = menuOverlay.classList.contains('open');
+    if(e.key === 'Escape'){
+      if(consultOpen){ closeConsult(); return; }
+      if(modalOpen){ closeModal(); return; }
+      if(menuOpen){ setMenu(false); return; }
+    }
+    if(modalOpen && !consultOpen){
+      if(e.key === 'ArrowLeft'){ showSlide(curIndex - 1); }
+      if(e.key === 'ArrowRight'){ showSlide(curIndex + 1); }
+      trapFocus(e, modal);
+    } else if(consultOpen){
+      trapFocus(e, consult);
+    } else if(!menuOpen){
+      // nothing
+    }
+  });
+
+  // close menu if resized to desktop
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 1000 && menuOverlay.classList.contains('open')) setMenu(false);
+  });
+
+  window.__ABLEK_READY__ = true;
+  window.__ABLEK_PROJECTS__ = PROJECTS;
+})();
+</script>
+</body>
+</html>
