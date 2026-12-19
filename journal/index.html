@@ -508,7 +508,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Blog","name":"ABLE:K Magazine — 에이블케이 인테리어 매거진","url":"https://ablek.kr/journal/","inLanguage":"ko-KR","publisher":{"@type":"Organization","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"blogPost":[{"@type":"BlogPosting","headline":"김해·창원 상가 인테리어, 견적 받기 전 꼭 확인해야 할 5가지 기준","url":"https://ablek.kr/journal/sang-ga-interior-checklist/","datePublished":"2026-12-19","image":"https://ablek.kr/assets/img/lovemeat-1.jpg","author":{"@type":"Organization","name":"주식회사 에이블케이 디자인"}}]}
+{"@context":"https://schema.org","@type":"Blog","name":"ABLE:K Magazine — 에이블케이 인테리어 매거진","url":"https://ablek.kr/journal/","inLanguage":"ko-KR","publisher":{"@type":"Organization","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"blogPost":[{"@type":"BlogPosting","headline":"김해·창원 상가 인테리어, 견적 받기 전 꼭 확인해야 할 5가지 기준","url":"https://ablek.kr/journal/sang-ga-interior-checklist/","datePublished":"2026-12-19","image":"https://ablek.kr/assets/img/lovemeat-1.jpg","author":{"@type":"Organization","name":"주식회사 에이블케이 디자인"}},{"@type":"BlogPosting","headline":"상가 공실률 13.7% 시대, 예비 창업자가 빈 상가에서 기회를 찾는 법","url":"https://ablek.kr/journal/empty-store-lease-strategy/","datePublished":"2026-12-19","image":"https://ablek.kr/assets/img/jejudaepae-1.jpg","author":{"@type":"Organization","name":"주식회사 에이블케이 디자인"}}]}
 </script>
 </head>
 <body>
@@ -680,19 +680,19 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">01</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">02</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">01</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">02</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
-          <button class="j-tab is-zero" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">00</sup></button>
+          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">01</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
         </div>
       </div>
@@ -702,6 +702,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="경제" aria-labelledby="issue02Title">
+        <a class="j-card-media" href="empty-store-lease-strategy/" tabindex="-1" aria-label="상가 공실률 13.7% 시대, 예비 창업자가 빈 상가에서 기회를 찾는 법 — 글 읽기">
+          <img src="../assets/img/jejudaepae-1.jpg" alt="본가 제주대패 창원 본점 인테리어 홀 전경" width="966" height="544" loading="eager" decoding="async">
+          <span class="j-badge no">No. 02</span>
+          <span class="j-badge cat">경제</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 19</span><i aria-hidden="true"></i><span>약 5분</span><i aria-hidden="true"></i><span>Market Note</span></p>
+          <h2 class="j-card-title" id="issue02Title"><a href="empty-store-lease-strategy/">상가 공실률 13.7% 시대,<br>예비 창업자가 빈 상가에서 기회를 찾는 법</a></h2>
+          <p class="j-card-desc">한국부동산원이 발표한 2026년 3분기 전국 일반상가 공실률은 13.7%로 통계 작성 이후 가장 높았습니다. 임대인에게는 걱정거리지만, 예비 창업자에게는 조건을 조율할 여지가 넓어졌다는 뜻이기도 합니다. 렌트프리 협상부터 권리금·원상복구 특약, 전기 용량 확인, 계약 전 실측·도면까지 — 빈 상가에서 초기 비용을 아끼는 법을 정리했습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>숫자보다 내 동네 보기</li>
+            <li><span>02</span>렌트프리(무상임대) 협상</li>
+            <li><span>03</span>권리금과 원상복구 특약</li>
+            <li><span>04</span>전기 용량과 숨은 비용</li>
+            <li><span>05</span>실측·도면과 초기 비용</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="empty-store-lease-strategy/">
+            <span>읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="인테리어" aria-labelledby="issue01Title">
         <a class="j-card-media" href="sang-ga-interior-checklist/" tabindex="-1" aria-label="김해·창원 상가 인테리어, 견적 받기 전 꼭 확인해야 할 5가지 기준 — 글 읽기">
           <img src="../assets/img/lovemeat-1.jpg" alt="거제 정육점 인테리어 LOVE MEAT 외관" width="950" height="986" loading="eager" decoding="async">
