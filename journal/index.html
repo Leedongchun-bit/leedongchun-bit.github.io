@@ -681,20 +681,20 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">03</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">04</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">03</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">04</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">01</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
-          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">01</sup></button>
+          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">02</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
         </div>
       </div>
@@ -704,6 +704,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="경제" aria-labelledby="issue04Title">
+        <a class="j-card-media" href="small-business-funding-bep/" tabindex="-1" aria-label="금리 3.25% 시대, 가게 여는 돈 — 소상공인 정책자금·김해 이차보전과 회수 기간 — 글 읽기">
+          <img src="../assets/img/archive/ar10-4.jpg" alt="창원 진해 음식점 인테리어 완공 — 구리 펜던트 조명과 벤치가 있는 홀" width="1440" height="1080" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 04</span>
+          <span class="j-badge cat">경제</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 19</span><i aria-hidden="true"></i><span>약 6분</span><i aria-hidden="true"></i><span>Market Note</span></p>
+          <h2 class="j-card-title" id="issue04Title"><a href="small-business-funding-bep/">금리 3.25% 시대,<br>가게 여는 돈과 회수 기간</a></h2>
+          <p class="j-card-desc">한국은행 기준금리가 연 3.25%까지 오른 2026년 말. 소상공인 평균 창업비용은 8,300만 원이고 그 71%는 사장님 본인 돈입니다. 2026년 4분기 소상공인 정책자금(기준 4.12%, 일반경영안정 4.72%)과 김해시 육성자금 이차보전 2.5%, 대환대출 4.5%를 어떻게 쓸지, 인테리어 비용을 몇 달 치 영업이익으로 회수하는지 손익분기점으로 계산했습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>창업비용 8,300만 원의 구조</li>
+            <li><span>02</span>2026년 4분기 정책자금 4.12%</li>
+            <li><span>03</span>김해시 육성자금 이차보전 2.5%</li>
+            <li><span>04</span>대환대출 4.5% 고정금리</li>
+            <li><span>05</span>손익분기점·회수 기간 계산</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="small-business-funding-bep/">
+            <span>읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="데코타일" aria-labelledby="issue03Title">
         <a class="j-card-media" href="../team/decowall/" tabindex="-1" aria-label="부산 시청 사무실, 카페트 타일을 걷어내고 LX Z:IN 보타닉 데코타일로 — 시공 사례 보기">
           <img src="../team/decowall/img/decowall-11.jpg" alt="부산 시청 사무실 완공 — LX Z:IN 보타닉 데코타일로 마감한 바닥" width="1200" height="1600" loading="lazy" decoding="async">
