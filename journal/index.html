@@ -592,6 +592,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
         <div class="w-select">
           <select id="wCategory" name="category" aria-label="글 분류">
             <option value="인테리어">인테리어</option>
+            <option value="데코타일">데코타일</option>
             <option value="일상">일상</option>
             <option value="여행">여행</option>
             <option value="맛집">맛집</option>
@@ -680,15 +681,16 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">02</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">03</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">02</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">03</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
+          <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">01</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
@@ -700,8 +702,30 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
       <div class="j-items" id="journalItems">
       <!-- 새 글 카드는 JOURNAL_ITEMS_START 주석 바로 아래에 추가합니다 (최신 글이 맨 위).
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
-           인테리어 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
+           인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="데코타일" aria-labelledby="issue03Title">
+        <a class="j-card-media" href="../team/decowall/" tabindex="-1" aria-label="부산 시청 사무실, 카페트 타일을 걷어내고 LX Z:IN 보타닉 데코타일로 — 시공 사례 보기">
+          <img src="../team/decowall/img/decowall-11.jpg" alt="부산 시청 사무실 완공 — LX Z:IN 보타닉 데코타일로 마감한 바닥" width="1200" height="1600" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 03</span>
+          <span class="j-badge cat">데코타일</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 19</span><i aria-hidden="true"></i><span>사진 12컷</span><i aria-hidden="true"></i><span>Case Note</span></p>
+          <h2 class="j-card-title" id="issue03Title"><a href="../team/decowall/">부산 시청 사무실, 카페트 타일을 걷어내고<br>LX Z:IN 보타닉 데코타일로</a></h2>
+          <p class="j-card-desc">부산 시청 사무실의 기존 카페트 타일을 모두 철거하고, LX Z:IN 보타닉 데코타일(DBT3088-A030 · 600×600×3.0T)로 바닥을 마감한 현장입니다. 데코월 김창현 팀장이 철거부터 재단 · 본드 도포 · 시공 · 마감까지의 과정을 12컷의 사진으로 담았습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>기존 카페트 타일 철거</li>
+            <li><span>02</span>LX Z:IN 보타닉 데코타일</li>
+            <li><span>03</span>재단 · 본드 도포 · 시공</li>
+            <li><span>04</span>완공 12컷</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="../team/decowall/">
+            <span>시공 사례 보기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="경제" aria-labelledby="issue02Title">
         <a class="j-card-media" href="empty-store-lease-strategy/" tabindex="-1" aria-label="상가 공실률 13.7% 시대, 예비 창업자가 빈 상가에서 기회를 찾는 법 — 글 읽기">
           <img src="../assets/img/jejudaepae-1.jpg" alt="본가 제주대패 창원 본점 인테리어 홀 전경" width="966" height="544" loading="eager" decoding="async">
@@ -884,7 +908,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 
   /* ---------------- MAGAZINE WRITE-REQUEST DRAWER ---------------- */
   var WRITE_ENDPOINT = 'https://formsubmit.co/ajax/chun77772164@gmail.com';
-  var WRITE_CATEGORIES = ['인테리어', '일상', '여행', '맛집', '경제', '고객 후기'];
+  var WRITE_CATEGORIES = ['인테리어', '데코타일', '일상', '여행', '맛집', '경제', '고객 후기'];
   var writeDrawer = $('#writeDrawer'), writeScrim = $('#writeScrim');
   var writeForm = $('#writeForm'), writeDone = $('#writeDone');
   var wCategory = $('#wCategory'), wAuthor = $('#wAuthor'), wContact = $('#wContact'), wTitle = $('#wTitle'), wContent = $('#wContent');
