@@ -681,17 +681,17 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">04</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">05</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">04</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">05</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">01</sup></button>
-          <button class="j-tab is-zero" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">00</sup></button>
+          <button class="j-tab" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">01</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">00</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
           <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">02</sup></button>
@@ -704,6 +704,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="일상" aria-labelledby="issue05Title">
+        <a class="j-card-media" href="winter-rain-site-habits/" tabindex="-1" aria-label="완공 사진 뒤의 일 — 눈비 오는 12월 일요일, 현장을 지키는 사소한 습관 — 글 읽기">
+          <img src="../assets/img/journal-daily-winter-cover.png" alt="비와 눈 내리는 창가 옆 원목 테이블 — 펼친 인테리어 도면과 오크·석재·패브릭·황동 자재 샘플, 따뜻한 커피" width="864" height="1152" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 05</span>
+          <span class="j-badge cat">일상</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 20</span><i aria-hidden="true"></i><span>약 4분</span><i aria-hidden="true"></i><span>Daily Note</span></p>
+          <h2 class="j-card-title" id="issue05Title"><a href="winter-rain-site-habits/">완공 사진 뒤의 일,<br>눈비 오는 일요일의 현장 점검</a></h2>
+          <p class="j-card-desc">화려한 완공 사진 뒤에는 사진에 담기지 않는 날들의 습관이 있습니다. 비와 눈이 섞여 내리는 12월 일요일 아침, 새 현장을 앞두고 도면·자재·일정을 다시 점검하며 적은 겨울 현장의 보양, 자재 관리, 마감 후 청소 이야기입니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>일요일 아침, 도면을 다시 펴는 이유</li>
+            <li><span>02</span>보양 한 장의 차이</li>
+            <li><span>03</span>추위를 타는 자재와 일정</li>
+            <li><span>04</span>마감 뒤 30분의 청소</li>
+            <li><span>05</span>사소한 습관이 공사를 가릅니다</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="winter-rain-site-habits/">
+            <span>읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="경제" aria-labelledby="issue04Title">
         <a class="j-card-media" href="small-business-funding-bep/" tabindex="-1" aria-label="금리 3.25% 시대, 가게 여는 돈 — 소상공인 정책자금·김해 이차보전과 회수 기간 — 글 읽기">
           <img src="../assets/img/journal-interest-rate-cover.png" alt="금리·창업 자금과 인테리어 회수 기간을 정리한 에이블케이 매거진 경제 커버 — 도면과 노트, 만년필이 놓인 책상" width="864" height="1152" loading="lazy" decoding="async">
