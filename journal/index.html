@@ -683,18 +683,18 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">05</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">06</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">05</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">06</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">01</sup></button>
           <button class="j-tab" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">01</sup></button>
-          <button class="j-tab is-zero" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">00</sup></button>
+          <button class="j-tab" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">01</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
           <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">02</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
@@ -706,6 +706,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="여행" aria-labelledby="issue06Title">
+        <a class="j-card-media" href="gyeongnam-winter-sea-travel/" tabindex="-1" aria-label="겨울 바다가 사람을 머물게 하는 이유 — 기장·통영·남해, 공간을 보러 떠나는 하루 — 글 읽기">
+          <img src="../assets/img/journal-travel-gyeongnam-cover.png" alt="짙은 그린 회벽과 큰 창 너머로 보이는 겨울 바다 — 황동 스탠드 조명과 원목 벤치, 담요와 따뜻한 차" width="864" height="1152" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 06</span>
+          <span class="j-badge cat">여행</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 21</span><i aria-hidden="true"></i><span>약 4분</span><i aria-hidden="true"></i><span>Travel Note</span></p>
+          <h2 class="j-card-title" id="issue06Title"><a href="gyeongnam-winter-sea-travel/">겨울 바다가 사람을 머물게 하는 이유,<br>기장·통영·남해 공간 여행</a></h2>
+          <p class="j-card-desc">12월의 남해안은 사람이 적어 오히려 공간이 잘 보이는 계절입니다. 김해에서 차로 한 시간 남짓, 기장의 해안과 통영의 골목, 남해의 창가를 돌며 좋은 공간은 무엇으로 사람을 머물게 하는지 생각해 본 겨울 바다 여행 노트입니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>겨울 바다를 택한 이유</li>
+            <li><span>02</span>기장, 바다를 향해 앉는 자리</li>
+            <li><span>03</span>통영, 걸어서 닿는 골목</li>
+            <li><span>04</span>남해, 머물게 하는 집</li>
+            <li><span>05</span>여백·시선·온도, 돌아오는 길</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="gyeongnam-winter-sea-travel/">
+            <span>읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="일상" aria-labelledby="issue05Title">
         <a class="j-card-media" href="winter-rain-site-habits/" tabindex="-1" aria-label="완공 사진 뒤의 일 — 눈비 오는 12월 일요일, 현장을 지키는 사소한 습관 — 글 읽기">
           <img src="../assets/img/journal-daily-winter-cover.png" alt="비와 눈 내리는 창가 옆 원목 테이블 — 펼친 인테리어 도면과 오크·석재·패브릭·황동 자재 샘플, 따뜻한 커피" width="864" height="1152" loading="lazy" decoding="async">
