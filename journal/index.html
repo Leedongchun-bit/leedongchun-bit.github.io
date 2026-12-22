@@ -683,19 +683,19 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">07</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">08</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">07</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">08</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">01</sup></button>
           <button class="j-tab" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">01</sup></button>
           <button class="j-tab" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">01</sup></button>
-          <button class="j-tab is-zero" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">00</sup></button>
+          <button class="j-tab" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">01</sup></button>
           <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">03</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
         </div>
@@ -706,6 +706,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="맛집" aria-labelledby="issue08Title">
+        <a class="j-card-media" href="gimhae-winter-soup-dining-space/" tabindex="-1" aria-label="추운 날, 다시 찾게 되는 식당의 조건 — 김해·창원·부산 겨울 국물과 오래 남는 공간 — 글 읽기">
+          <img src="../assets/img/journal-dining-winter-cover.png" alt="한겨울 저녁, 김이 오르는 국물 한 상이 차려진 원목 테이블과 골드 펜던트 조명 — 창밖은 차가운 도시 불빛" width="864" height="1152" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 08</span>
+          <span class="j-badge cat">맛집</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 22</span><i aria-hidden="true"></i><span>약 4분</span><i aria-hidden="true"></i><span>Essay</span></p>
+          <h2 class="j-card-title" id="issue08Title"><a href="gimhae-winter-soup-dining-space/">추운 날, 다시 찾게 되는 식당의 조건 —<br>김해·창원·부산 겨울 국물과 오래 남는 공간</a></h2>
+          <p class="j-card-desc">동지 지난 한겨울, 김 오르는 창을 가진 국물집은 왜 다시 찾게 될까요. 출입구 방풍과 동선, 테이블 간격, 2700~3000K의 조명, 냄새와 결로를 다루는 환기까지 — 오래 남는 식당 공간의 조건을 인테리어 법인의 눈으로 정리했습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>김 오르는 창문 앞으로</li>
+            <li><span>02</span>문을 열고 들어서는 순간</li>
+            <li><span>03</span>테이블 간격과 좌석 높이</li>
+            <li><span>04</span>온도와 냄새 — 조명과 환기</li>
+            <li><span>05</span>주방을 보여주는 일, 가리는 일</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="gimhae-winter-soup-dining-space/">
+            <span>읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="경제" aria-labelledby="issue07Title">
         <a class="j-card-media" href="small-business-cost-roadmap/" tabindex="-1" aria-label="100만 폐업 시대, 2027년 최저임금 1만700원 — 가게의 비용 구조가 바뀐다 — 글 읽기">
           <img src="../assets/img/journal-economy-cost-cover.png" alt="겨울 저녁 푸른 빛 골목에 불이 켜진 짙은 그린 상가 외관 — 따뜻한 조명 아래 원목 카운터와 빈 의자" width="864" height="1152" loading="lazy" decoding="async">
