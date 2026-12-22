@@ -683,20 +683,20 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">08</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">09</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">08</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">09</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">01</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">01</sup></button>
           <button class="j-tab" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">01</sup></button>
           <button class="j-tab" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">01</sup></button>
           <button class="j-tab" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">01</sup></button>
-          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">03</sup></button>
+          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">04</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
         </div>
       </div>
@@ -706,6 +706,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="경제" aria-labelledby="issue09Title">
+        <a class="j-card-media" href="small-business-vacancy-funding-2027/" tabindex="-1" aria-label="공실 13.7%·연체액 44.7% 급증 — 2027년 소상공인 자금과 자재비의 흐름 — 글 읽기">
+          <img src="../assets/img/journal-economy-vacancy-cover.png" alt="눈 쌓인 겨울 상가 거리 — 짙은 그린 외벽과 원목 창틀의 빈 점포, 창가 앞 원목 책상 위 도면과 커피" width="864" height="1152" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 09</span>
+          <span class="j-badge cat">경제</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2026. 12. 23</span><i aria-hidden="true"></i><span>약 5분</span><i aria-hidden="true"></i><span>Market Note</span></p>
+          <h2 class="j-card-title" id="issue09Title"><a href="small-business-vacancy-funding-2027/">공실 13.7%·연체액 44.7% 급증 —<br>2027년 소상공인 자금과 자재비의 흐름</a></h2>
+          <p class="j-card-desc">전국 일반상가 공실률 13.7%(2015년 이후 최고), 5대 은행 개인사업자 대출 연체액 44.7% 급증. 2027년 정부는 연 7% 이상 고금리 대출을 연 4.5% 고정금리로 바꾸는 대환대출을 4,000억 원으로 늘립니다. 건설자재지수 151.2와 함께 2027년 가게의 돈과 공사비 흐름을 정리했습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>공실률 13.7% — 비어 있는 상가</li>
+            <li><span>02</span>연체액 44.7% 급증 — 가게의 지갑</li>
+            <li><span>03</span>2027년, 고금리 대출을 4.5%로</li>
+            <li><span>04</span>자재비 151.2 — 내려도 아직 높다</li>
+            <li><span>05</span>다시 짓지 않는 리모델링</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="small-business-vacancy-funding-2027/">
+            <span>읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="맛집" aria-labelledby="issue08Title">
         <a class="j-card-media" href="gimhae-winter-soup-dining-space/" tabindex="-1" aria-label="추운 날, 다시 찾게 되는 식당의 조건 — 김해·창원·부산 겨울 국물과 오래 남는 공간 — 글 읽기">
           <img src="../assets/img/journal-dining-winter-cover.png" alt="한겨울 저녁, 김이 오르는 국물 한 상이 차려진 원목 테이블과 골드 펜던트 조명 — 창밖은 차가운 도시 불빛" width="864" height="1152" loading="lazy" decoding="async">
