@@ -558,6 +558,52 @@ body::after{
 .rv-foot a{color:var(--gold-2);border-bottom:1px solid var(--line);}
 .rv-foot a:hover{color:var(--cream);border-color:var(--gold);}
 
+/* ============ live field film ============ */
+.film{background:radial-gradient(70% 62% at 100% 8%,rgba(197,160,89,.10),transparent 62%),linear-gradient(180deg,#0A100E 0%,#0C1411 55%,#0A100E 100%);border-top:1px solid var(--line-2);overflow:hidden;}
+.film-grid{
+  display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);
+  grid-template-areas:"head stage" "info stage";
+  column-gap:clamp(32px,5.4vw,92px);row-gap:clamp(26px,3vw,40px);align-items:end;
+}
+.film-head{grid-area:head;align-self:end;}
+.film-info{grid-area:info;}
+.film-stage{grid-area:stage;justify-self:end;align-self:center;width:100%;max-width:420px;}
+.film-sites{list-style:none;margin:0;padding:0;border-top:1px solid var(--line);}
+.film-sites li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:clamp(10px,1.4vw,20px);align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line-2);}
+.film-num{font-family:var(--f-mono);font-weight:600;font-size:12px;letter-spacing:.14em;color:var(--gold);font-variant-numeric:tabular-nums;}
+.film-loc{margin:0;font-family:var(--f-display);font-weight:700;font-size:clamp(16.5px,1.32vw,20px);line-height:1.3;letter-spacing:-.025em;color:var(--cream);}
+.film-desc{margin:4px 0 0;font-family:var(--f-kr);font-size:14.5px;line-height:1.6;letter-spacing:-.01em;color:var(--muted);word-break:keep-all;}
+.film-date{display:flex;align-items:center;gap:12px;margin:20px 0 0;font-family:var(--f-label);font-weight:600;font-size:12px;line-height:1.4;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2);}
+.film-date::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7;flex:none;}
+.film-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(22px,2.4vw,32px);}
+.film-cta .btn{padding:0 22px;}
+.film-frame{position:relative;padding:clamp(8px,.9vw,13px);border:1px solid rgba(197,160,89,.36);background:rgba(10,16,14,.72);box-shadow:0 34px 90px rgba(0,0,0,.5);}
+.film-video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#0A100E;}
+.film-play{
+  position:absolute;left:50%;top:50%;width:78px;height:78px;margin:-39px 0 0 -39px;
+  display:grid;place-items:center;border-radius:50%;cursor:pointer;
+  border:1px solid rgba(197,160,89,.8);background:rgba(10,16,14,.62);color:var(--gold-2);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  transition:opacity .4s var(--ease),transform .4s var(--ease),background .3s,color .3s,border-color .3s;
+  animation:filmPulse 2.8s ease-out infinite;
+  -webkit-tap-highlight-color:transparent;
+}
+.film-play svg{margin-left:4px;}
+.film-play:hover{background:var(--gold);border-color:var(--gold);color:#0A100E;}
+.film-play.is-hidden{opacity:0;pointer-events:none;transform:scale(.86);animation:none;}
+@keyframes filmPulse{0%{box-shadow:0 0 0 0 rgba(197,160,89,.42);}70%,100%{box-shadow:0 0 0 24px rgba(197,160,89,0);}}
+.film-cap{display:flex;justify-content:space-between;gap:12px;margin:12px 2px 0;font-family:var(--f-label);font-weight:600;font-size:10.5px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);}
+@media (max-width:1000px){
+  .film-grid{grid-template-columns:1fr;grid-template-areas:"head" "stage" "info";row-gap:30px;align-items:start;}
+  .film-stage{justify-self:center;max-width:380px;}
+}
+@media (max-width:720px){
+  .film-sites li{padding:15px 0;grid-template-columns:40px minmax(0,1fr);}
+  .film-stage{max-width:330px;}
+  .film-play{width:64px;height:64px;margin:-32px 0 0 -32px;}
+  .film-cta .btn{flex:1 1 auto;}
+}
+
 @media (max-width:1000px){
   .arc-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
   .rv-top{grid-template-columns:1fr;}
@@ -1194,6 +1240,66 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <span>사진 출처 — 숨고 고수 프로필 공개 포트폴리오(2023·2024) · 고화질 원본에서 선별·최적화</span>
           <a href="https://soomgo.com/profile/users/9972563" target="_blank" rel="noopener noreferrer">숨고 고수 프로필에서 전체 보기 ↗</a>
         </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIVE FIELD FILM ================= -->
+  <section class="section film" id="film" aria-label="오늘의 현장 필름">
+    <div class="wrap">
+      <div class="film-grid">
+        <div class="film-head reveal">
+          <p class="eyebrow">Live Field Film</p>
+          <h2 class="sec-title" style="margin-top:22px">Three sites, <em>one standard.</em></h2>
+          <p class="sec-kr"><strong>오늘의 현장 필름 — 2026. 12. 23, 완도·거제·창원 3개 현장 동시 시공.</strong><br>철거부터 목공·설비까지, 같은 날 움직인 세 현장의 하루를 35초에 담았습니다. 소리를 켜고 재생해 보세요.</p>
+        </div>
+
+        <div class="film-stage reveal" style="--d:120ms">
+          <div class="film-frame">
+            <video class="film-video" id="fieldFilm" controls playsinline preload="metadata" poster="assets/img/ablek-3sites-poster.jpg" width="1080" height="1920" aria-label="에이블케이 디자인 현장 필름 — 2026년 12월 23일 완도 대패생각, 거제 LOVE MEAT, 창원 두산위브 3개 현장 동시 시공">
+              <source src="assets/video/ablek-3sites-2026-12-23.mp4" type="video/mp4">
+              브라우저가 영상을 지원하지 않습니다. <a href="assets/video/ablek-3sites-2026-12-23.mp4">영상 파일 열기</a>
+            </video>
+            <button class="film-play" id="fieldFilmPlay" type="button" aria-label="현장 필름 재생">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2L19 12z" fill="currentColor"/></svg>
+            </button>
+          </div>
+          <p class="film-cap"><span>ABLE:K DESIGN — Field Film</span><span>00:35 · 1080 × 1920</span></p>
+        </div>
+
+        <div class="film-info">
+          <ol class="film-sites">
+            <li class="reveal">
+              <span class="film-num">01</span>
+              <div>
+                <p class="film-loc">Wando · 완도 대패생각</p>
+                <p class="film-desc">굴착기로 여는 상가 내부 철거</p>
+              </div>
+            </li>
+            <li class="reveal" style="--d:80ms">
+              <span class="film-num">02</span>
+              <div>
+                <p class="film-loc">Geoje · 거제 LOVE MEAT</p>
+                <p class="film-desc">석고보드 벽과 아치 출입구 — 목공 디테일</p>
+              </div>
+            </li>
+            <li class="reveal" style="--d:160ms">
+              <span class="film-num">03</span>
+              <div>
+                <p class="film-loc">Changwon · 창원 두산위브</p>
+                <p class="film-desc">천장형 에어컨 정밀 설치</p>
+              </div>
+            </li>
+          </ol>
+          <p class="film-date reveal">2026. 12. 23 · 3개 현장 동시 시공</p>
+          <div class="film-cta reveal" style="--d:120ms">
+            <a class="btn btn-gold" href="tel:01093446448">
+              <span>상담 전화 010-9344-6448</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button class="btn btn-ghost" type="button" data-open-consult>시공 상담 신청</button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -2449,6 +2555,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     bgmGestureHandler = function(ev){
       if (!bgmAudio.paused) { bgmDetachGestures(); return; }
       if (ev.target && ev.target.nodeType && bgmToggle.contains(ev.target)) return;
+      if (document.body.classList.contains('film-playing')) return;
       if (bgmAudio.paused) bgmAttempt();
     };
     for (var ge = 0; ge < bgmGestureEvents.length; ge++) {
@@ -2701,6 +2808,31 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   window.addEventListener('resize', function(){
     if(window.innerWidth > 1000 && menuOverlay.classList.contains('open')) setMenu(false);
   });
+
+  /* ---------------- LIVE FIELD FILM ---------------- */
+  (function(){
+    var film = document.getElementById('fieldFilm');
+    var filmPlay = document.getElementById('fieldFilmPlay');
+    if (!film) return;
+    var filmSync = function(){
+      var playing = !film.paused && !film.ended;
+      if (filmPlay) filmPlay.classList.toggle('is-hidden', playing);
+      document.body.classList.toggle('film-playing', playing);
+    };
+    var filmStopBgm = function(){
+      if (bgmAudio && !bgmAudio.paused) bgmAudio.pause();
+    };
+    if (filmPlay) filmPlay.addEventListener('click', function(){
+      filmStopBgm();
+      try {
+        var p = film.play();
+        if (p && typeof p.catch === 'function') p.catch(function(){});
+      } catch (err) {}
+    });
+    film.addEventListener('play', function(){ filmStopBgm(); filmSync(); });
+    film.addEventListener('pause', filmSync);
+    film.addEventListener('ended', filmSync);
+  })();
 
   window.__ABLEK_READY__ = true;
   window.__ABLEK_PROJECTS__ = ALL_PROJECTS;
