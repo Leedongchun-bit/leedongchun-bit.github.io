@@ -411,6 +411,11 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
   .a-cta-actions .btn{width:100%;}
   .a-foot{flex-direction:column;align-items:flex-start;}
 }
+/* ===== footer legal links ===== */
+.footer-legal{flex:0 0 100%;width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 10px;margin-top:2px;padding-top:16px;border-top:1px solid var(--line-2);font-family:var(--f-kr);font-size:12px;letter-spacing:.01em;color:var(--muted-2);}
+.footer-legal a{display:inline-flex;align-items:center;min-height:32px;padding:0 4px;color:var(--muted);text-decoration:none;transition:color .3s;}
+.footer-legal a:hover,.footer-legal a:focus-visible{color:var(--gold-2);}
+@media (max-width:720px){.footer-legal{flex:0 0 auto;width:100%;justify-content:flex-start;}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"추운 날, 다시 찾게 되는 식당의 조건 — 김해·창원·부산 겨울 국물과 오래 남는 공간","description":"동지 무렵, 김이 오르는 창문 앞으로 사람이 모입니다. 오래 찾는 식당에는 화려한 메뉴보다 출입구의 방풍, 테이블 간격과 좌석 높이, 따뜻한 조명, 냄새와 결로를 다루는 환기, 주방의 시선 처리처럼 눈에 띄지 않는 공간의 조건이 있습니다. 김해·경남 인테리어 전문 법인 (주)에이블케이디자인의 눈으로 김해·창원·부산의 겨울 국물 문화와 식당 공간을 살펴봅니다.","image":["https://ablek.kr/assets/img/journal-dining-winter-cover.png"],"datePublished":"2026-12-22T10:00:00+09:00","dateModified":"2026-12-22T10:00:00+09:00","inLanguage":"ko-KR","articleSection":"맛집","author":{"@type":"Organization","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"publisher":{"@type":"Organization","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://ablek.kr/journal/gimhae-winter-soup-dining-space/"}}
@@ -665,6 +670,9 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
     <a class="to-top" href="#top">Back to top
       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
+    <nav class="footer-legal" aria-label="법적 고지">
+      <a href="/privacy/">개인정보처리방침</a><span aria-hidden="true">·</span><a href="/terms/">이용약관</a>
+    </nav>
   </div>
 </footer>
 
