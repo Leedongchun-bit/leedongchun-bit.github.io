@@ -442,6 +442,11 @@ table.a-table a:hover{color:var(--cream);border-bottom-color:var(--gold);}
   table.a-table tbody th{width:106px;}
 }
 
+/* ===== footer legal links ===== */
+.footer-legal{flex:0 0 100%;width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 10px;margin-top:2px;padding-top:16px;border-top:1px solid var(--line-2);font-family:var(--f-kr);font-size:12px;letter-spacing:.01em;color:var(--muted-2);}
+.footer-legal a{display:inline-flex;align-items:center;min-height:32px;padding:0 4px;color:var(--muted);text-decoration:none;transition:color .3s;}
+.footer-legal a:hover,.footer-legal a:focus-visible{color:var(--gold-2);}
+@media (max-width:720px){.footer-legal{flex:0 0 auto;width:100%;justify-content:flex-start;}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Article","headline":"빈 아파트 거실에서 시그니월 빅슬랩 완공까지 — 데코월 사하라 라이트 콘셉트 필름","description":"아파트 거실의 맨벽이 1,010×2,460×9T 시그니월 빅슬랩 사하라 라이트로 마감되고, 내추럴 오크 강마루와 3인치 매립 다운라이트 불빛이 앉아 완성되기까지. 데코월(DecoWall)의 26초 시그니월 시공 콘셉트 필름과 시공·견적 문의 안내입니다.","image":["https://ablek.kr/assets/img/decowall-signiwall-apt-cover.jpg","https://ablek.kr/assets/img/decowall-signiwall-apt-poster.jpg"],"datePublished":"2026-12-25T23:00:00+09:00","dateModified":"2026-12-25T23:00:00+09:00","inLanguage":"ko-KR","articleSection":"데코타일","author":{"@type":"Organization","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"publisher":{"@type":"Organization","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"video":{"@type":"VideoObject","name":"빈 아파트 거실에서 시그니월 빅슬랩 완공까지 — 데코월 사하라 라이트 콘셉트 필름","description":"빈 아파트 거실부터 시그니월 빅슬랩 완공까지, 데코월(DecoWall) 26초 콘셉트 필름. 1,010×2,460×9T 빅슬랩·사하라 라이트·3인치 매립 다운라이트와 시공 문의 안내.","thumbnailUrl":["https://ablek.kr/assets/img/decowall-signiwall-apt-poster.jpg"],"uploadDate":"2026-12-25T23:00:00+09:00","duration":"PT26S","contentUrl":"https://ablek.kr/assets/video/decowall-signiwall-apt-v2.mp4","inLanguage":"ko-KR"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://ablek.kr/journal/decowall-signiwall-apartment-film/"}}
@@ -723,6 +728,9 @@ table.a-table a:hover{color:var(--cream);border-bottom-color:var(--gold);}
     <a class="to-top" href="#top">Back to top
       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
+    <nav class="footer-legal" aria-label="법적 고지">
+      <a href="/privacy/">개인정보처리방침</a><span aria-hidden="true">·</span><a href="/terms/">이용약관</a>
+    </nav>
   </div>
 </footer>
 
