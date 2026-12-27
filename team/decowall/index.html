@@ -492,6 +492,11 @@ html.lock,body.lock{overflow:hidden;}
 .arc-foot a{color:var(--gold-2);border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .3s,border-color .3s;}
 .arc-foot a:hover{color:var(--cream);border-color:var(--gold);}
 
+/* ===== footer legal links ===== */
+.footer-legal{flex:0 0 100%;width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 10px;margin-top:2px;padding-top:16px;border-top:1px solid var(--line-2);font-family:var(--f-kr);font-size:12px;letter-spacing:.01em;color:var(--muted-2);}
+.footer-legal a{display:inline-flex;align-items:center;min-height:32px;padding:0 4px;color:var(--muted);text-decoration:none;transition:color .3s;}
+.footer-legal a:hover,.footer-legal a:focus-visible{color:var(--gold-2);}
+@media (max-width:720px){.footer-legal{flex:0 0 auto;width:100%;justify-content:flex-start;}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"데코월(DecoWall) · 김창현 팀장 — ABLE:K DESIGN FAMILY PARTNER 01","url":"https://ablek.kr/team/decowall/","inLanguage":"ko-KR","isPartOf":{"@type":"WebSite","name":"주식회사 에이블케이 디자인","url":"https://ablek.kr/"},"about":{"@type":"LocalBusiness","name":"데코월(DecoWall)","alternateName":"Decotile & DesignWall","description":"데코타일 · 디자인월 · 바닥재 전문 시공팀 — 에이블케이 디자인 패밀리 파트너 01","telephone":"+82-10-8648-4250","sameAs":["https://blog.naver.com/decowall-"],"areaServed":"부산 · 경남"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ABLE:K DESIGN","item":"https://ablek.kr/"},{"@type":"ListItem","position":2,"name":"매거진 · 데코타일","item":"https://ablek.kr/journal/"},{"@type":"ListItem","position":3,"name":"데코월(DecoWall)","item":"https://ablek.kr/team/decowall/"}]}}
@@ -922,6 +927,9 @@ html.lock,body.lock{overflow:hidden;}
     <a class="to-top" href="#top">Back to top
       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
+    <nav class="footer-legal" aria-label="법적 고지">
+      <a href="/privacy/">개인정보처리방침</a><span aria-hidden="true">·</span><a href="/terms/">이용약관</a>
+    </nav>
   </div>
 </footer>
 
