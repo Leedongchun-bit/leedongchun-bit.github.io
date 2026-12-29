@@ -480,6 +480,21 @@ button{font:inherit;}
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease);}
   .reveal.is-in{opacity:1;transform:none;}
 }
+
+/* ============ city pages ============ */
+.city-pages{margin-top:clamp(30px,3.6vw,44px);padding-top:clamp(26px,3vw,36px);border-top:1px solid var(--line);}
+.city-pages-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;}
+.city-pages-head h3{font-family:var(--f-kr);font-weight:700;font-size:clamp(18px,1.8vw,23px);line-height:1.35;letter-spacing:-.025em;color:var(--cream);word-break:keep-all;}
+.city-pages-head p{font-size:13px;line-height:1.65;color:var(--muted-2);word-break:keep-all;}
+.city-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px;}
+.city-card{position:relative;display:flex;flex-direction:column;gap:5px;padding:20px 40px 18px 20px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(20,33,28,.86) 0%,rgba(12,20,17,.86) 100%);transition:border-color .35s var(--ease),transform .35s var(--ease),background .35s var(--ease);}
+.city-card:hover{border-color:rgba(197,160,89,.7);transform:translateY(-3px);}
+.city-card .cc-en{font-family:var(--f-label);font-weight:600;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);}
+.city-card strong{font-family:var(--f-kr);font-weight:800;font-size:clamp(19px,1.9vw,24px);line-height:1.25;letter-spacing:-.03em;color:#FFFFFF;word-break:keep-all;}
+.city-card .cc-desc{font-size:12.5px;line-height:1.6;color:var(--muted);word-break:keep-all;}
+.city-card .cc-arrow{position:absolute;top:16px;right:18px;font-family:var(--f-label);font-size:14px;color:var(--gold-2);}
+@media (max-width:900px){.city-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:560px){.city-grid{grid-template-columns:1fr;}}
 </style>
 </head>
 <body id="top">
@@ -661,8 +676,8 @@ button{font:inherit;}
           <figcaption>거제 LOVE MEAT — 공사 전 빈 골조. 천장 보·바닥·기둥 상태를 확인하는 실측 사진</figcaption>
         </figure>
         <figure class="rm-sm">
-          <img src="../assets/img/lovemeat-1.jpg" alt="거제 정육점 LOVE MEAT 외관 — LOVE MEAT 간판과 통유리 전면" width="950" height="986" loading="lazy" decoding="async">
-          <figcaption>외관 — LOVE MEAT 간판과 통유리 전면</figcaption>
+          <img src="../assets/img/lovemeat-5.jpg" alt="거제 정육점 LOVE MEAT 철거 전 매장 내부 — 기존 마루와 벽 마감, 천장 몰딩" width="966" height="544" loading="lazy" decoding="async">
+          <figcaption>철거 전 매장 내부 — 기존 마루와 벽 마감</figcaption>
         </figure>
         <figure class="rm-sm contain">
           <img src="../assets/img/lovemeat-2.jpg" alt="거제 LOVE MEAT 매장 입면 설계안 — LOVE MEAT 로고와 내부 진열대·카운터 배치" width="966" height="614" loading="lazy" decoding="async">
@@ -862,6 +877,19 @@ button{font:inherit;}
         <p class="region-note">위 지역은 경남 전역 출장 상담이 가능한 지역입니다. 현장 위치와 규모, 일정에 따라 방문 가능 여부를 먼저 안내드립니다.</p>
         <p class="region-extra"><strong>경남 외 지역</strong> — 부산(서구·강서구·금정구), 경북 포항, 전남 완도(대패생각 체인점 진행 중) 등은 체인·프랜차이즈처럼 본사 기준이 있고 실측 조건이 맞을 때 시공합니다.</p>
       </article>
+    </div>
+
+    <div class="city-pages reveal" aria-label="시군별 인테리어 전용 페이지">
+      <div class="city-pages-head">
+        <h3>시군별 인테리어 전용 페이지</h3>
+        <p>김해·창원·거제·양산의 실제 현장 기록을 시군별 페이지에서 볼 수 있습니다.</p>
+      </div>
+      <div class="city-grid">
+        <a class="city-card" href="/gimhae-interior/"><span class="cc-en">Gimhae</span><strong>김해 인테리어</strong><span class="cc-desc">본사 소재 · 아파트·주택·학원·상가 5곳 완공</span><span class="cc-arrow" aria-hidden="true">↗</span></a>
+        <a class="city-card" href="/changwon-interior/"><span class="cc-en">Changwon</span><strong>창원 인테리어</strong><span class="cc-desc">완공 9곳 · 도계동 두산위브 아파트 진행 중</span><span class="cc-arrow" aria-hidden="true">↗</span></a>
+        <a class="city-card" href="/geoje-interior/"><span class="cc-en">Geoje</span><strong>거제 인테리어</strong><span class="cc-desc">정육점 LOVE MEAT 진행 · 상가·정육점 책임 시공</span><span class="cc-arrow" aria-hidden="true">↗</span></a>
+        <a class="city-card" href="/yangsan-interior/"><span class="cc-en">Yangsan</span><strong>양산 인테리어</strong><span class="cc-desc">파티룸·아이드림 태권도장 완공 · 동부권 상담</span><span class="cc-arrow" aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </div>
 </section>
