@@ -2,8 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ablek.kr/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ablek.kr/gyeongnam-interior/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://ablek.kr/journal/</loc>

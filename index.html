@@ -593,6 +593,7 @@ body::after{
 .film-play.is-hidden{opacity:0;pointer-events:none;transform:scale(.86);animation:none;}
 @keyframes filmPulse{0%{box-shadow:0 0 0 0 rgba(197,160,89,.42);}70%,100%{box-shadow:0 0 0 24px rgba(197,160,89,0);}}
 .film-cap{display:flex;justify-content:space-between;gap:12px;margin:12px 2px 0;font-family:var(--f-label);font-weight:600;font-size:10.5px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase;color:var(--muted-2);}
+.film-note{margin:8px 2px 0;font-family:var(--f-kr);font-size:11.5px;line-height:1.6;letter-spacing:0;color:var(--muted-2);word-break:keep-all;}
 @media (max-width:1000px){
   .film-grid{grid-template-columns:1fr;grid-template-areas:"head" "stage" "info";row-gap:30px;align-items:start;}
   .film-stage{justify-self:center;max-width:380px;}
@@ -691,6 +692,8 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
 .footer-brand-text span{font-family:var(--f-kr);font-size:11.5px;color:var(--muted-2);font-weight:400;letter-spacing:.01em;}
 .footer-mid{font-size:12.5px;color:var(--muted-2);text-align:center;flex:1;min-width:200px;line-height:1.6;word-break:keep-all;}
 .footer-mid strong{color:var(--muted);font-weight:400;}
+.footer-mid a{color:var(--gold-2);border-bottom:1px solid rgba(197,160,89,.35);transition:color .3s,border-color .3s;}
+.footer-mid a:hover{color:var(--cream);border-bottom-color:var(--gold);}
 .to-top{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-label);font-size:12.5px;letter-spacing:0.173em;text-transform:uppercase;color:var(--muted);transition:color .3s;}
 .to-top:hover{color:var(--gold-2);}
 
@@ -1261,20 +1264,21 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
         <div class="film-head reveal">
           <p class="eyebrow">Live Field Film</p>
           <h2 class="sec-title" style="margin-top:22px">Three sites, <em>one standard.</em></h2>
-          <p class="sec-kr"><strong>오늘의 현장 필름 — 2026. 12. 23, 완도·거제·창원 3개 현장 동시 시공.</strong><br>철거부터 목공·설비까지, 같은 날 움직인 세 현장의 하루를 35초에 담았습니다. 소리를 켜고 재생해 보세요.</p>
+          <p class="sec-kr"><strong>오늘의 현장 필름 — 2026. 12. 29, 완도·창원·거제 세 현장이 함께 움직입니다.</strong><br>도면 선을 긋고 시작하는 완도의 철거, 틀을 짜는 창원의 목공, 색을 입히는 거제의 도장. 단계가 다른 세 현장을 20초에 담았습니다. 소리를 켜고 재생해 보세요.</p>
         </div>
 
         <div class="film-stage reveal" style="--d:120ms">
           <div class="film-frame">
-            <video class="film-video" id="fieldFilm" controls playsinline preload="metadata" poster="assets/img/ablek-3sites-poster.jpg" width="1080" height="1920" aria-label="에이블케이 디자인 현장 필름 — 2026년 12월 23일 완도 대패생각, 거제 LOVE MEAT, 창원 두산위브 3개 현장 동시 시공">
-              <source src="assets/video/ablek-3sites-2026-12-23.mp4" type="video/mp4">
-              브라우저가 영상을 지원하지 않습니다. <a href="assets/video/ablek-3sites-2026-12-23.mp4">영상 파일 열기</a>
+            <video class="film-video" id="fieldFilm" controls playsinline preload="metadata" poster="assets/img/ablek-3sites-2026-12-29-poster.jpg" width="720" height="1280" aria-label="에이블케이 디자인 현장 필름 — 2026년 12월 29일 지금, 세 현장이 함께 움직입니다. 완도 대패생각, 창원 두산위브, 거제 LOVE MEAT 세 현장">
+              <source src="assets/video/ablek-3sites-2026-12-29.mp4" type="video/mp4">
+              브라우저가 영상을 지원하지 않습니다. <a href="assets/video/ablek-3sites-2026-12-29.mp4">영상 파일 열기</a>
             </video>
             <button class="film-play" id="fieldFilmPlay" type="button" aria-label="현장 필름 재생">
               <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.4v13.2L19 12z" fill="currentColor"/></svg>
             </button>
           </div>
-          <p class="film-cap"><span>ABLE:K DESIGN — Field Film</span><span>00:35 · 1080 × 1920</span></p>
+          <p class="film-cap"><span>ABLE:K DESIGN — Field Film</span><span>00:20 · 720 × 1280</span></p>
+          <p class="film-note">AI 성우 내레이션이 포함되어 있습니다. 영상 속 현장은 실제 시공 현장입니다.</p>
         </div>
 
         <div class="film-info">
@@ -1283,25 +1287,25 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
               <span class="film-num">01</span>
               <div>
                 <p class="film-loc">Wando · 완도 대패생각</p>
-                <p class="film-desc">굴착기로 여는 상가 내부 철거</p>
+                <p class="film-desc">도면 선을 긋고 시작하는 체인점 매장 철거</p>
               </div>
             </li>
             <li class="reveal" style="--d:80ms">
               <span class="film-num">02</span>
               <div>
-                <p class="film-loc">Geoje · 거제 LOVE MEAT</p>
-                <p class="film-desc">석고보드 벽과 아치 출입구 — 목공 디테일</p>
+                <p class="film-loc">Changwon · 창원 두산위브</p>
+                <p class="film-desc">틀을 짜는 목공 — 새로 짠 창과 천장 몰딩·붙박이장</p>
               </div>
             </li>
             <li class="reveal" style="--d:160ms">
               <span class="film-num">03</span>
               <div>
-                <p class="film-loc">Changwon · 창원 두산위브</p>
-                <p class="film-desc">천장형 에어컨 정밀 설치</p>
+                <p class="film-loc">Geoje · 거제 LOVE MEAT</p>
+                <p class="film-desc">퍼티와 도장 — 색을 입히는 마무리 단계</p>
               </div>
             </li>
           </ol>
-          <p class="film-date reveal">2026. 12. 23 · 3개 현장 동시 시공</p>
+          <p class="film-date reveal">2026. 12. 29 · 완도·창원·거제 세 현장</p>
           <div class="film-cta reveal" style="--d:120ms">
             <a class="btn btn-gold" href="tel:01093446448">
               <span>상담 전화 010-9344-6448</span>
@@ -1491,7 +1495,7 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
         <span>경상남도 김해시 대청로210번길 34, 105호(대청동, 장유아카데미빌딩)</span>
       </div>
     </div>
-    <p class="footer-mid"><strong>철거부터 완공까지, 법인이 책임 시공합니다.</strong><br>경남·부산·양산 인테리어 · 김해·창원 상가·아파트 인테리어 · 프랜차이즈·병원·학원·주거<br>© 2026 ABLE:K DESIGN Co., Ltd. All rights reserved.</p>
+    <p class="footer-mid"><strong>철거부터 완공까지, 법인이 책임 시공합니다.</strong><br>경남·부산·양산 인테리어 · 김해·창원 상가·아파트 인테리어 · 프랜차이즈·병원·학원·주거<br><a href="/gyeongnam-interior/">경남 인테리어</a> — 경남 전역 상가·프랜차이즈·병원·학원·아파트 시공 안내<br>© 2026 ABLE:K DESIGN Co., Ltd. All rights reserved.</p>
     <a class="to-top" href="#top">Back to top
       <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
