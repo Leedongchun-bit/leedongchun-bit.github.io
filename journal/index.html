@@ -694,20 +694,20 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">22</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">23</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">22</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">23</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">03</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">02</sup></button>
           <button class="j-tab" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">04</sup></button>
           <button class="j-tab" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">03</sup></button>
           <button class="j-tab" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">03</sup></button>
-          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">07</sup></button>
+          <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">08</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
         </div>
       </div>
@@ -717,6 +717,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="경제" aria-labelledby="issue23Title">
+        <a class="j-card-media" href="2027-jan1-freelancer-tax-gimhae-voucher-store/" tabindex="-1" aria-label="2027년 1월 1일 오늘부터 달라지는 돈·세금·일터 — 프리랜서 2.2%, 김해사랑상품권 13%, 상가 공실 13.7% 시대 자영업 체크리스트 — 글 읽기">
+          <img src="../assets/img/journal-jan1-changes-cover.png" alt="겨울 아침, 서리가 낀 유리창 너머로 따뜻한 불빛이 새어 나오는 딥그린색 원목 가게 문과 황동 손잡이, 젖은 돌계단 위의 현관 매트" width="720" height="960" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 23</span>
+          <span class="j-badge cat">경제</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2027. 1. 1</span><i aria-hidden="true"></i><span>약 7분</span><i aria-hidden="true"></i><span>New Year Money Brief</span></p>
+          <h2 class="j-card-title" id="issue23Title"><a href="2027-jan1-freelancer-tax-gimhae-voucher-store/">2027년 1월 1일 오늘부터 달라지는 돈·세금·일터 —<br>프리랜서 2.2%, 김해사랑상품권 13%, 상가 공실 13.7% 시대 자영업 체크리스트</a></h2>
+          <p class="j-card-desc">오늘부터 프리랜서 인적용역 원천징수는 3.3%에서 2.2%로, 고용보험 가입 기준은 월 60시간에서 월 보수 80만 원으로 바뀝니다. 민간 건설공사에도 임금구분지급제(50억 원 이상)가 들어오고, 디지털 온누리상품권은 쓴 곳에 따라 10%, 김해사랑상품권은 13% 할인으로 다시 열립니다. 공실 13.7% 시대, 가게의 리뉴얼과 자금 순서까지 정리했습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>돈 — 프리랜서 원천징수 3.3%에서 2.2%로</li>
+            <li><span>02</span>현장 — 민간 건설에도 임금구분지급제</li>
+            <li><span>03</span>일터·장바구니 — 고용보험 80만 원, 온누리 10%, 김해사랑 13%</li>
+            <li><span>04</span>상가 — 공실 13.7% 시대, 리뉴얼과 자금의 순서</li>
+            <li><span>05</span>Today's Note — 오늘부터 달라지는 숫자 5</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="2027-jan1-freelancer-tax-gimhae-voucher-store/">
+            <span>글 읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="일상" aria-labelledby="issue22Title">
         <a class="j-card-media" href="dec31-five-small-knots/" tabindex="-1" aria-label="12월 31일, 올해를 닫고 새해를 여는 다섯 가지 작은 매듭 — 책상·지갑·사진첩·안부, 그리고 새해 첫 한 시간 — 글 읽기">
           <img src="../assets/img/journal-yearend-knots-cover.png" alt="딥그린 몰딩 벽 앞 원목 책상 위, 황동 스탠드 조명 아래 노끈으로 묶어 둔 메모 다발과 가죽 노트, 김 오르는 머그컵, 유리병에 담긴 마른 오렌지와 소나무 가지" width="720" height="960" loading="lazy" decoding="async">
