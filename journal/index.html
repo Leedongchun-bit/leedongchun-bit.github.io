@@ -694,18 +694,18 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
           <p class="eyebrow">Published — 최신 발행</p>
           <h2 class="sec-title" id="issuesTitle">Latest <em>issue.</em></h2>
         </div>
-        <p class="j-count">Total <b id="journalTotal">23</b> Issue</p>
+        <p class="j-count">Total <b id="journalTotal">24</b> Issue</p>
       </div>
 
       <!-- CATEGORY FILTER TABS (JS가 카드의 data-category 기준으로 개수·노출을 자동 계산) -->
       <div class="j-filter reveal" role="group" aria-label="매거진 카테고리 필터">
         <p class="j-filter-title">Browse <em>카테고리</em></p>
         <div class="j-tabs" id="journalTabs">
-          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">23</sup></button>
+          <button class="j-tab is-active" type="button" data-filter="전체" aria-pressed="true">전체<sup data-count="전체">24</sup></button>
           <button class="j-tab" type="button" data-filter="인테리어" aria-pressed="false">인테리어<sup data-count="인테리어">03</sup></button>
           <button class="j-tab" type="button" data-filter="데코타일" aria-pressed="false">데코타일<sup data-count="데코타일">02</sup></button>
           <button class="j-tab" type="button" data-filter="일상" aria-pressed="false">일상<sup data-count="일상">04</sup></button>
-          <button class="j-tab" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">03</sup></button>
+          <button class="j-tab" type="button" data-filter="여행" aria-pressed="false">여행<sup data-count="여행">04</sup></button>
           <button class="j-tab" type="button" data-filter="맛집" aria-pressed="false">맛집<sup data-count="맛집">03</sup></button>
           <button class="j-tab" type="button" data-filter="경제" aria-pressed="false">경제<sup data-count="경제">08</sup></button>
           <button class="j-tab is-zero" type="button" data-filter="고객 후기" aria-pressed="false">고객 후기<sup data-count="고객 후기">00</sup></button>
@@ -717,6 +717,29 @@ html.js .reveal.in{opacity:1;transform:none;transition:opacity 1s var(--ease) va
            카드 형식은 tmp/journal-build/JOURNAL_ITEM_TEMPLATE.html 참고. article 태그의 data-category 는
            인테리어 / 데코타일 / 일상 / 여행 / 맛집 / 경제 / 고객 후기 중 하나이며 cat 배지에도 같은 이름을 적습니다. -->
       <!-- JOURNAL_ITEMS_START -->
+      <article class="j-card reveal" data-category="여행" aria-labelledby="issue24Title">
+        <a class="j-card-media" href="jinju-sacheon-goseong-winter-travel/" tabindex="-1" aria-label="겨울 남강과 한려수도 — 진주성·사천바다케이블카·고성 당항포·상족암, 경남 서부 겨울 나들이 — 글 읽기">
+          <img src="../assets/img/journal-jinju-sacheon-goseong-cover.png" alt="겨울 새벽, 남강이 굽어 보이는 절벽 위에 선 기와 누각과 돌성곽, 강변 산책로를 걷는 검은 코트의 한 사람, 물 위로 비치는 희망색 하늘" width="720" height="960" loading="lazy" decoding="async">
+          <span class="j-badge no">No. 24</span>
+          <span class="j-badge cat">여행</span>
+        </a>
+        <div class="j-card-body">
+          <p class="j-card-meta"><span>2027. 1. 2</span><i aria-hidden="true"></i><span>약 6분</span><i aria-hidden="true"></i><span>Winter West Gyeongnam</span></p>
+          <h2 class="j-card-title" id="issue24Title"><a href="jinju-sacheon-goseong-winter-travel/">겨울 남강과 한려수도 —<br>진주성·사천바다케이블카·고성 당항포·상족암, 경남 서부 겨울 나들이</a></h2>
+          <p class="j-card-desc">2027년 2월 9일까지 진주성은 무료입니다. 진양호 전망대는 5월 말까지 공사라 노을길로 우회하고, 사천바다케이블카는 1월 6일과 20일 쉬며, 당항포는 오후 4시까지 들어가야 합니다. 무료 개방·동절기 운행표·물때·재개관까지 직접 확인한 시간과 요금으로 정리했습니다.</p>
+          <ul class="j-card-points" aria-label="다루는 내용">
+            <li><span>01</span>진주 — 2월 9일까지 무료인 진주성, 진양호 노을길</li>
+            <li><span>02</span>사천 — 사천바다케이블카 동절기 운행표와 1월 휴장일</li>
+            <li><span>03</span>고성 — 당항포관광지와 상족암, 물때·고성공룡박물관 재개관</li>
+            <li><span>04</span>코스 — 하루와 1박 2일, 한눈에 보는 표</li>
+            <li><span>05</span>Today's Note — 겨울 서부 경남, 다섯 줄 메모</li>
+          </ul>
+          <a class="btn btn-gold j-card-cta" href="jinju-sacheon-goseong-winter-travel/">
+            <span>글 읽기</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
       <article class="j-card reveal" data-category="경제" aria-labelledby="issue23Title">
         <a class="j-card-media" href="2027-jan1-freelancer-tax-gimhae-voucher-store/" tabindex="-1" aria-label="2027년 1월 1일 오늘부터 달라지는 돈·세금·일터 — 프리랜서 2.2%, 김해사랑상품권 13%, 상가 공실 13.7% 시대 자영업 체크리스트 — 글 읽기">
           <img src="../assets/img/journal-jan1-changes-cover.png" alt="겨울 아침, 서리가 낀 유리창 너머로 따뜻한 불빛이 새어 나오는 딥그린색 원목 가게 문과 황동 손잡이, 젖은 돌계단 위의 현관 매트" width="720" height="960" loading="lazy" decoding="async">
